@@ -1,0 +1,538 @@
+{
+  "schema": "encore-fidelity-delivery/v1",
+  "generatedAt": "2026-10-30T19:16:06.319Z",
+  "gameVersion": "0.7.0",
+  "testedRuntimeCommit": "e175f54d17745d5338074a3566d7e418e481cceb",
+  "finalLocalCommit": "00efd87f1b3a993de6dad4c0f693c9b26bc2884f",
+  "sourceTree": "db47a8d8e50ec3e9bdbe673c7a7a9bd5cc0eecdd",
+  "commits": [
+    "e175f54d17745d5338074a3566d7e418e481cceb",
+    "00efd87f1b3a993de6dad4c0f693c9b26bc2884f"
+  ],
+  "files": [
+    {
+      "filename": "Digital_Circus_Encore_0.7.0_fidelite_2026-10-30.zip",
+      "bytes": 96055266,
+      "sha256": "bd9ef20dbdb7b196f8f2b4b12edf011f07d82f21ce2250abff0ce4f78df4c7e0",
+      "source": "release/Digital_Circus_Encore_0.7.0.zip"
+    },
+    {
+      "filename": "Digital_Circus_Encore_Suivi_Fidelite_2026-10-30.xlsx",
+      "bytes": 431899,
+      "sha256": "eccdac2657963eb0138af13b214e3f200a77ca2a40f6d5bd1c6fe50e0ba194a9",
+      "source": "release/DIGITAL_CIRCUS_COMBAT_TRACKER_0.7.0.xlsx"
+    },
+    {
+      "filename": "BILAN_FIDELITE_ENCORE_2026-10-30.md",
+      "bytes": 22543,
+      "sha256": "baab922522b4b9369b66a70a7b52bec279aa3689110b2e99c0a208798c688661",
+      "source": "docs/COMBAT_FIDELITY_2026-10-29.md"
+    },
+    {
+      "filename": "CainOS_fidelite_2026-10-30.bundle",
+      "bytes": 21260371,
+      "sha256": "4b91ef2ec273cf0535afb37125599ef622a8fe7f9d8765c9acf58884108cb588",
+      "purpose": "Two local source commits; requires the baseline commit in an existing CainOS repository"
+    }
+  ],
+  "packaging": {
+    "schema": "encore-release/v1",
+    "gameVersion": "0.7.0",
+    "sourceCommit": "e175f54d17745d5338074a3566d7e418e481cceb",
+    "runUrl": null,
+    "generatedAt": "2026-10-30T19:12:56.120Z",
+    "files": [
+      {
+        "file": "Digital_Circus_Encore_0.7.0.zip",
+        "bytes": 96055266,
+        "sha256": "bd9ef20dbdb7b196f8f2b4b12edf011f07d82f21ce2250abff0ce4f78df4c7e0"
+      },
+      {
+        "file": "DIGITAL_CIRCUS_COMBAT_TRACKER_0.7.0.xlsx",
+        "bytes": 431899,
+        "sha256": "eccdac2657963eb0138af13b214e3f200a77ca2a40f6d5bd1c6fe50e0ba194a9"
+      }
+    ],
+    "reviewedFiles": [
+      {
+        "path": "docs/DIGITAL_CIRCUS_COMBAT_TRACKER.xlsx",
+        "bytes": 431899,
+        "sha256": "eccdac2657963eb0138af13b214e3f200a77ca2a40f6d5bd1c6fe50e0ba194a9"
+      },
+      {
+        "path": "docs/combat-tracker-data.json",
+        "bytes": 2483355,
+        "sha256": "5ecc117f96b3b1dc975b2984006ed66c5deff2bb4c44d65965a3809cba13ee96"
+      },
+      {
+        "path": "docs/combat-workbook-verification.json",
+        "bytes": 181096,
+        "sha256": "d87fd3b8382f58556e38fd3571127da1edd48cbb20ee6b33a5742307d222410c"
+      },
+      {
+        "path": "docs/combat-qa-evidence-fidelity-2026-10-29.json",
+        "bytes": 1153670,
+        "sha256": "f9d92b8607ee59779a5e1e8c98eb6a24ed32b76a36602cf54dbd2a0ec1aca3bc"
+      },
+      {
+        "path": "docs/readability-validation-2026-10-29.json",
+        "bytes": 96078,
+        "sha256": "e5e9cb1c6a79936ba82709ff2599ff6a304f619388614925ff9a55620fc974c1"
+      },
+      {
+        "path": "docs/COMBAT_READABILITY_2026-10-29.md",
+        "bytes": 16182,
+        "sha256": "7023598806802b22b517c441be8bed05236b1b7720f9086030d6588e118760f4"
+      },
+      {
+        "path": "docs/fidelity-validation-2026-10-29.json",
+        "bytes": 34206,
+        "sha256": "e9878c1e6bad32de0ca832970a882f3b6c32014ae9bcd6484a1a46261e31824c"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-review-2026-10-29.json",
+        "bytes": 29111,
+        "sha256": "5dd8253c8770a51126ff550c068fa6601ce4e3de96e03e2bdb4ee5d6883e8ec9"
+      },
+      {
+        "path": "docs/COMBAT_FIDELITY_SOURCES_2026-10-29.json",
+        "bytes": 55381,
+        "sha256": "3f5691b5695ed54a41ca5c75e3e20bb073dc8c5941d213fd09029c8212d63886"
+      },
+      {
+        "path": "docs/combat-fidelity-browser-report-947aa68e741d-2026-10-29.json",
+        "bytes": 322935,
+        "sha256": "947aa68e741d8340e7498c77f856cc801ea06d3e5df6f63d41ada1ffec4c7728"
+      },
+      {
+        "path": "docs/combat-fidelity-image-recovery-browser-report-39da62d54474-2026-10-29.json",
+        "bytes": 5967,
+        "sha256": "39da62d544745d64f1f2231480eb4c3223caeb8d488b68f7551a4f6830b579ad"
+      },
+      {
+        "path": "docs/combat-fidelity-pomni-sixteen-poses-f0b76653391b-2026-10-29.jpg",
+        "bytes": 144287,
+        "sha256": "f0b76653391b8892fa4ec2c99368773aa5be78e28844baa9dcba741317fe8ba7"
+      },
+      {
+        "path": "docs/combat-fidelity-jax-sixteen-poses-28452ccbadcb-2026-10-29.jpg",
+        "bytes": 124155,
+        "sha256": "28452ccbadcbc0f5bf23ec407e32f355a6a9ae59aacebd95f43bd45f0e09527c"
+      },
+      {
+        "path": "docs/combat-fidelity-ragatha-sixteen-poses-eb66c0d0a574-2026-10-29.jpg",
+        "bytes": 143250,
+        "sha256": "eb66c0d0a5747082019d8962381d3a54f0d8a2e345295e8a26b719b1b6dcf762"
+      },
+      {
+        "path": "docs/combat-fidelity-gangle-sixteen-poses-c8a8e791573c-2026-10-29.jpg",
+        "bytes": 107081,
+        "sha256": "c8a8e791573c91c62040e7549ab4bdc0701d5f95c121e7049a116972383d8a35"
+      },
+      {
+        "path": "docs/combat-fidelity-zooble-sixteen-poses-daa646e387e3-2026-10-29.jpg",
+        "bytes": 131152,
+        "sha256": "daa646e387e3521e0e44318f1a75dafb5566d5785493b2dbb2e3af2a50a59672"
+      },
+      {
+        "path": "docs/combat-fidelity-kinger-sixteen-poses-7773d901230a-2026-10-29.jpg",
+        "bytes": 120298,
+        "sha256": "7773d901230a8183b06018675c598c0cd6d12253937526611b90e1fcac5c2870"
+      },
+      {
+        "path": "docs/combat-fidelity-caine-sixteen-poses-3ae3b7c31e93-2026-10-29.jpg",
+        "bytes": 120915,
+        "sha256": "3ae3b7c31e93fa5464f1ba9102de8756bc1937657754590dc69c03a892708846"
+      },
+      {
+        "path": "docs/combat-fidelity-bubble-sixteen-poses-05f839fff91b-2026-10-29.jpg",
+        "bytes": 146316,
+        "sha256": "05f839fff91b5bb8751c9972f15c02bb4325bf8e19d86de8389db874e484b24d"
+      },
+      {
+        "path": "docs/combat-fidelity-gummigoo-sixteen-poses-c7eaf5336be7-2026-10-29.jpg",
+        "bytes": 120121,
+        "sha256": "c7eaf5336be7fab0b5e590d8839866ff57a28f9fca23ea84bfaaa82f5e96c990"
+      },
+      {
+        "path": "docs/combat-fidelity-loolilalu-sixteen-poses-f115b55ff81a-2026-10-29.jpg",
+        "bytes": 133854,
+        "sha256": "f115b55ff81a44cabe7403e1251181cdcf2d25fcfebb2af95027ceb5f932aeee"
+      },
+      {
+        "path": "docs/combat-fidelity-fudge-sixteen-poses-883a0b437378-2026-10-29.jpg",
+        "bytes": 87176,
+        "sha256": "883a0b437378da88056e2068c3f4954ed60a211d2b18f1107adcf5472c924e82"
+      },
+      {
+        "path": "docs/combat-fidelity-baronmildenhall-sixteen-poses-bca704d08ac1-2026-10-29.jpg",
+        "bytes": 78481,
+        "sha256": "bca704d08ac11c7176bd188df7ccd48a33e832a1fcfaad5c0906795400d71d66"
+      },
+      {
+        "path": "docs/combat-fidelity-gloinkqueen-sixteen-poses-b676e6309c72-2026-10-29.jpg",
+        "bytes": 106549,
+        "sha256": "b676e6309c72aa26042ca1647994f4a7a9e9a311b2f29beeb918cecdb0940180"
+      },
+      {
+        "path": "docs/combat-fidelity-abstractedkaufmo-sixteen-poses-46c967da58c2-2026-10-29.jpg",
+        "bytes": 94020,
+        "sha256": "46c967da58c2e99a2de2f50f68fc15a99546bb334482d02fec173a92939d0b2f"
+      },
+      {
+        "path": "docs/combat-fidelity-pomni-played-low-bc00f533b34c-2026-10-29.jpg",
+        "bytes": 82653,
+        "sha256": "bc00f533b34c359b6aba54424395befb5aeb2fc3c845cb48fdefd4bd0ceaabee"
+      },
+      {
+        "path": "docs/combat-fidelity-jax-played-low-2d3ddae53e33-2026-10-29.jpg",
+        "bytes": 82962,
+        "sha256": "2d3ddae53e3320ece218bab54927bfe58864b8859f481b3f515d68cb529d1254"
+      },
+      {
+        "path": "docs/combat-fidelity-ragatha-played-low-44d1394a6e87-2026-10-29.jpg",
+        "bytes": 83228,
+        "sha256": "44d1394a6e877f938d97f29a8b3ebe9397d1efb84aa1c6d20c01786dff791197"
+      },
+      {
+        "path": "docs/combat-fidelity-assets-report-f9bf40b5762c-2026-10-29.json",
+        "bytes": 1210085,
+        "sha256": "f9bf40b5762c18690b9d70a66b6c3e73d4e069d099595789e671b44358a637a1"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-before-summary-2026-10-29.png",
+        "bytes": 202243,
+        "sha256": "8365965f0db0eda82a0b470e16dffd5928233ea579caebcafd97285170aa4325"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-summary-2026-10-29.png",
+        "bytes": 202420,
+        "sha256": "d26f056a8b729999dcf5826ad0aa2c799ab1a0a25d4af7cd3fbc89489b5b62bf"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-combat-art-feature-2026-10-29.png",
+        "bytes": 37453,
+        "sha256": "c3e4ec252ca627668f9998037e046d75cace4c9e5f883244c619adf71dfac871"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-asset-audit-feature-2026-10-29.png",
+        "bytes": 47053,
+        "sha256": "39338854dfbb6c4a98f9a4418026e31551b3bd7de649f657a70d31cb1c3c1f10"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-offline-feature-2026-10-29.png",
+        "bytes": 39573,
+        "sha256": "05d10594cf8beca69c98c1fff10c0134df5560c548c99e42b9ad89a599737b36"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-fighter-art-sources-2026-10-29.png",
+        "bytes": 68780,
+        "sha256": "3a90d95bec744450c2bea0698e687e1d93405d1942b29cdb7917a49f77841c19"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-jax-historical-art-review-2026-10-29.png",
+        "bytes": 55595,
+        "sha256": "cd951b07ca45a05b128a1a413e374bb7e9861377baf5404559baabd1e274b0fd"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-atlas-art-scope-2026-10-29.png",
+        "bytes": 70638,
+        "sha256": "7b83e8c8a7e7c9fc561cf880067c735406edbf636af9c52513ed58db68c0336b"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-updated-art-tasks-2026-10-29.png",
+        "bytes": 133212,
+        "sha256": "5b5ac4d7e73bf5602b906b09fb0dee3e7e6c222f02ef22d0bff9c7df5347e270"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-dedicated-sheets-2026-10-29.png",
+        "bytes": 187258,
+        "sha256": "ede112fe8f46d940404f7b7b1f2a99fcbbbce8eff263247acdcaa2786de48286"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-integration-and-limits-2026-10-29.png",
+        "bytes": 178378,
+        "sha256": "9256f71e390da16708526a6db475c731a746513a76c886639df05ce28fc42ef9"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-current-qa-2026-10-29.png",
+        "bytes": 169576,
+        "sha256": "e2f78ec647bc4ab9763ec086f91432518b3d016584583fee9f88b11f913c96a0"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-targeted-qa-2026-10-29.png",
+        "bytes": 191239,
+        "sha256": "652df600b58cf01770dc26f0fed2bb3517180cc37fd7620f29d377f38c3fa895"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-references-2026-10-29.png",
+        "bytes": 224572,
+        "sha256": "22f54e55f8294443f093276479adeb7aeaed98fc5ff045bba91ca4c0e88f2d41"
+      },
+      {
+        "path": "docs/combat-workbook-fidelity-new-cases-2026-10-29.png",
+        "bytes": 162968,
+        "sha256": "f05540a1c2be31998845c43eb1576257ccffc0fb29295821b2c569d5056d3558"
+      },
+      {
+        "path": "combat/offline-manifest.mjs",
+        "bytes": 4725,
+        "sha256": "78bf82485082256566c12d86f3eaa2c1059784d03540c4292cb53002987c4343"
+      },
+      {
+        "path": "docs/images/finishers-0.7.0-a.jpg",
+        "bytes": 520793,
+        "sha256": "d56a82c34c9291ea0f9bc9e6f5499c8f895ba3b103aeeb6e478b5b34d7e13ce0"
+      },
+      {
+        "path": "docs/images/finishers-0.7.0-b.jpg",
+        "bytes": 524117,
+        "sha256": "b7c3c71751903052a3fe962d75b879e0e8a12e450d27f180f8595f258197638f"
+      }
+    ],
+    "tests": {
+      "nodeSuites": 29,
+      "nodeTests": 403,
+      "nodePassed": 403,
+      "browserSuites": 18,
+      "browserChecks": 296,
+      "browserPassed": 296
+    },
+    "runtimeSourceHashes": {
+      "combat/app.mjs": "f46a5df9252e0b229caa14af0d30a74f599ed11fa158e94377b55ff7d5276992",
+      "combat/audio-ambiences.mjs": "a9215db919126923cc412bfd0f1febf7c92aea89f95defeeecea2cea31c8b086",
+      "combat/audio.mjs": "7c2a4dd52f2d19a1cef5165bec222ce8d16850cce9da2ffef90c5e33e40133b1",
+      "combat/bindings.mjs": "8352b4a92afb27a85220b21feb5b7f53b34a2c4eabfedff2f400259329988969",
+      "combat/combat-art.mjs": "b5a01a0e0b42ac1ad8ab227daee6f16a471876cc3b6f5e8aaa65fb0fb641ff2a",
+      "combat/costume-fidelity.mjs": "a346156fc0f1107a72a2d6a8b331aeba3122f631a95941a2e9b0a6b9d36dd3d6",
+      "combat/costume-refinements.mjs": "117abb88f261c71c6e03dd43a344ef1babb0b34d9f8107ac3b5898f2d3682de3",
+      "combat/data.mjs": "3daa006e8bb67d55bdd7ebb67f2b8ca82f174f0423b8f9230a969de73b6d70bc",
+      "combat/engine.mjs": "b8d0a3f93117cd2f92bac1f712a6371e35099a0da1c599cbf91633b780bf7807",
+      "combat/fidelity.mjs": "2968ab0feace983b9c59e9da9e1c1b4c4817bff395a4af5053a8c96be0f61a1f",
+      "combat/finisher-catalog.mjs": "43b36230680673ba44d75f370fa0b7ab77be0a90f1c08d282be830b1969750f7",
+      "combat/finisher-gallery.mjs": "df89b9a91fc20af8f47743cfe34475743a17ea6d6310ab71f73e27464c9c6944",
+      "combat/finishers.mjs": "ac52ef944daa984d77d64838554d0e135d9a710fde2c6e1bb452e7ac31502636",
+      "combat/icon-192.png": "f300df8f24a549311c8caf99dc7d0dab6e4efcbf37caf3f324f9f8bc4239e3db",
+      "combat/icon-512.png": "23113f2291e8e80c5f2a072db82f72d4eda134e183f771fde2e72b442cb80851",
+      "combat/icon.svg": "9306b192eaaa246307b0d0d13262ca21f0a913ad123eb1bc1c1adf94890ec19b",
+      "combat/index.html": "9df0816414b14ae8a52d18e4230170329570733f170e6564001bfa0162d4d921",
+      "combat/input.mjs": "8968e7b7fb90e684bedc37130213fe4bd4d6af09e169bede58f0bb63e347104a",
+      "combat/manifest.webmanifest": "3a7f78eb5c4cc3f7c90784a8bcba425dc91fdc1e1c401fc26b3a81f12d4534aa",
+      "combat/menu-navigation.mjs": "01a70de0683eb8237ca93bc9da0f79a360b963cd44064460fa22c0c84fcd2614",
+      "combat/offline-manifest.mjs": "78bf82485082256566c12d86f3eaa2c1059784d03540c4292cb53002987c4343",
+      "combat/offline.mjs": "b8ec3869ea1fd4f56d5cda1c8b54cb1ba26572c5fbac8c5451e8f3d795925241",
+      "combat/progression.mjs": "a5a3d697b034146464d0c315a2a5dc5891557caf1a58ad1d8dd8551a5f585f15",
+      "combat/readability.mjs": "ab4bfca1918f0bb3d9b375fb3e4ce3f41c95867289494b34de368a2f2f1da078",
+      "combat/render-finishers.mjs": "918dc6b0700ea86e174b1450b2dc207cc5a7b4656314cc6e6c617bfca5ac8d7d",
+      "combat/render-poses.mjs": "55ca975298887b5393f37edb5ce923722852b537dce070c420ee51b9222be31d",
+      "combat/render-presentation.mjs": "370469edb54fe87cfa4f649984cf8c6dfb77419b018dbb1d8fedc432b9fe607e",
+      "combat/render-sequences.mjs": "1ce5fab94146618b77d46b7b16feb2af2b52eb912a992488fa5fd2e4e3b4b9af",
+      "combat/render-stage-motion.mjs": "e22d518a1245be13379a019159b4c8f24535e19a704508286d5b1ed38ced9b77",
+      "combat/render-stage-scenery.mjs": "52c298e861af7873b2f94ece106e0f708ebd5573d0f900f02c45c2cecd14c528",
+      "combat/render.mjs": "5547a6ccce703032a2b50d82a5582e0549bd0e45db73e0bb51ead29b11050711",
+      "combat/session.mjs": "ea8fe4336dc7dd9a6289dad824974e9f9cd83c4df422b0907098e962154ee168",
+      "combat/sprite-catalog.mjs": "41ad2ff416eef0d9426dd8ec17218a35b0c6a016a6dbf73e8e96a1f86d1a2172",
+      "combat/stories.mjs": "190053639de11b83a1f1279174fb948afe1db28a2ccb8f4a453c1be10aa72aac",
+      "combat/story-presentation.mjs": "90306f54215c2f4045ff191496d3f9ed871e6982fe1bff06757514834d0cc7c8",
+      "combat/style.css": "3f1c2ad3597887ceff0ca60f28ad188327f74739ec2f9f2922b91d4fcf8f7f78",
+      "combat/sw.js": "0893718df1437a22b716a27ca5fafb7e9fc18ed1fbd47f64eb43062e1199eeab",
+      "combat/training.mjs": "b36aaaea76cdb3b6e20ef95c2f52ae2be04ecf5f4421cf16f80dca97f44cfece"
+    },
+    "workbookEvidence": {
+      "path": "docs/combat-qa-evidence-fidelity-2026-10-29.json",
+      "sourceCommit": "e175f54d17745d5338074a3566d7e418e481cceb",
+      "sha256": "f9d92b8607ee59779a5e1e8c98eb6a24ed32b76a36602cf54dbd2a0ec1aca3bc"
+    },
+    "fidelity": {
+      "registeredBaseFighters": 14,
+      "keyPoses": 224,
+      "staticCostumes": 51,
+      "completeAnimation": false,
+      "canonical1to1": false,
+      "reviewPath": "docs/fidelity-validation-2026-10-29.json",
+      "reviewSha256": "e9878c1e6bad32de0ca832970a882f3b6c32014ae9bcd6484a1a46261e31824c",
+      "archivedEvidence": {
+        "audit-combat/combat-art-20261029/browser-report.json": {
+          "path": "docs/combat-fidelity-browser-report-947aa68e741d-2026-10-29.json",
+          "sha256": "947aa68e741d8340e7498c77f856cc801ea06d3e5df6f63d41ada1ffec4c7728",
+          "bytes": 322935
+        },
+        "audit-combat/image-recovery-browser-report.json": {
+          "path": "docs/combat-fidelity-image-recovery-browser-report-39da62d54474-2026-10-29.json",
+          "sha256": "39da62d544745d64f1f2231480eb4c3223caeb8d488b68f7551a4f6830b579ad",
+          "bytes": 5967
+        },
+        "audit-combat/combat-art-20261029/pomni-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-pomni-sixteen-poses-f0b76653391b-2026-10-29.jpg",
+          "sha256": "f0b76653391b8892fa4ec2c99368773aa5be78e28844baa9dcba741317fe8ba7",
+          "bytes": 144287
+        },
+        "audit-combat/combat-art-20261029/jax-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-jax-sixteen-poses-28452ccbadcb-2026-10-29.jpg",
+          "sha256": "28452ccbadcbc0f5bf23ec407e32f355a6a9ae59aacebd95f43bd45f0e09527c",
+          "bytes": 124155
+        },
+        "audit-combat/combat-art-20261029/ragatha-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-ragatha-sixteen-poses-eb66c0d0a574-2026-10-29.jpg",
+          "sha256": "eb66c0d0a5747082019d8962381d3a54f0d8a2e345295e8a26b719b1b6dcf762",
+          "bytes": 143250
+        },
+        "audit-combat/combat-art-20261029/gangle-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-gangle-sixteen-poses-c8a8e791573c-2026-10-29.jpg",
+          "sha256": "c8a8e791573c91c62040e7549ab4bdc0701d5f95c121e7049a116972383d8a35",
+          "bytes": 107081
+        },
+        "audit-combat/combat-art-20261029/zooble-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-zooble-sixteen-poses-daa646e387e3-2026-10-29.jpg",
+          "sha256": "daa646e387e3521e0e44318f1a75dafb5566d5785493b2dbb2e3af2a50a59672",
+          "bytes": 131152
+        },
+        "audit-combat/combat-art-20261029/kinger-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-kinger-sixteen-poses-7773d901230a-2026-10-29.jpg",
+          "sha256": "7773d901230a8183b06018675c598c0cd6d12253937526611b90e1fcac5c2870",
+          "bytes": 120298
+        },
+        "audit-combat/combat-art-20261029/caine-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-caine-sixteen-poses-3ae3b7c31e93-2026-10-29.jpg",
+          "sha256": "3ae3b7c31e93fa5464f1ba9102de8756bc1937657754590dc69c03a892708846",
+          "bytes": 120915
+        },
+        "audit-combat/combat-art-20261029/bubble-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-bubble-sixteen-poses-05f839fff91b-2026-10-29.jpg",
+          "sha256": "05f839fff91b5bb8751c9972f15c02bb4325bf8e19d86de8389db874e484b24d",
+          "bytes": 146316
+        },
+        "audit-combat/combat-art-20261029/gummigoo-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-gummigoo-sixteen-poses-c7eaf5336be7-2026-10-29.jpg",
+          "sha256": "c7eaf5336be7fab0b5e590d8839866ff57a28f9fca23ea84bfaaa82f5e96c990",
+          "bytes": 120121
+        },
+        "audit-combat/combat-art-20261029/loolilalu-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-loolilalu-sixteen-poses-f115b55ff81a-2026-10-29.jpg",
+          "sha256": "f115b55ff81a44cabe7403e1251181cdcf2d25fcfebb2af95027ceb5f932aeee",
+          "bytes": 133854
+        },
+        "audit-combat/combat-art-20261029/fudge-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-fudge-sixteen-poses-883a0b437378-2026-10-29.jpg",
+          "sha256": "883a0b437378da88056e2068c3f4954ed60a211d2b18f1107adcf5472c924e82",
+          "bytes": 87176
+        },
+        "audit-combat/combat-art-20261029/baronmildenhall-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-baronmildenhall-sixteen-poses-bca704d08ac1-2026-10-29.jpg",
+          "sha256": "bca704d08ac11c7176bd188df7ccd48a33e832a1fcfaad5c0906795400d71d66",
+          "bytes": 78481
+        },
+        "audit-combat/combat-art-20261029/gloinkqueen-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-gloinkqueen-sixteen-poses-b676e6309c72-2026-10-29.jpg",
+          "sha256": "b676e6309c72aa26042ca1647994f4a7a9e9a311b2f29beeb918cecdb0940180",
+          "bytes": 106549
+        },
+        "audit-combat/combat-art-20261029/abstractedkaufmo-sixteen-poses.jpg": {
+          "path": "docs/combat-fidelity-abstractedkaufmo-sixteen-poses-46c967da58c2-2026-10-29.jpg",
+          "sha256": "46c967da58c2e99a2de2f50f68fc15a99546bb334482d02fec173a92939d0b2f",
+          "bytes": 94020
+        },
+        "audit-combat/combat-art-20261029/pomni-played-low.jpg": {
+          "path": "docs/combat-fidelity-pomni-played-low-bc00f533b34c-2026-10-29.jpg",
+          "sha256": "bc00f533b34c359b6aba54424395befb5aeb2fc3c845cb48fdefd4bd0ceaabee",
+          "bytes": 82653
+        },
+        "audit-combat/combat-art-20261029/jax-played-low.jpg": {
+          "path": "docs/combat-fidelity-jax-played-low-2d3ddae53e33-2026-10-29.jpg",
+          "sha256": "2d3ddae53e3320ece218bab54927bfe58864b8859f481b3f515d68cb529d1254",
+          "bytes": 82962
+        },
+        "audit-combat/combat-art-20261029/ragatha-played-low.jpg": {
+          "path": "docs/combat-fidelity-ragatha-played-low-44d1394a6e87-2026-10-29.jpg",
+          "sha256": "44d1394a6e877f938d97f29a8b3ebe9397d1efb84aa1c6d20c01786dff791197",
+          "bytes": 83228
+        },
+        "audit-combat/assets-report.json": {
+          "path": "docs/combat-fidelity-assets-report-f9bf40b5762c-2026-10-29.json",
+          "sha256": "f9bf40b5762c18690b9d70a66b6c3e73d4e069d099595789e671b44358a637a1",
+          "bytes": 1210085
+        }
+      }
+    },
+    "workbookReview": {
+      "path": "docs/combat-workbook-fidelity-review-2026-10-29.json",
+      "sha256": "5dd8253c8770a51126ff550c068fa6601ce4e3de96e03e2bdb4ee5d6883e8ec9",
+      "xmlPreservation": true,
+      "semanticIdempotence": true,
+      "visualReview": true
+    },
+    "packaging": {
+      "archiveIntegrity": true,
+      "standaloneRuntimeIdentical": true,
+      "pythonLauncherParsed": true,
+      "posixLauncherSyntax": true,
+      "nativeWindowsTested": false,
+      "nativeMacOSTested": false
+    },
+    "limits": [
+      "Finales et audio procéduraux Encore ; fidélité canonique générale 1:1 non certifiée.",
+      "Seize poses-clés par base enregistrée ; animations complètes et confirmation primaire des copies secondaires Fudge, Baron et Kaufmo encore ouvertes. Les 51 costumes restent statiques.",
+      "Téléphone et manettes physiques non testés dans cette CI."
+    ]
+  },
+  "extractedArchiveLaunch": {
+    "schema": "encore-local-delivery-launch/v1",
+    "generatedAt": "2026-10-30T19:13:27.397Z",
+    "archive": {
+      "path": "release/Digital_Circus_Encore_0.7.0.zip",
+      "sha256": "bd9ef20dbdb7b196f8f2b4b12edf011f07d82f21ce2250abff0ce4f78df4c7e0"
+    },
+    "localPythonLauncher": true,
+    "browser": "Chrome Headless Shell 156.0.8078.80",
+    "scope": "One smoke check of the extracted archive and actual Python loopback launcher. Separate from, and not added to, the 699-check source campaign.",
+    "limitations": [
+      "The launcher automatic browser-opening hook is suppressed in this headless environment; Chromium is opened explicitly.",
+      "Not a native Windows/macOS, physical-device or complete canonical-fidelity test."
+    ],
+    "errors": [],
+    "passed": true,
+    "gameVersion": "0.7.0",
+    "modeCount": 9,
+    "fighterCount": 14,
+    "stageCount": 12,
+    "keyboardMovement": {
+      "before": 380,
+      "after": 453.91999999999996
+    },
+    "keyboardAttackStarted": true,
+    "loadedDedicatedArt": [
+      "cainos-abstractedkaufmo-combat-sheet-2026-10-29.png",
+      "cainos-baronmildenhall-combat-sheet-2026-10-29.png",
+      "cainos-bubble-combat-sheet-2026-10-29.png",
+      "cainos-fudge-combat-sheet-2026-10-29.png",
+      "cainos-gloinkqueen-combat-sheet-2026-10-29.png",
+      "cainos-gummigoo-combat-sheet-2026-10-29.png",
+      "cainos-jax-combat-sheet-2026-10-29.png",
+      "cainos-kinger-combat-sheet-2026-10-29.png",
+      "cainos-loolilalu-combat-sheet-2026-10-29.png",
+      "cainos-pomni-combat-sheet-2026-10-29.png"
+    ],
+    "completedAt": "2026-10-30T19:13:29.719Z"
+  },
+  "sourceBundleReview": {
+    "passed": true,
+    "prerequisiteCommit": "6c4aed9d9cd3f678f12d11c9accc79effd069c18",
+    "ref": "refs/heads/feat/encore-gamedev-guides",
+    "restoredTip": "00efd87f1b3a993de6dad4c0f693c9b26bc2884f",
+    "restoredTree": "db47a8d8e50ec3e9bdbe673c7a7a9bd5cc0eecdd",
+    "verification": "The bundle contains this ref:\n00efd87f1b3a993de6dad4c0f693c9b26bc2884f refs/heads/feat/encore-gamedev-guides\nThe bundle requires this ref:\n6c4aed9d9cd3f678f12d11c9accc79effd069c18 \nThe bundle uses this hash algorithm: sha1",
+    "method": "Independent temporary repository containing only the required baseline history before fetching the bundle; restored commit and tree checked exactly."
+  },
+  "remoteObservation": {
+    "observedAt": "2026-10-30T19:16:06.318Z",
+    "ref": "refs/heads/feat/encore-gamedev-guides",
+    "tip": "6c4aed9d9cd3f678f12d11c9accc79effd069c18",
+    "readOnly": true,
+    "equalsBaseline": true
+  },
+  "remoteWritePerformedInThisFinalization": false,
+  "merged": false,
+  "canonical1to1": false,
+  "completeAnimation": false,
+  "distinction": "The complete local source campaign contains 699 checks. Workbook authoring and the extracted-archive launch check are separately recorded and do not increase that total."
+}
