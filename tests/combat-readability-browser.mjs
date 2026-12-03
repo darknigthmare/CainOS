@@ -90,8 +90,8 @@ try {
 
   await page.locator('#archive-search').fill('Pomni'); await page.locator('#archive-filter').selectOption('playable'); await advance(250);
   assert.equal(await page.locator('#archive-filter').inputValue(), 'playable');
-  assert.deepEqual(await page.locator('.archive-card').evaluateAll(cards => cards.map(card => card.dataset.archiveId)), ['pomni', 'originalabstractedpomni']);
-  assert.deepEqual(await page.locator('.archive-card h3').allTextContents(), ['Pomni', 'Pomni — abstraction originale']);
+  assert.deepEqual(await page.locator('.archive-card').evaluateAll(cards => cards.map(card => card.dataset.archiveId)), ['pomni', 'evilpomni', 'rivalbaseballpomni', 'originalabstractedpomni']);
+  assert.deepEqual(await page.locator('.archive-card h3').allTextContents(), ['Pomni', 'Evil Pomni', 'Rival Baseball Pomni', 'Pomni — abstraction originale']);
   checked('an immediate filter change supersedes the pending search render');
 
   await nav('settings');
@@ -117,20 +117,22 @@ try {
   await page.locator('.arena-wrap').screenshot({ path: path.join(output, 'mirror-desktop.png') });
   await page.screenshot({ path: path.join(output, 'mirror-desktop-viewport.png') });
 
-  await click('fullscreen');
+  await click('pause');
+  await page.locator('#modal [data-action="fullscreen"]').click();
   const fullscreenDeadline = Date.now() + 5000;
-  while (await page.evaluate(() => document.fullscreenElement?.id) !== 'main') {
+  while (!await page.evaluate(() => document.fullscreenElement === document.documentElement)) {
     if (Date.now() > fullscreenDeadline) throw new Error('Fullscreen request did not complete');
     await new Promise(resolve => setTimeout(resolve, 20));
   }
-  assert.equal(await page.evaluate(() => document.fullscreenElement?.id), 'main');
+  assert.equal(await page.evaluate(() => document.fullscreenElement === document.documentElement), true);
+  await click('resume');
   report.fullscreenLayout = await layout('fullscreen');
   await page.screenshot({ path: path.join(output, 'fullscreen-viewport.png') });
   const scroll = await page.locator('#main').evaluate(element => ({ overflow: getComputedStyle(element).overflowY, height: element.clientHeight, total: element.scrollHeight }));
-  assert.ok(scroll.total <= scroll.height || ['auto','scroll'].includes(scroll.overflow), 'tall fullscreen content remains reachable');
+  assert.ok(scroll.total <= scroll.height + 1, 'fullscreen combat stays within the viewport');
   await page.evaluate(() => document.exitFullscreen());
   if (await page.locator('#modal').evaluate(element => element.open)) await click('resume');
-  checked('fullscreen preserves the stage ratio and permits access to larger cue content', scroll);
+  checked('fullscreen preserves the stage ratio and keeps the complete fight inside the viewport', scroll);
 
   await page.locator('#arena').focus(); await page.keyboard.down('KeyD');
   const beforeMove = await snapshot(); await advance(1200);
@@ -169,7 +171,8 @@ try {
   await start('training', true);
   assert.match(await page.locator('#readability-status-0').textContent(), /FINALE PRÊTE/);
   assert.equal(await page.locator('#finale-value-0').textContent(), '100 / 75');
-  await page.locator('#training-meter').uncheck(); await page.locator('#arena').focus();
+  await click('pause'); await click('training-tools');
+  await page.locator('#training-meter').uncheck(); await click('resume'); await page.locator('#arena').focus();
   await page.keyboard.press('KeyO'); await advance(100);
   assert.equal((await snapshot()).fighters[0].meter, 25);
   assert.doesNotMatch(await page.locator('#readability-status-0').textContent(), /FINALE PRÊTE/);

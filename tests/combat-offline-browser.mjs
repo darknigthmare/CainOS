@@ -96,7 +96,8 @@ try{
   assert.equal((await snapshot()).fighters[0].stats.starts,starts);
   await page.keyboard.press('KeyF');await advance(80);
   assert.ok((await snapshot()).fighters[0].stats.starts>starts);
-  await page.locator('main [data-action="movelist"]').click();
+  await page.locator('main [data-action="pause"]').click();
+  await page.locator('#modal [data-action="movelist"]').click();
   assert.match(await page.locator('dialog .move-table tbody tr').first().textContent(),/F/);
   await page.locator('dialog [data-action="resume"]').click();
   checked('Remapped attack reaches the engine and move list while the old key stays inactive');

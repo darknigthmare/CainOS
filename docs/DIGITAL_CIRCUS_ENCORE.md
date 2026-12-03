@@ -7,10 +7,18 @@ Version jouable : **0.7.0**, règles de simulation **0.5.0** — sortie initiale
 
 ## Le Grand Duel · 3 décembre 2026
 
-Depuis CainOS ou la version autonome, **Lancer un duel** ouvre la distribution.
+Depuis CainOS ou la version autonome, **Versus CPU** ou **Duel local** ouvre la sélection des artistes.
 J1 choisit son artiste et sa tenue, puis le rival ou J2 fait son choix. L’écran
 suivant projette le décor sélectionné. **Lever le rideau** charge les deux
 apparences et l’arène dans le même moteur que les autres modes.
+
+L’arène prend toute la surface disponible. **Échap**, **Start** et le bouton
+**Pause** ouvrent l’entracte et figent la simulation. **Liste des coups** montre
+les dix techniques de l’artiste choisi et les touches associées à son côté.
+**Commandes** présente aussi la manette et le tactile. En entraînement, ouvre
+le laboratoire depuis l’entracte. En tournoi, tu y trouveras le tableau.
+Dans CainOS, **Bureau CainOS** permet de revenir au bureau puis de rouvrir
+le duel suspendu. **Plein écran** agrandit le jeu lorsque le navigateur le permet.
 
 | Fonction du suivi | Comportement jouable |
 | --- | --- |

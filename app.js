@@ -20070,8 +20070,15 @@ const OS = {
   setCombatWindowActive(active) {
     const frame = document.getElementById('circus-combat-frame');
     if (!frame) return;
+    document.body.classList.toggle('encore-foreground', Boolean(active));
     if (!frame.dataset.visibilityBound) {
       frame.dataset.visibilityBound = 'true';
+      window.addEventListener('message', event => {
+        if (event.source !== frame.contentWindow || event.origin !== location.origin ||
+            event.data?.type !== 'encore:return-os' || this.activeWindow !== 'combat') return;
+        this.minimizeWindow('combat');
+        document.querySelector('.desktop-icon[data-window="combat"]')?.focus();
+      });
       frame.addEventListener('load', () => {
         frame.contentWindow?.postMessage({ type: 'cainos:combat:visibility', active: this.activeWindow === 'combat' && this.windows.combat?.style.display !== 'none' }, location.origin);
       });

@@ -215,13 +215,8 @@
 .selection-show .stage-thumbnail[data-theme="memoryfracture"] { background-position: 20% 100%; }
 .selection-show .stage-thumbnail[data-theme="abstractionthreshold"] { background-position: 40% 100%; }
 .selection-show .stage-frame { overflow: hidden; border-radius: 2px; }
-.selection-show .stage-projector[data-reel="left"] canvas { animation: show-travel-left 8s ease-in-out infinite alternate; }
-.selection-show .stage-projector[data-reel="right"] canvas { animation: show-travel-right 8s ease-in-out infinite alternate; }
-@keyframes show-travel-left {
-  from { transform: scale(1.025) translateX(.65%); }
-  to { transform: scale(1.048) translateX(-.65%); }
-}
-@keyframes show-travel-right {
-  from { transform: scale(1.025) translateX(-.65%); }
-  to { transform: scale(1.048) translateX(.65%); }
-}
+/* A new reel fades in with its entire original frame visible. */
+.selection-show .stage-projector[data-reel="left"] canvas { animation: show-reel-left .32s ease-out both; }
+.selection-show .stage-projector[data-reel="right"] canvas { animation: show-reel-right .32s ease-out both; }
+@keyframes show-reel-left { from { opacity: .6; } to { opacity: 1; } }
+@keyframes show-reel-right { from { opacity: .6; } to { opacity: 1; } }

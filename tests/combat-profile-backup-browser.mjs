@@ -107,7 +107,15 @@ try {
   await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore.ready && window.Encore.snapshot.phase === 'fight');
-  for (const key of ['KeyC', 'KeyK', 'KeyI', 'KeyL']) { await page.keyboard.press(key); await page.waitForTimeout(1000); }
+  // Recovery takes simulation frames. Under load a wall-clock second can end
+  // while the prior move is still active, when the next press cannot start a move.
+  const commands = [['KeyC', 'light'], ['KeyK', 'heavy'], ['KeyI', 'special'], ['KeyL', 'utility']];
+  for (const [key, slot] of commands) {
+    await page.waitForFunction(() => !window.Encore.paused && window.Encore.snapshot.fighters[0].attack === null);
+    await page.keyboard.press(key);
+    await page.waitForFunction(slot => window.Encore.stats[0].unique.includes(slot), slot);
+  }
+  assert.deepEqual(await page.evaluate(() => window.Encore.stats[0].unique), commands.map(([, slot]) => slot));
   await page.waitForFunction(() => window.Encore.profile.challenges.includes('specialist'));
   fixture.challenges.push('specialist');
   assert.deepEqual(await profile(), fixture, 'reward refresh must preserve all newer stats and awards');

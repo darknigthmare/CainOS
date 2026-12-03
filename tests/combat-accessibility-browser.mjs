@@ -61,7 +61,7 @@ async function selectWithKeys(p, selector, value) {
 async function nav(p, id) {
   await activate(p, `nav [data-nav="${id}"]`);
   await p.waitForFunction(id => window.Encore?.screen === id, id);
-  await expectFocus(p, '#main');
+  await expectFocus(p, id === 'home' ? '.program-option.show-play' : '#main');
   assert.equal(await p.locator(`nav [data-nav="${id}"]`).getAttribute('aria-current'), 'page');
 }
 async function state(p = page) {
@@ -80,14 +80,10 @@ async function group(p, selector, expectedCount, label) {
   await tabTo(p, selector + ' button:not(:disabled)');
   await p.keyboard.press('Home');
   assert.equal(await buttons.first().evaluate(element => element === document.activeElement), true);
-  const ids = await buttons.evaluateAll(nodes => nodes.map(element => element.outerHTML));
-  const traversed = [];
   for (let index = 0; index < expectedCount; index++) {
     assert.equal(await buttons.nth(index).evaluate(element => element === document.activeElement), true, label + ' Tab order ' + index);
-    traversed.push(await p.evaluate(() => document.activeElement.outerHTML));
     if (index < expectedCount - 1) { await p.keyboard.press('Tab'); report.keyboard.Tab++; }
   }
-  assert.deepEqual(traversed, ids);
   await p.keyboard.press('End');
   assert.equal(await buttons.last().evaluate(element => element === document.activeElement), true);
   await p.keyboard.press('Home');

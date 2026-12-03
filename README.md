@@ -20,7 +20,7 @@ The campaign catalogue contains **64 fighters, 640 techniques, 27 shared arenas 
 
 ### Le Grand Duel — sélection de combat
 
-Depuis **Lancer un duel**, choisis ton artiste, passe sur **Adversaire** ou **Joueur 2** selon le mode, puis ouvre **Choisir l’arène**. Les portraits J1 et adversaire montrent les tenues équipées. Choisis un décor dans la galerie et appuie sur **Lever le rideau**. Tu peux revenir aux artistes et conserver tes choix. En mode Histoire, le premier chapitre fixe le lieu de la rencontre.
+Depuis **Versus CPU** ou **Duel local**, choisis ton artiste, passe sur **Adversaire** ou **Joueur 2** selon le mode, puis ouvre **Choisir l’arène**. Les portraits J1 et adversaire montrent les tenues équipées. Choisis un décor dans la galerie et appuie sur **Lever le rideau**. Tu peux revenir aux artistes et conserver tes choix. En mode Histoire, le premier chapitre fixe le lieu de la rencontre.
 
 | Mode | Distribution | Tenues |
 | --- | ---: | ---: |
@@ -29,7 +29,9 @@ Depuis **Lancer un duel**, choisis ton artiste, passe sur **Adversaire** ou **Jo
 
 Les invités utilisent les dessins des archives et les dix commandes du kit d’exhibition. Cinq invités dont l’archive fournit un buste combattent sous forme de projection sur un moniteur du cirque. Les 170 fiches d’archive associées à un combattant ou à une tenue permettent de l’essayer. Les 14 autres représentent des accessoires, effets et icônes.
 
-L’affiche animée reprend Pomni, Caine, Jax et la peinture des terrains du cirque. Les 110 miniatures de personnages et les 27 vignettes de décors proviennent des ressources du jeu. Le réglage **Réduire les mouvements** et la préférence système s’appliquent aux portraits, au décor de l’accueil et aux transitions de sélection. [Voir le parcours de Pomni et Caine jusqu’au combat chez Spudsy’s (vidéo, 13 s).](docs/verification/marquee/Grand-Duel.mp4)
+L’écran-titre animé reprend Pomni, Caine, Jax et la peinture des terrains du cirque. Les 110 miniatures de personnages et les 27 vignettes de décors proviennent des ressources du jeu. Le réglage **Réduire les mouvements** et la préférence système s’appliquent aux portraits, au décor de l’accueil et aux transitions de sélection.
+
+Le duel utilise toute la surface de jeu. **Échap**, **Start** ou le bouton **Pause** ouvre l’entracte. Dans **Liste des coups**, sélectionne l’un des deux artistes pour consulter ses dix techniques et les commandes correspondantes. Le laboratoire d’entraînement et le tableau du tournoi se trouvent aussi dans la pause de leur mode. Dans CainOS, **Bureau CainOS** suspend le jeu et permet de retrouver le même duel à la réouverture. [Voir un duel local, ouvrir la liste des coups, puis reprendre la partie (vidéo).](docs/verification/arena/Plein-ecran.mp4)
 
 ### Pomni, Caine and abstraction focus — 27 November 2026
 

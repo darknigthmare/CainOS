@@ -205,8 +205,8 @@ async function reloadCheckpoint(expected) {
 
 async function showBracket() {
   const resultButton = page.locator('#modal[open] [data-action="bracket"]');
-  if (await resultButton.count()) await resultButton.click();
-  else await page.locator('.fight-toolbar [data-action="bracket"]').click();
+  if (!await resultButton.count()) await page.locator('main [data-action="pause"]').click();
+  await resultButton.click();
   assert.equal(await page.locator('.tournament-bracket > section').count(), 3);
   assert.equal(await page.locator('.bracket-match').count(), 7);
   assert.ok((await page.locator('#modal').textContent()).includes('simulés'));
