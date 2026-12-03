@@ -4,6 +4,7 @@ import { COSTUME_ADDITIONS } from './costume-additions.mjs';
 import { orderCostumeExtensions } from './costume-order.mjs';
 import { createBaseSpriteCostumes } from './base-sprite-content.mjs';
 export { COSTUME_ADDITIONS } from './costume-additions.mjs';
+import { createGuestRoster, GUEST_ARCHIVE_ALIASES } from './guest-roster.mjs';
 import { SPRITE_CATALOG } from './sprite-catalog.mjs';
 import { FIDELITY_SOURCES, getFighterFidelity, getMoveFidelity, getStageFidelity } from './fidelity.mjs';
 import { COSTUME_SPRITE_OVERRIDES, getCostumeFidelity } from './costume-fidelity.mjs';
@@ -431,9 +432,31 @@ export const COSTUMES = [...VARIANTS.filter(entry => entry.id !== ABSTRACTION_CA
   ...orderCostumeExtensions([...COSTUME_ADDITIONS, ...NPC_CROSSOVER_COSTUMES]), ...VARIANTS.filter(entry => entry.id === ABSTRACTION_CALM_ID),
   ...BASE_SPRITE_COSTUMES];
 
+const guests = createGuestRoster(ARCHIVE, COSTUMES, def => {
+  const kit = Object.fromEntries(Object.entries(buildExpansionKit(def)).map(([slot, entry]) =>
+    [slot, move(slot, entry.name, entry.description, entry.fields)]));
+  // The free-match guests share Encore's ten-action exhibition rules.
+  return fighter(def.id, def.name, def.title, def.role, def.color, 'cainos', kit, {
+    width: def.width, height: def.height, sprite: def.sprite, guest: true,
+    visual: { width: def.width, height: def.height, maxIllustratedWidth: def.width * 1.65 },
+  });
+});
+export const COMBAT_FIGHTERS = Object.freeze([...FIGHTERS, ...guests.fighters]);
+export const COMBAT_COSTUMES = Object.freeze([...COSTUMES, ...guests.costumes]);
+const freeModes = new Set(['versus', 'local', 'training']);
+export const rosterForMode = mode => freeModes.has(mode) ? COMBAT_FIGHTERS : FIGHTERS;
+export const costumesForMode = mode => freeModes.has(mode) ? COMBAT_COSTUMES : COSTUMES;
+const combatById = new Map(COMBAT_FIGHTERS.map(f => [f.id, f]));
+const costumeById = new Map(COMBAT_COSTUMES.map(c => [c.id, c]));
+
+export function archiveCombatAppearance(id) {
+  const target = Object.hasOwn(GUEST_ARCHIVE_ALIASES, id) ? GUEST_ARCHIVE_ALIASES[id] : id;
+  return combatById.get(target) || costumeById.get(target) || null;
+}
+
 export function equipCostume(fighter, id) {
-  const variant = COSTUMES.find(item => item.id === id && item.fighterId === fighter.id);
-  if (!variant) return fighter;
+  const variant = costumeById.get(id);
+  if (!variant || variant.fighterId !== fighter.id) return fighter;
   return { ...fighter, sprite: variant.sprite, animation: variant.animation || null,
     visual: { ...fighter.visual, ...variant.visual }, costume: variant.id };
 }
@@ -450,7 +473,7 @@ export const MODES = [
   { id: 'challenge', name: 'Défis', description: 'Six exercices avec des objectifs mesurables.' },
 ];
 
-export function getFighter(id) { return FIGHTERS.find(f => f.id === id) || FIGHTERS[0]; }
+export function getFighter(id) { return combatById.get(id) || FIGHTERS[0]; }
 export function getStage(id) { return ALL_STAGES.find(s => s.id === id) || STAGES[0]; }
 
 // Replay rules are selected from the recording's version, not the current UI.

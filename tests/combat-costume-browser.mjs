@@ -172,7 +172,6 @@ try{
   await page.locator('[data-fighter="gangle"]').click();await portraitReady(page,1,'gangle');
   assert.equal(await page.locator('#variant-1').inputValue(),'');
   await page.locator('[data-fighter="jax"]').click();
-  await page.locator('[data-stage="bigtop"]').click();
   await page.locator('.selection-summary').screenshot({path:path.join(output,'costume-selection.png')});
   checked('Player two changes independently and a new fighter resets only its own costume','Player one retains its image and choice; changing the opponent restores its original appearance.');
 

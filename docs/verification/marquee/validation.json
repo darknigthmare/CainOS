@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-03T18:23:50+00:00",
+  "baseRevision": "637d01d82ff96cda4b8a3b8f6e6390fa1a17a430",
+  "browser": "Chromium 158.0.8127.0, Playwright",
+  "viewports": [
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "reducedMotion": false
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "reducedMotion": true
+    }
+  ],
+  "preview": "Grand-Duel.mp4",
+  "screens": [
+    {
+      "device": "desktop",
+      "screen": "menu",
+      "runningCssAnimations": 8,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "desktop",
+      "screen": "roster",
+      "runningCssAnimations": 2,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "desktop",
+      "screen": "stage",
+      "runningCssAnimations": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "desktop",
+      "screen": "duel",
+      "runningCssAnimations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "mobile",
+      "screen": "menu",
+      "runningCssAnimations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "mobile",
+      "screen": "roster",
+      "runningCssAnimations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "mobile",
+      "screen": "stage",
+      "runningCssAnimations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "device": "mobile",
+      "screen": "duel",
+      "runningCssAnimations": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "browserSuites": [
+    {
+      "test": "tests/combat-selection-browser.mjs",
+      "passed": 7,
+      "failed": 0
+    },
+    {
+      "test": "tests/combat-browser.mjs",
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "test": "tests/combat-merge-browser.mjs",
+      "passed": 9,
+      "failed": 0
+    },
+    {
+      "test": "tests/combat-accessibility-browser.mjs",
+      "passed": 32,
+      "failed": 0
+    },
+    {
+      "test": "tests/combat-reduced-motion-browser.mjs",
+      "passed": 3,
+      "failed": 0
+    },
+    {
+      "test": "tests/combat-stage-art-browser.mjs",
+      "passed": 24,
+      "failed": 0
+    },
+    {
+      "test": "tests/combat-fidelity-browser.mjs",
+      "passed": 10,
+      "failed": 0
+    }
+  ],
+  "menuDuels": {
+    "mode": "training",
+    "duels": 55,
+    "distinctFighters": 110,
+    "attacksVerified": 55,
+    "protocol": "Each pair was selected in the public menu, confirmed on the arena screen and checked against the active fight snapshot. Player one started an attack with the keyboard. Positions in each pair correspond to player one and the training partner.",
+    "jsErrors": 0,
+    "httpErrors": 0,
+    "pairs": [
+      [
+        "pomni",
+        "jax"
+      ],
+      [
+        "ragatha",
+        "gangle"
+      ],
+      [
+        "zooble",
+        "kinger"
+      ],
+      [
+        "caine",
+        "bubble"
+      ],
+      [
+        "gummigoo",
+        "loolilalu"
+      ],
+      [
+        "gloinkqueen",
+        "fudge"
+      ],
+      [
+        "abstractedkaufmo",
+        "baronmildenhall"
+      ],
+      [
+        "queenie",
+        "kaufmo"
+      ],
+      [
+        "ribbit",
+        "scratch"
+      ],
+      [
+        "wormo",
+        "bizco"
+      ],
+      [
+        "rattie",
+        "spike"
+      ],
+      [
+        "pinkcyclops",
+        "yellowclown"
+      ],
+      [
+        "oyster",
+        "bulbcreature"
+      ],
+      [
+        "abel",
+        "max"
+      ],
+      [
+        "chad",
+        "orbsman"
+      ],
+      [
+        "ming",
+        "marthamildenhall"
+      ],
+      [
+        "ghostly",
+        "angel"
+      ],
+      [
+        "disappearingguy",
+        "committeemember"
+      ],
+      [
+        "shrimpnpc",
+        "chineseroomnpc"
+      ],
+      [
+        "blueai",
+        "cookiebutterfly"
+      ],
+      [
+        "gummyelephant",
+        "giantcentipede"
+      ],
+      [
+        "spudsycustomer",
+        "candyguardcyan"
+      ],
+      [
+        "candyguardblue",
+        "candyguardpurple"
+      ],
+      [
+        "gummyworm",
+        "barrelmonkey"
+      ],
+      [
+        "jeffery",
+        "mildenhallsouls"
+      ],
+      [
+        "redmannequin",
+        "orangemannequin"
+      ],
+      [
+        "yellowmannequin",
+        "magentamannequin"
+      ],
+      [
+        "cellarabstraction",
+        "aquaticabstraction"
+      ],
+      [
+        "abstractedjax",
+        "abstractedqueenie"
+      ],
+      [
+        "abstractedribbit",
+        "originalabstractedpomni"
+      ],
+      [
+        "originalabstractedragatha",
+        "originalabstractedgangle"
+      ],
+      [
+        "originalabstractedkinger",
+        "originalabstractedzooble"
+      ],
+      [
+        "mannequin",
+        "additionalvoices"
+      ],
+      [
+        "stupidburgermannequin",
+        "cerealmannequin"
+      ],
+      [
+        "peekingmannequin",
+        "bonepastor"
+      ],
+      [
+        "abigailbrooks",
+        "suzieackerman"
+      ],
+      [
+        "zoeyraghavan",
+        "rileyverselis"
+      ],
+      [
+        "grantbest",
+        "leeroymateo"
+      ],
+      [
+        "jaxfather",
+        "jaxmother"
+      ],
+      [
+        "evilpomni",
+        "eviljax"
+      ],
+      [
+        "evilragatha",
+        "evilkinger"
+      ],
+      [
+        "evilzooble",
+        "evilorbsman"
+      ],
+      [
+        "jaxmindviolent",
+        "jaxmindcomic"
+      ],
+      [
+        "jaxmindtrapped",
+        "horrorghost"
+      ],
+      [
+        "horrormonster",
+        "ragathamothershadow"
+      ],
+      [
+        "laughingshadows",
+        "gloinkstar"
+      ],
+      [
+        "gloinkcube",
+        "gloinkpyramid"
+      ],
+      [
+        "gloinkcrescent",
+        "gloinkpin"
+      ],
+      [
+        "gloinkround",
+        "sun"
+      ],
+      [
+        "moon",
+        "truthtellerfish"
+      ],
+      [
+        "liarfish",
+        "creditsfish"
+      ],
+      [
+        "healingbutterfly",
+        "themachine"
+      ],
+      [
+        "floatingworm",
+        "abigailfriendone"
+      ],
+      [
+        "abigailfriendtwo",
+        "bestchildren"
+      ],
+      [
+        "destinybest",
+        "fourthcrocodile"
+      ]
+    ]
+  },
+  "gamepad": {
+    "type": "Emulated standard controller",
+    "verified": [
+      "Confirm the focused duel button with A",
+      "Move to another fighter with the D-pad and select",
+      "Choose and confirm another arena",
+      "Return to fighters with B, restore the arena and start the duel"
+    ]
+  },
+  "builtDistributions": [
+    {
+      "distribution": "dist",
+      "entry": "/combat/",
+      "mode": "local",
+      "fighters": [
+        "sun",
+        "moon"
+      ],
+      "stage": "manor",
+      "httpErrors": [],
+      "jsErrors": [],
+      "combatPath": "/combat/",
+      "attackStarted": true,
+      "stageLabel": "Mildenhall Manor",
+      "combatFilesComparedWithSource": 97
+    },
+    {
+      "distribution": "dist-combat",
+      "entry": "/",
+      "mode": "versus",
+      "fighters": [
+        "pomni",
+        "caine"
+      ],
+      "stage": "falseexit",
+      "httpErrors": [],
+      "jsErrors": [],
+      "combatPath": "/combat/index.html?standalone=1",
+      "attackStarted": true,
+      "stageLabel": "La fausse sortie",
+      "combatFilesComparedWithSource": 97
+    }
+  ],
+  "limitations": [
+    "Desktop Chromium and mobile touch emulation. No physical controller, iOS device or Safari run.",
+    "The 55 roster duels verify selection, active combat and an attack by player one. They do not exhaust moves, move interactions or finish every possible matchup.",
+    "Screenshots, asset checks and browser runs do not certify a frame-by-frame canonical likeness to the series."
+  ],
+  "runtimeRevision": "c4b8ae5bf57ecaf1a79743a95e61aac8f0d6434f",
+  "nodeSuite": {
+    "passed": 490,
+    "failed": 0,
+    "skipped": 0
+  },
+  "appearanceRendering": {
+    "selectableAppearances": 697,
+    "baseFighters": 110,
+    "wardrobeAlternatives": 587,
+    "decodedPortraits": 697,
+    "loadedStances": 697,
+    "stanceRendersBothDirections": 1394,
+    "renderErrors": 0,
+    "appearancesWithActionDrawings": 548,
+    "appearancesUsingStaticStance": 149,
+    "reachableActionDrawings": 4555,
+    "method": "Chromium renderer fixtures for all appearances. The 55 user-interface training matches are recorded under menuDuels."
+  }
+}

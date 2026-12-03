@@ -1,0 +1,84 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("marquee/BarlowCondensed-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+:root {
+  --show-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --show-paper: #fff0d5;
+  --show-gold: #ffd35e;
+  --show-night: #161326;
+}
+.show-layer, .show-layer > div { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.show-layer { z-index: -1; }
+.show-scenery {
+  background: url("marquee/circus-grounds.webp") 62% 53% / cover no-repeat;
+  transform: scale(1.05);
+  animation: show-scenery-pan 16s ease-in-out infinite alternate;
+}
+.show-rays {
+  background: repeating-conic-gradient(from -26deg at 71% 50%,#fff3cd33 0 8deg,transparent 8deg 20deg);
+  mix-blend-mode: soft-light;
+}
+.show-ink {
+  background:
+    radial-gradient(ellipse at 3% 93%, #4f1b47cc, transparent 43%),
+    linear-gradient(100deg,#21152f 2%,#38203cfa 25%,#422649d9 38%,#422b5590 48%,#41254712 69%),
+    linear-gradient(0deg,#211829aa,transparent 38%);
+}
+.show-layer .show-orbit {
+  inset: 10% 8% 8% 51%; border: 2px dashed #fff4cd8a; border-radius: 50%;
+  transform: rotate(-15deg); box-shadow: 0 0 0 13px #ffefdb12;
+}
+.show-cast {
+  position: absolute; width: auto; max-width: none; object-fit: contain;
+  filter: drop-shadow(0 2px 0 #ffd8a1) drop-shadow(0 10px 5px #17132d77);
+  transform-origin: 48% 90%;
+  animation: show-performer 5s ease-in-out infinite alternate;
+}
+.show-jax { height: 101%; right: 4%; bottom: -16%; --tilt: 7deg; animation-delay: -3s; }
+.show-caine { height: 111%; right: 14%; bottom: -19%; --tilt: -6deg; animation-duration: 4.5s; }
+.show-pomni { height: 78%; right: 42%; bottom: -15%; --tilt: -8deg; animation-delay: -1.7s; }
+.show-sparks i { position: absolute; font: normal 35px Georgia,serif; color: #ffecaa; text-shadow: 0 1px 2px #572852; animation: show-spark 2.8s ease-in-out infinite alternate; }
+.show-sparks i:nth-child(1) { top: 16%; left: 47%; }
+.show-sparks i:nth-child(2) { top: 11%; right: 5%; font-size: 28px; animation-delay: -2s; }
+.show-sparks i:nth-child(3) { top: 58%; right: 4%; font-size: 22px; animation-delay: -.7s; }
+.show-sparks i:nth-child(4) { bottom: 20%; left: 41%; font-size: 20px; animation-delay: -1.5s; }
+.show-copy { width: max-content; max-width: 49%; animation: show-type-in .55s ease-out both; }
+.show-kicker { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font: 700 11px var(--sans); letter-spacing: .19em; color: #ffe49c; }
+.show-kicker span { width: 27px; height: 2px; background: currentColor; }
+.show-copy h1 { margin: 0 0 18px; position: relative; width: max-content; max-width: 100%; }
+.show-letters {
+  display: block;
+  width: max-content;
+  font: 800 clamp(64px,7.8vw,115px)/.78 var(--show-display);
+  letter-spacing: -.025em;
+  color: #fff0d2;
+  transform: rotate(-3deg) skew(-6deg);
+  -webkit-text-stroke: 1px #271c35;
+  paint-order: stroke fill;
+  text-shadow: 1px 1px 0 #37203d, 2px 3px 0 #37203d, 3px 5px 0 #ad536b;
+}
+.show-color { margin: 2px 0 0 7px; font-size: clamp(72px,8.7vw,129px); }
+.show-color b { display: inline-block; font: inherit; }
+.show-color b:nth-child(1) { color: #fb7882; transform: rotate(-5deg); }
+.show-color b:nth-child(2) { color: #ffce59; }
+.show-color b:nth-child(3) { color: #77d7ec; transform: rotate(3deg); }
+.show-color b:nth-child(4) { color: #ffb969; }
+.show-color b:nth-child(5) { color: #aba1f4; transform: rotate(-3deg); }
+.show-color b:nth-child(6) { color: #76d7ab; }
+.show-ribbon {
+  display: block; width: max-content; margin: 2px 0 0 auto; position: relative;
+  padding: .11em .64em .18em; color: #fff6da; border: 1px solid #ffba92;
+  background: #b52c4b; box-shadow: 2px 3px 0 #361a34;
+  font: 800 clamp(19px,1.85vw,30px)/1 var(--show-display); letter-spacing: .15em;
+  transform: rotate(-6deg) skew(-8deg);
+}
+@keyframes show-scenery-pan { from { transform: scale(1.05) translateX(-.8%); } to { transform: scale(1.09) translateX(.8%); } }
+@keyframes show-performer { from { transform: rotate(var(--tilt)) translateY(0); } to { transform: rotate(calc(var(--tilt) + 2deg)) translateY(-1.5%); } }
+@keyframes show-spark { from { opacity: .55; transform: scale(.8) rotate(-5deg); } to { opacity: 1; transform: scale(1.12) rotate(5deg); } }
+@keyframes show-type-in { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .arcade-lobby *, .arcade-lobby *::before, .arcade-lobby *::after { animation: none !important; transition: none !important; }
+}

@@ -85,6 +85,7 @@ try{
   await home();
   await page.locator('[data-mode="training"]').click();
   await page.locator('[data-fighter="jax"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-stage="manor"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(()=>window.Encore.ready,null,{polling:50});
@@ -95,7 +96,8 @@ try{
   assert.equal((await snapshot()).fighters[0].stats.starts,starts);
   await page.keyboard.press('KeyF');await advance(80);
   assert.ok((await snapshot()).fighters[0].stats.starts>starts);
-  await page.locator('main [data-action="movelist"]').click();
+  await page.locator('main [data-action="pause"]').click();
+  await page.locator('#modal [data-action="movelist"]').click();
   assert.match(await page.locator('dialog .move-table tbody tr').first().textContent(),/F/);
   await page.locator('dialog [data-action="resume"]').click();
   checked('Remapped attack reaches the engine and move list while the old key stays inactive');
@@ -167,6 +169,7 @@ try{
   assert.deepEqual(await page.evaluate(()=>window.Encore.profile),saved);
   await page.locator('[data-mode="training"]').click();
   await page.locator('[data-fighter="baronmildenhall"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-stage="cellar"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(()=>window.Encore.ready&&window.Encore.snapshot.phase==='fight');

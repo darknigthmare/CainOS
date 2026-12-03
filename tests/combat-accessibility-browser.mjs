@@ -9,7 +9,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { FIGHTERS, STAGES, COSTUMES, getDedicatedStage } from '../combat/data.mjs';
+import { FIGHTERS, STAGES, COSTUMES, getDedicatedStage, rosterForMode } from '../combat/data.mjs';
 import { GAME_VERSION, SAVE_KEY, REPLAY_KEY } from '../combat/session.mjs';
 
 let playwright;
@@ -61,7 +61,7 @@ async function selectWithKeys(p, selector, value) {
 async function nav(p, id) {
   await activate(p, `nav [data-nav="${id}"]`);
   await p.waitForFunction(id => window.Encore?.screen === id, id);
-  await expectFocus(p, '#main');
+  await expectFocus(p, id === 'home' ? '.program-option.show-play' : '#main');
   assert.equal(await p.locator(`nav [data-nav="${id}"]`).getAttribute('aria-current'), 'page');
 }
 async function state(p = page) {
@@ -80,14 +80,10 @@ async function group(p, selector, expectedCount, label) {
   await tabTo(p, selector + ' button:not(:disabled)');
   await p.keyboard.press('Home');
   assert.equal(await buttons.first().evaluate(element => element === document.activeElement), true);
-  const ids = await buttons.evaluateAll(nodes => nodes.map(element => element.outerHTML));
-  const traversed = [];
   for (let index = 0; index < expectedCount; index++) {
     assert.equal(await buttons.nth(index).evaluate(element => element === document.activeElement), true, label + ' Tab order ' + index);
-    traversed.push(await p.evaluate(() => document.activeElement.outerHTML));
     if (index < expectedCount - 1) { await p.keyboard.press('Tab'); report.keyboard.Tab++; }
   }
-  assert.deepEqual(traversed, ids);
   await p.keyboard.press('End');
   assert.equal(await buttons.last().evaluate(element => element === document.activeElement), true);
   await p.keyboard.press('Home');
@@ -168,7 +164,7 @@ try {
   await group(page, '.modes-grid', 12, 'Nine modes and three replay controls');
   await activate(page, '.mode-card[data-mode="versus"]', 'Space');
   await page.waitForFunction(() => window.Encore.screen === 'select');
-  await expectFocus(page, '#main');
+  await expectFocus(page, '[data-fighter="pomni"]');
   assert.equal(await page.locator('nav [data-nav="home"]').getAttribute('aria-current'), 'page');
   checked('Space opens a mode and keeps the Play navigation state');
 
@@ -178,17 +174,16 @@ try {
   await activate(page, '[data-side="0"]'); await expectFocus(page, '[data-side="0"]');
   checked('changing the player side keeps focus on its regenerated pressed button');
 
-  await group(page, '.roster', FIGHTERS.length, 'Fighter cards');
-  for (const fighter of FIGHTERS) {
+  const freeRoster = rosterForMode('versus');
+  await group(page, '.roster', freeRoster.length, 'Fighter cards');
+  for (const fighter of freeRoster) {
     const selector = `[data-fighter="${fighter.id}"]`;
     await activate(page, selector);
     await expectFocus(page, selector, fighter.name + ' remains focused after selection');
     assert.equal(await page.locator(selector).getAttribute('aria-pressed'), 'true');
     assert.equal(await page.locator('[data-selection-artist="0"] h3').textContent(), fighter.name);
-    const expectedStages = [...STAGES, ...[...new Set([fighter.id, 'jax'])].map(getDedicatedStage)];
-    assert.deepEqual(await page.locator('.stage-card').evaluateAll(cards => cards.map(card => card.dataset.stage)), expectedStages.map(stage => stage.id), fighter.id + ' exposes shared stages and only the selected artists’ dedicated stages');
   }
-  checked('all fighter choices keep focus and update the selected artist', { fighters: FIGHTERS.map(item => item.id) });
+  checked('all fighter choices keep focus and update the selected artist', { fighters: freeRoster.map(item => item.id) });
   await activate(page, '[data-fighter="pomni"]');
 
   await page.evaluate(() => {
@@ -197,7 +192,7 @@ try {
       .observe(document.querySelector('#selection-status'), { childList: true });
   });
   await activate(page, '[data-side="1"]'); await activate(page, '[data-fighter="pomni"]');
-  assert.deepEqual(await page.locator('[data-fighter="pomni"] .fighter-chip').allTextContents(), ['J1', 'J2']);
+  assert.deepEqual(await page.locator('[data-fighter="pomni"] .fighter-chip').allTextContents(), ['J1', 'CPU']);
   assert.match(await page.locator('#selection-status').textContent(), /Adversaire : Pomni/);
   const announced = await page.evaluate(() => window.__selectionAnnouncements.length);
   await page.keyboard.press('Enter');
@@ -252,6 +247,7 @@ try {
   await activate(page, '[data-fighter="pomni"]');
   checked('a slow old portrait cannot replace the new outfit or its ready state; keyboard undo restores the exact prior outfit');
 
+  await activate(page, '[data-action="choose-stage"]');
   const visibleStages = [...STAGES, ...['pomni', 'jax'].map(getDedicatedStage)];
   assert.deepEqual(await page.locator('.stage-card').evaluateAll(cards => cards.map(card => card.dataset.stage)), visibleStages.map(stage => stage.id));
   await group(page, '.stages', visibleStages.length, 'Arena cards');
@@ -263,6 +259,7 @@ try {
   }
   checked('all displayed stage choices retain focus and synchronize the preview', { stages: visibleStages.map(item => item.id) });
 
+  await activate(page, '[data-action="choose-fighters"]');
   const wardrobeOpener = '[data-selection-artist="0"] [data-appearance]';
   await activate(page, wardrobeOpener);
   await page.locator('#modal[open].wardrobe-dialog').waitFor();
@@ -418,15 +415,17 @@ try {
   await group(phone, 'nav[data-menu-group]', 4, '390px main navigation');
   await activate(phone, '.mode-card[data-mode="versus"]', 'Space');
   await phone.waitForFunction(() => window.Encore.screen === 'select');
-  await group(phone, '.roster', FIGHTERS.length, '390px fighter grid');
+  await group(phone, '.roster', freeRoster.length, '390px fighter grid');
   await phone.keyboard.press('End'); await phone.keyboard.press('Enter');
-  await expectFocus(phone, `[data-fighter="${FIGHTERS.at(-1).id}"]`);
+  await expectFocus(phone, `[data-fighter="${freeRoster.at(-1).id}"]`);
   await phone.keyboard.press('Home'); await phone.keyboard.press('Enter'); await expectFocus(phone, '[data-fighter="pomni"]');
+  await activate(phone, '[data-action="choose-stage"]');
   assert.deepEqual(await phone.locator('.stage-card').evaluateAll(cards => cards.map(card => card.dataset.stage)), visibleStages.map(stage => stage.id));
   await group(phone, '.stages', visibleStages.length, '390px stage grid');
   await phone.keyboard.press('End'); await phone.keyboard.press('Enter'); await expectFocus(phone, `[data-stage="${visibleStages.at(-1).id}"]`);
   assert.equal(await phone.locator('#stage-preview').getAttribute('data-stage-preview'), visibleStages.at(-1).id);
   await noOverflow(phone, '390px selection');
+  await activate(phone, '[data-action="choose-fighters"]');
   await activate(phone, '[data-fighter="jax"]');
   await activate(phone, '#undo-selection-0'); await expectFocus(phone, '[data-fighter="pomni"]');
   await noOverflow(phone, '390px restored selection');

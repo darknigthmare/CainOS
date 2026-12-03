@@ -24,11 +24,12 @@ const browser = await playwright.chromium.launch({
 const report = { checks: [], stages: [], props: [], fullScenes: [], errors: [] };
 const check = name => { report.checks.push({ name, pass: true }); console.log('PASS ' + name); };
 try {
-  const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'block' });
+  const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
   const page = await context.newPage();
   page.on('pageerror', e => report.errors.push(e.message));
   await page.goto(base + '/combat/');
   await page.locator('.mode-card[data-mode="training"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   const rebuiltIds = ['falseexit', 'undermap', 'kingdom', 'spudsy', 'bigtop', 'candy', 'manor', 'cellar', 'void', 'lake', 'gloink', 'grounds', 'backstage'];
   assert.deepEqual(Object.keys(REBUILT_STAGE_SCENES).sort(), [...rebuiltIds].sort(),
     'The full-scene contract must cover exactly the thirteen rebuilt arenas');

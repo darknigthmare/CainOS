@@ -85,6 +85,7 @@ try {
   };
   const startTraining = async () => {
     await page.locator('.mode-card[data-mode="training"]').click();
+    await page.locator('[data-action="choose-stage"]').click();
     await page.locator('[data-stage="training"]').click();
     await page.locator('[data-action="start"]').click();
     await page.waitForFunction(() => window.Encore.ready, null, { polling: 50 });

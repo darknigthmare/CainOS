@@ -141,3 +141,26 @@ test('disconnecting a suspended controller does not block its replacement or mov
   const inputs = controls.poll([], true);
   assert.equal(inputs[0].left, true); assert.equal(inputs[1].slot, 'light');
 }));
+
+test('frozen training polls View and Start without consuming a buffered strike', () => withDevices(({ controls, document, pads, pauses, setEnabled }) => {
+  pads.push(pad(0)); controls.poll();
+  document.emit('keydown', { code: 'KeyJ' });
+  document.emit('keyup', { code: 'KeyJ' });
+  const steps = [];
+  const step = () => steps.push(controls.poll()[0].slot);
+  controls.pollFrozenTraining(step);
+  pads[0].buttons[8].pressed = true;
+  controls.pollFrozenTraining(step); controls.pollFrozenTraining(step);
+  assert.deepEqual(steps, ['light']);
+  pads[0].buttons[8].pressed = false; controls.pollFrozenTraining(step);
+  pads[0].buttons[8].pressed = true; controls.pollFrozenTraining(step);
+  assert.deepEqual(steps, ['light', null]);
+  pads[0].buttons[9].pressed = true; controls.pollFrozenTraining(step);
+  assert.equal(pauses(), 1);
+  setEnabled(false);
+  assert.equal(controls.pollMenu(20,{pauseMenu:true}), null);
+  pads[0].buttons.forEach(button => { button.pressed = false; });
+  controls.pollMenu(40,{pauseMenu:true});
+  pads[0].buttons[9].pressed = true;
+  assert.equal(controls.pollMenu(60,{pauseMenu:true}), 'resume');
+}));

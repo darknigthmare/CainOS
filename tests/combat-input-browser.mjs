@@ -42,6 +42,7 @@ const canvas = () => page.locator('#arena').focus();
 const click = action => page.locator(`[data-action="${action}"]`).click();
 async function start(mode) {
   await page.locator(`.mode-card[data-mode="${mode}"]`).click();
+  await click('choose-stage');
   await click('start');
   await page.waitForFunction(() => window.Encore.ready, null, { polling: 50 });
   await advance(1900);

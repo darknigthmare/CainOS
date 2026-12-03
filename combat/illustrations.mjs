@@ -89,7 +89,7 @@ export function loadFighterIllustration(kind, fighter, pose) {
   // fighter's simulation ID and carry their chosen appearance in costume.
   const archiveOverride = kind === 'selection' && !fighter?.costume
     ? focusArchivePortraitOverride(fighter?.id, published) : null;
-  const appearanceId = archiveOverride?.appearanceId || fighter?.costume || fighter?.id;
+  const appearanceId = archiveOverride?.appearanceId || fighter?.sprite?.illustrationId || fighter?.costume || fighter?.id;
   if (!appearanceId || typeof Image === 'undefined') return null;
   const cache = frames[kind], key = kind === 'poses' ? appearanceId + '/' + pose : appearanceId;
   if (cache.has(key)) {
@@ -99,7 +99,8 @@ export function loadFighterIllustration(kind, fighter, pose) {
     return frame;
   }
   const directory = fighter.sprite?.crossoverDirectory;
-  const path = archiveOverride?.path || illustrationPath(directory
+  const declared = kind === 'stance' ? fighter.sprite?.stanceArt : kind === 'selection' ? fighter.sprite?.selectionArt : null;
+  const path = archiveOverride?.path || (published.has(declared) ? declared : null) || illustrationPath(directory
     ? `${directory}/${kind === 'poses' ? pose : kind}`
     : `../assets/encore/${kind}/${key}`);
   if (!path) return null;
@@ -107,7 +108,9 @@ export function loadFighterIllustration(kind, fighter, pose) {
     if (performance.now() < retryAt.get(path)) return null;
     retryAt.delete(path);
   }
-  if (!pending.has(path)) {
+  // A guest portrait and its stance can use the same original at different resolutions.
+  const request = kind + '/' + key;
+  if (!pending.has(request)) {
     const nativeFacing = archiveOverride?.nativeFacing || (fighter.sprite?.baseOnly === true
       ? (fighter.sprite.nativeFacing === -1 ? -1 : 1)
       : getCostumeNativeFacing(appearanceId, kind === 'poses' ? pose : kind));
@@ -115,18 +118,18 @@ export function loadFighterIllustration(kind, fighter, pose) {
       if (frame) {
         if (cache.size >= limits[kind].count) cache.delete(cache.keys().next().value);
         cache.set(key, frame);
-      } else if (kind === 'poses' || directory) {
+      } else {
         // drawActor can ask again every video frame while offline.
         retryAt.set(path, performance.now() + 5000);
       }
       return frame;
-    }).finally(() => pending.delete(path));
-    pending.set(path, task);
+    }).finally(() => pending.delete(request));
+    pending.set(request, task);
     // Retaining the promise for a decoding slot must not retain its last texture.
     decoders[nextDecoder] = task.then(() => {}, () => {});
     nextDecoder = (nextDecoder + 1) % decoders.length;
   }
-  return pending.get(path);
+  return pending.get(request);
 }
 
 /** Queue only the current pair, two drawings at a time, after the duel can start. */
@@ -150,5 +153,6 @@ export function actionIllustration(fighter, pose) {
 }
 
 export function standingIllustration(fighter) {
-  return frames.stance.get(fighter.costume || fighter.id);
+  const frame = loadFighterIllustration('stance', fighter);
+  return frame?.canvas ? frame : null;
 }

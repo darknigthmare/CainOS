@@ -1,0 +1,276 @@
+/* The match owns the game's viewport, including when Encore runs in the CainOS window. */
+body[data-screen="fight"] {
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #10101a;
+}
+body[data-screen="fight"] > :is(.masthead, .menu-keyboard-help, .site-footer, .skip-link) { display: none; }
+body[data-screen="fight"] #main.combat-main {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  min-height: 0;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #10101a;
+}
+#main.combat-main .ring-screen {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  box-sizing: border-box;
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  border: 0;
+  border-radius: 0;
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: #151321;
+}
+.ring-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(20px) saturate(.76) brightness(.37);
+  transform: scale(1.1);
+  pointer-events: none;
+}
+.ring-view {
+  position: relative;
+  display: grid;
+  flex: 1 1 0;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  container-type: size;
+}
+#main .ring-view .arena-stage {
+  width: min(100cqw, 177.77778cqh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  min-width: 0;
+}
+#main .ring-view #arena { width: 100%; height: 100%; aspect-ratio: 16 / 9; display: block; }
+#main .ring-view #arena:focus { outline: 0; }
+#main .ring-view #arena:focus-visible { outline: 2px solid #ffdb88; outline-offset: -2px; }
+.ring-screen .hud {
+  z-index: 1;
+  top: max(12px, env(safe-area-inset-top));
+  left: max(4%, env(safe-area-inset-left));
+  right: max(4%, env(safe-area-inset-right));
+  gap: clamp(8px, 2vw, 26px);
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+}
+.ring-screen .hud-player { min-width: 0; }
+.ring-screen .hud-name > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ring-screen .hud-name, .ring-screen .hud-bars-meta { text-shadow: 0 1px 3px #0c0b14, 0 0 5px #0c0b14; }
+.ring-screen .hud-timer { min-width: 48px; }
+.ring-screen .fight-toolbar {
+  position: absolute;
+  z-index: 3;
+  inset: auto max(16px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  margin: 0;
+  gap: 8px;
+  pointer-events: none;
+}
+.ring-screen .fight-caption, .ring-screen .ring-pause {
+  width: auto;
+  flex: 0 1 auto;
+  color: #fff7e4;
+  background: #171321e8;
+  border: 1px solid #88708d;
+  border-radius: 5px;
+  font: 700 clamp(10px, 1vw, 15px)/1.2 var(--sans);
+}
+.ring-screen .fight-caption { max-width: 65%; padding: 5px 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ring-screen .ring-pause { min-height: 38px; padding: 6px 13px; pointer-events: auto; }
+.ring-screen .ring-pause span {
+  display: inline-block;
+  width: .62em;
+  height: .85em;
+  margin-right: .2em;
+  vertical-align: -.08em;
+  border-inline: .18em solid #ffd471;
+}
+.ring-screen .ring-pause:focus-visible { outline-offset: -1px; }
+.ring-screen .challenge-progress {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: 50px;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 65%;
+  margin: 0;
+  background: #191628e8;
+  border-radius: 5px;
+}
+.ring-screen .fight-bottom { bottom: 11%; }
+.enhanced-readability .ring-screen .hud {
+  position: static;
+  flex: 0 0 auto;
+  order: 0;
+  padding: 8px clamp(10px,2vw,28px);
+}
+.enhanced-readability .ring-screen .hud-name { min-height: 0; margin-bottom: 3px; }
+.enhanced-readability .ring-screen .readability-status { min-height: 1.4em; margin-block: 2px; }
+.enhanced-readability .ring-screen .hud-bars-meta { margin-top: 3px; }
+
+.ring-screen .ring-deck {
+  --pad-key: clamp(38px, 5vw, 52px);
+  z-index: 2;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin: 0;
+  gap: 8px;
+  pointer-events: none;
+}
+.ring-screen .touch-move, .ring-screen .touch-buttons {
+  display: grid;
+  gap: 3px;
+  align-items: stretch;
+  grid-auto-rows: minmax(36px, var(--pad-key));
+}
+.ring-screen .touch-move {
+  grid-template-columns: repeat(3,var(--pad-key));
+  grid-template-areas: "guard jump dash" "left down right";
+}
+.touch-move [data-control="guard"] { grid-area: guard; }
+.touch-move [data-control="jump"] { grid-area: jump; }
+.touch-move [data-control="dash"] { grid-area: dash; }
+.touch-move [data-control="left"] { grid-area: left; }
+.touch-move [data-control="down"] { grid-area: down; }
+.touch-move [data-control="right"] { grid-area: right; }
+.ring-screen .touch-buttons { grid-template-columns: repeat(4, var(--pad-key)); }
+.ring-screen .ring-deck button {
+  min-width: 0;
+  min-height: 0;
+  padding: 2px;
+  color: #fff9e8;
+  border: 1px solid #d5bdc8;
+  border-radius: 11px;
+  background: #252034dc;
+  font: 700 clamp(9px,1.2vw,12px)/1.12 var(--sans);
+  pointer-events: auto;
+  -webkit-touch-callout: none;
+}
+.ring-screen .touch-move button:is([data-control="left"],[data-control="right"],[data-control="down"],[data-control="jump"]) { font-size: 20px; }
+.ring-screen .ring-deck .accent { background: #7e3455ec; border-color: #ffcada; }
+.ring-screen .ring-deck .guard { background: #286156eb; }
+.ring-screen .ring-deck .pressed { background: #ffd16f; color: #22172a; }
+
+@media (orientation: landscape) {
+  .ring-screen .challenge-progress {
+    top: max(env(safe-area-inset-top),clamp(94px,14vh,154px));
+    bottom: auto;
+    max-width: calc(100% - 20px);
+    padding-block: 5px;
+  }
+  .enhanced-readability .ring-screen .hud { order: -2; }
+  .enhanced-readability .ring-screen .challenge-progress {
+    position: static; order: -1; flex: 0 0 auto; width: 100%; max-width: none; transform: none;
+  }
+  .ring-screen .ring-deck {
+    position: absolute;
+    inset: auto max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
+  }
+  .ring-screen.has-touch .fight-toolbar {
+    inset-inline: 0;
+    justify-content: center;
+    bottom: max(8px,env(safe-area-inset-bottom));
+  }
+  .ring-screen.has-touch .fight-caption { max-width: min(29vw, 400px); }
+}
+@media (orientation: portrait) {
+  .ring-screen .hud {
+    position: static;
+    flex: 0 0 auto;
+    width: 100%;
+    padding: clamp(10px,2vh,20px) 11px 10px;
+    background: linear-gradient(#171321f4,#201a2bdf);
+    border-bottom: 1px solid #a77c86;
+  }
+  .ring-screen .hud-name { font-size: clamp(12px,3vw,18px); margin-bottom: 5px; }
+  .ring-screen .hud-name span:last-child { font-size: 9px; }
+  .ring-screen .hud-bars-meta { font-size: clamp(8px,2vw,11px); }
+  .ring-screen .round-pips { font-size: 11px; }
+  .ring-screen .hud-timer { font-size: 25px; }
+  .ring-screen .hud-timer small { font-size: 8px; }
+  .ring-screen .fight-toolbar { position: static; flex: 0 0 auto; padding: 5px 10px; background: #20192bdf; }
+  .ring-screen .fight-caption { max-width: 75%; white-space: normal; }
+  .ring-screen .ring-deck {
+    --pad-key: clamp(38px,11.7vw,62px);
+    flex: 0 0 auto;
+    padding: 10px 9px max(12px,1.8vh);
+    background: linear-gradient(#191625e8,#22192b);
+    border-top: 1px solid #856c81;
+  }
+  .ring-screen .challenge-progress { position: static; flex: 0 0 auto; width: 100%; max-width: none; transform: none; }
+  .ring-screen .challenge-progress > span:first-child { flex: 1 1 auto; }
+  .ring-screen .challenge-progress progress { flex: 0 1 50px; min-width: 20px; }
+  .ring-screen .fight-announcement span { font-size: 11px; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .ring-screen .hud { top: max(5px,env(safe-area-inset-top)); left: 2%; right: 2%; }
+  .ring-screen .hud-name { font-size: 13px; margin: 0 0 2px; }
+  .ring-screen .hud-bars-meta { font-size: 9px; }
+  .ring-screen .round-pips { margin-top: 2px; font-size: 9px; }
+  .ring-screen .ring-deck { --pad-key: clamp(36px,10.9vh,48px); }
+  .ring-screen .ring-pause { min-height: 32px; }
+  .enhanced-readability .ring-screen .hud { padding: 4px 9px; }
+  .enhanced-readability .ring-screen .hud-player { display: grid; grid-template-columns: minmax(0,1fr) auto; column-gap: 6px; }
+  .enhanced-readability .ring-screen .hud-name { grid-column: 1 / -1; flex-direction: row; margin: 0; }
+  .enhanced-readability .ring-screen .gauge-label { grid-column: 1; font-size: 10px; margin: 0; }
+  .enhanced-readability .ring-screen .hud-player > [role="meter"] { grid-column: 2; min-width: 48px; align-self: center; height: 7px; margin: 0; }
+  .enhanced-readability .ring-screen .readability-status { grid-column: 1 / -1; margin: 0; }
+  .enhanced-readability .ring-screen .hud-bars-meta { grid-column: 1; }
+}
+@media (max-width: 349px) and (orientation:portrait) {
+  .ring-screen .ring-deck { --pad-key: min(38px,calc((100vw - 34px)/7)); padding-inline: 4px; }
+  .ring-screen .hud { padding-inline: 6px; gap: 4px; }
+}
+
+@media (orientation: landscape) and (max-width: 600px) {
+  .ring-screen.has-touch .fight-toolbar {
+    bottom: max(3px,env(safe-area-inset-bottom));
+    inset-inline: 31% 36%;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .ring-screen.has-touch .fight-caption { max-width: 100%; }
+}
+
+@media (orientation: portrait) and (max-height: 640px) {
+  .enhanced-readability .ring-screen .hud { padding-block: 5px; }
+  .enhanced-readability .ring-screen .hud-player {
+    display: grid; grid-template-columns: minmax(0,1fr) 27%; column-gap: 3px; align-content: start;
+  }
+  .enhanced-readability .ring-screen .hud-name {
+    grid-column: 1 / -1; flex-direction: row; flex-wrap: nowrap; align-items: center; margin-bottom: 1px;
+  }
+  .enhanced-readability .ring-screen .hud-name .hud-player-id { flex: 0 0 auto; }
+  .enhanced-readability .ring-screen .gauge-label { grid-column: 1; margin: 0; gap: 2px; }
+  .enhanced-readability .ring-screen .gauge-label b { font-size: 10px; }
+  .enhanced-readability .ring-screen .hud-player > [role="meter"] { grid-column: 2; align-self: center; height: 7px; margin: 0; }
+  .enhanced-readability .ring-screen .hud-bars-meta, .enhanced-readability .ring-screen .readability-status {
+    grid-column: 1 / -1; min-height: 0; margin: 1px 0;
+  }
+}
