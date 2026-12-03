@@ -85,6 +85,7 @@ try{
   await home();
   await page.locator('[data-mode="training"]').click();
   await page.locator('[data-fighter="jax"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-stage="manor"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(()=>window.Encore.ready,null,{polling:50});
@@ -167,6 +168,7 @@ try{
   assert.deepEqual(await page.evaluate(()=>window.Encore.profile),saved);
   await page.locator('[data-mode="training"]').click();
   await page.locator('[data-fighter="baronmildenhall"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-stage="cellar"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(()=>window.Encore.ready&&window.Encore.snapshot.phase==='fight');

@@ -53,7 +53,7 @@ function mockedCanvas(t, delayedId) {
 function previewRecorder() {
   const renderer = Object.create(CombatRenderer.prototype), draws = [];
   Object.assign(renderer, {
-    canvas: { isConnected: true }, stageArt: new Map(), previewRequest: 0,
+    canvas: { isConnected: true }, stageArt: new Map(), backgrounds: new Map(), previewRequest: 0,
     render(_state, options) { draws.push(options.stage.id); },
     projectileArt: { preload: async () => {} },
   });

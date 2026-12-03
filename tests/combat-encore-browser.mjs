@@ -85,6 +85,7 @@ async function enterTournament() {
 async function start(mode, fighter = 'jax') {
   await page.locator(`.mode-card[data-mode="${mode}"]`).click();
   await page.locator(`[data-fighter="${fighter}"]`).click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('#select-difficulty').selectOption('easy');
   await page.locator('[data-action="start"]').click();
   if (await page.locator('#modal [data-action="start-new"]').count()) await page.locator('#modal [data-action="start-new"]').click();
@@ -351,6 +352,7 @@ try {
   await home();
   const preserved = await profile();
   await page.locator('.mode-card[data-mode="tournament"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();
   assert.ok(await page.locator('#modal [data-action="start-new"]').isVisible());
   assert.deepEqual(await profile(), preserved);

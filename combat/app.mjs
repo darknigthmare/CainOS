@@ -1,6 +1,9 @@
+import { marqueeHome } from './marquee.mjs';
 import { CROSSOVER_VISITS, visitCostumes, visitIllustration } from './crossover-visits.mjs';
 import { CROSSOVER_SERIES, CROSSOVER_STYLES, crossoverStylesFor, matchesCostumeFilter } from './crossovers.mjs';
-import { FIGHTERS, STAGES, ALL_STAGES, COSTUMES, VARIANTS, ARCHIVE, MOVE_SLOTS, SLOT_LABELS, equipCostume as costume, getFighter, getReplayFighter, getStage, getDedicatedStage } from './data.mjs';
+import { FIGHTERS, STAGES, ALL_STAGES, COSTUMES, COMBAT_FIGHTERS, COMBAT_COSTUMES, archiveCombatAppearance, ARCHIVE, MOVE_SLOTS, SLOT_LABELS, equipCostume as costume, getFighter, getReplayFighter, getStage, getDedicatedStage } from './data.mjs';
+import { rosterForMode, costumesForMode } from './data.mjs';
+import { paintRosterThumbnail } from './selection-thumbnails.mjs';
 import { getFidelitySources, getIllustratedFighterFidelity } from './fidelity.mjs';
 import { CombatEngine, FIXED_DT } from './engine.mjs';
 import { CombatRenderer, drawPortrait } from './render.mjs';
@@ -108,17 +111,19 @@ function prepareMenuGroups(scope) {
 }
 function setScreen(next) {
   if (next !== 'archives') { clearTimeout(searchTimer); searchTimer = null; }
-  if (screen === 'select' && next !== 'select') resetSelectionPresentation();
+  if (screen === 'select' && next !== 'select') { resetSelectionPresentation(); stageProjector = null; }
   const changed = screen !== next;
   const previousFocus = changed ? null : rememberFocus(main);
   screen = next; currentObserver?.disconnect();
+  document.body.dataset.screen = next;
   main.classList.toggle('combat-main', next === 'fight');
   document.querySelectorAll('.masthead [data-nav]').forEach(button => {
     const selected = button.dataset.nav === next || button.dataset.nav === 'home' && ['select','fight','challenges','visits'].includes(next);
     button.classList.toggle('active', selected);
     if (selected) button.setAttribute('aria-current', 'page'); else button.removeAttribute('aria-current');
   });
-  if (next !== 'fight') main.scrollIntoView({ block:'start' });
+  if (next === 'home') window.scrollTo(0, 0);
+  else if (next !== 'fight') main.scrollIntoView({ block:'start' });
   if (next !== 'fight') queueMicrotask(() => {
     if (screen !== next) return;
     prepareMenuGroups(main);
@@ -151,9 +156,9 @@ function closeDialog() {
 }
 function title(eyebrow, heading, description='') { return `<div class="page-title"><span class="ticket-label">${escapeHTML(eyebrow)}</span><h1>${escapeHTML(heading)}</h1>${description ? `<p>${escapeHTML(description)}</p>` : ''}</div>`; }
 async function paintPortrait(canvas) {
-  const item = COSTUMES.find(f => f.id === canvas.dataset.portrait) || ARCHIVE.find(f => f.id === canvas.dataset.portrait) || getFighter(canvas.dataset.portrait);
-  // Keep the selected costume's identity when loading its portrait.
-  const fighter = FIGHTERS.find(f => f.id === item.id) || item;
+  const id = canvas.dataset.portrait;
+  const fighter = archiveCombatAppearance(id) || ARCHIVE.find(item => item.id === id);
+  if (!fighter) return;
   const selected = screen === 'select' && canvas.closest('[data-selection-artist]');
   const side = selected ? Number(selected.dataset.selectionArtist) : null;
   const choice = selected ? { fighterId: fighter.fighterId || fighter.id, variantId: fighter.fighterId ? fighter.id : '' } : null;
@@ -161,20 +166,23 @@ async function paintPortrait(canvas) {
   if (request !== null) updateSelectionPortraitStatus(side);
   let available = false;
   try {
-    available = await drawPortrait(canvas, fighter, { selection: ['select', 'home', 'archives'].includes(screen) || (screen === 'codex' && fighter.id === 'max') });
+    available = await drawPortrait(canvas, fighter, { selection: ['select', 'stage', 'home', 'archives'].includes(screen) || (screen === 'codex' && fighter.id === 'max') });
     if (!available) throw new Error('Portrait indisponible');
   } catch { canvas.setAttribute('aria-label', `${fighter.name} — illustration indisponible`); }
   if (selected && canvas.isConnected && screen === 'select' && selectionPresentation.finishPortrait(side, request, available)) updateSelectionPortraitStatus(side);
 }
 function portraits() {
   const nodes = main.querySelectorAll('canvas[data-portrait]');
-  const load = canvas => { void paintPortrait(canvas); };
+  const load = async canvas => {
+    if (canvas.closest('.fighter-card') && await paintRosterThumbnail(canvas, canvas.dataset.portrait)) return;
+    if (canvas.isConnected) await paintPortrait(canvas);
+  };
   if ('IntersectionObserver' in window) {
     currentObserver = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { load(entry.target); currentObserver.unobserve(entry.target); } }), { rootMargin:'160px' });
     nodes.forEach(node => currentObserver.observe(node));
   } else nodes.forEach(load);
 }
-function portraitMarkup(id, className='', width=200, height=230) { return `<canvas class="${className}" width="${width}" height="${height}" data-portrait="${escapeHTML(id)}" role="img" aria-label="${escapeHTML(FIGHTERS.find(f=>f.id===id)?.name || ARCHIVE.find(f=>f.id===id)?.name || COSTUMES.find(f=>f.id===id)?.name || id)}"></canvas>`; }
+function portraitMarkup(id, className='', width=200, height=230) { return `<canvas class="${className}" width="${width}" height="${height}" data-portrait="${escapeHTML(id)}" role="img" aria-label="${escapeHTML(rosterForMode('training').find(f=>f.id===id)?.name || ARCHIVE.find(f=>f.id===id)?.name || costumesForMode('training').find(f=>f.id===id)?.name || id)}"></canvas>`; }
 
 function archivePortraitMarkup(item) {
   const parts = archiveSelectionParts(item.id);
@@ -184,9 +192,10 @@ function archivePortraitMarkup(item) {
 
 function renderHome() {
   active = null; controls.clear(); setScreen('home');
-  main.innerHTML = `${profileRecoveryMarkup()}<section class="hero"><div class="hero-copy"><span class="ticket-label">CAINOS PRÉSENTE · ENTRÉE LIBRE</span><h1>LE SPECTACLE<em>RECOMMENCE.</em></h1><p>Les mêmes visages. De nouvelles rivalités.<br>Entre dans l’arène et invente ton prochain grand numéro.</p><div class="hero-bottom"><button class="primary" data-mode="versus">ENTRER EN SCÈNE &nbsp; ↗</button><div class="hero-stats"><span><b>${FIGHTERS.length}</b>ARTISTES</span><span><b>${STAGES.length}</b>ARÈNES</span><span><b>${MODES.length}</b>MODES</span></div></div></div><div class="hero-poster" aria-label="Pomni contre Jax"><span class="poster-title">THE AMAZING DIGITAL CIRCUS</span><span class="poster-star a" aria-hidden="true">✧</span><span class="poster-star b" aria-hidden="true">✦</span>${portraitMarkup('pomni','poster-art first',300,350)}${portraitMarkup('jax','poster-art second',300,350)}<span class="poster-vs">VS</span><span class="poster-badge">LE GRAND DUEL</span></div></section>
-    ${checkpointBanner()}<section aria-labelledby="modes-title"><div class="section-heading"><h2 id="modes-title">Choisis ton numéro</h2><button class="secondary" data-action="visits">Escales GLITCH ↗</button></div><div class="modes-grid">${MODES.map(m=>`<button class="mode-card" data-mode="${m.id}"><span class="eyebrow">${m.eyebrow}</span><span class="mode-icon" aria-hidden="true">${m.icon}</span><h3>${m.name}</h3><p>${m.description}</p><span class="card-label">${m.label}</span><span class="mode-arrow" aria-hidden="true">↗</span></button>`).join('')}<div class="mode-card replay-card"><span class="eyebrow">LES ARCHIVES DU SPECTACLE</span><span class="mode-icon" aria-hidden="true">▷</span><h3>Revoir la dernière scène</h3><p>Ton dernier duel enregistré, image par image.</p><div class="replay-actions"><button data-action="last-replay">Revoir</button><button data-action="import-replay">Importer</button><button data-action="export-replay">Exporter</button></div></div></div></section>`;
-  portraits();
+  main.innerHTML = marqueeHome({
+    modes: MODES, fighters: COMBAT_FIGHTERS.length, stages: STAGES.length,
+    recovery: profileRecoveryMarkup(), checkpoint: checkpointBanner()
+  });
 }
 function renderVisits(world = CROSSOVER_VISITS[0].world) {
   const visit = CROSSOVER_VISITS.find(entry => entry.world === world);
@@ -208,6 +217,11 @@ function playVisit(world) {
 function chooseMode(mode) {
   if (!MODES.some(m=>m.id===mode)) return;
   selection.mode = mode; selection.side = 0;
+  const roster = rosterForMode(mode);
+  for (const [side, id] of selection.fighters.entries()) {
+    if (!roster.some(item => item.id === id)) selection.fighters[side] = roster[side].id;
+    if (!costumesForMode(mode).some(item => item.fighterId === selection.fighters[side] && item.id === selection.variants[side])) selection.variants[side] = '';
+  }
   resetSelectionPresentation();
   if (mode === 'challenge') renderChallenges(); else renderSelect();
 }
@@ -215,27 +229,154 @@ function renderChallenges() {
   setScreen('challenges');
   main.innerHTML = `${title('LES DÉFIS DE CAINE','Une petite démonstration ?','Chaque défi est un exercice indépendant de 60 secondes. Toutes les techniques restent disponibles dès le départ.')}<div class="challenge-list">${CHALLENGES.map((c,i)=>`<button class="challenge-card" data-challenge="${c.id}"><span class="eyebrow">EXERCICE 0${i+1}</span><h3>${c.name}</h3><p>${c.text}</p><span class="badge ${profile.challenges.includes(c.id)?'success':''}">${profile.challenges.includes(c.id)?'✦ RÉUSSI':'ENTRER EN PISTE ↗'}</span></button>`).join('')}</div>`;
 }
-function renderSelect() {
+const singleSelection = () => [...PROGRAM_MODES, 'challenge'].includes(selection.mode);
+const searchText = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+function selectionHeading(mode, stageStep) {
+  const steps = ['Artistes', 'Arène', 'Combat'];
+  return `<header class="show-heading"><div><span class="show-mode">${escapeHTML(mode.name)}</span><h1>${stageStep ? 'L’arène' : 'Les artistes'}<span aria-hidden="true">.</span></h1></div>
+    <ol class="show-steps" aria-label="Préparation du combat">${steps.map((label, i) => `<li ${i === Number(stageStep) ? 'aria-current="step"' : ''}><span>${i + 1}</span>${label}</li>`).join('')}</ol></header>`;
+}
+function rosterChips(fighterId) {
+  return (selection.fighters[0] === fighterId ? '<span class="fighter-chip">J1</span>' : '')
+    + (!singleSelection() && selection.fighters[1] === fighterId ? `<span class="fighter-chip p2">${selection.mode === 'local' ? 'J2' : selection.mode === 'training' ? 'MAN.' : 'CPU'}</span>` : '');
+}
+function rosterCard(fighter) {
+  return `<button class="fighter-card" data-fighter="${fighter.id}" data-search="${escapeHTML(searchText(fighter.name))}" style="--fighter-color:${fighter.color}" aria-label="Choisir ${escapeHTML(fighter.name)}">
+    ${portraitMarkup(fighter.id, '', 96, 100)}<strong>${escapeHTML(fighter.name)}</strong><span class="fighter-chips">${rosterChips(fighter.id)}</span></button>`;
+}
+function selectionWardrobe(side) {
+  const fighter = getFighter(selection.fighters[side]);
+  return costumePicker(fighter, 'variant-' + side, 'Tenue · ' + selectionSideName(side), selection.variants[side]);
+}
+function programBill(mode) {
+  const challenge = CHALLENGES.find(item => item.id === selection.challenge);
+  const story = selection.mode === 'story' && getStoryRoute(selection.fighters[0]);
+  const heading = selection.mode === 'challenge' ? challenge.name : story ? story.title : mode.name;
+  const description = selection.mode === 'challenge' ? challenge.text : story ? story.intro : mode.description;
+  return `<div class="selection-program"><span class="eyebrow">${escapeHTML(mode.label)}</span><h3>${escapeHTML(heading)}</h3><p>${escapeHTML(description)}</p></div>`;
+}
+function renderSelect(focusSelector) {
+  stageProjector = null;
+  const entering = screen !== 'select';
   selectionPresentation.reconcile(selectionChoices());
   setScreen('select');
-  const mode = MODES.find(m=>m.id===selection.mode), selected = selection.fighters.map(getFighter);
-  const single = [...PROGRAM_MODES,'challenge'].includes(selection.mode);
-  const challenge = CHALLENGES.find(c=>c.id===selection.challenge);
-  const previewStage = getStage(selection.mode==='story' ? getStoryRoute(selected[0].id)?.chapters[0]?.stageId : selection.stage);
-  const homeStages = [...new Set(selection.fighters)].map(getDedicatedStage).filter(Boolean);
-  main.innerHTML = `${title(mode.eyebrow,selection.mode==='challenge'?challenge.name:'Qui entre en scène ?',selection.mode==='challenge'?challenge.text:mode.description)}
-    <div class="pick-header"><h2>Les artistes</h2><div class="pick-side"><button data-side="0" class="${selection.side===0?'active':''}">JOUEUR 1</button>${single?'':`<button data-side="1" class="${selection.side===1?'active':''}">${selection.mode==='local'?'JOUEUR 2':'ADVERSAIRE'}</button>`}</div></div>
-    <div class="roster">${FIGHTERS.map(f=>`<button class="fighter-card ${selection.fighters[0]===f.id?'selected':''} ${!single&&selection.fighters[1]===f.id?'rival':''}" data-fighter="${f.id}" aria-label="Choisir ${escapeHTML(f.name)}" aria-pressed="${selection.fighters[selection.side]===f.id}">${portraitMarkup(f.id)}<strong>${escapeHTML(f.name)}</strong><small>${escapeHTML(f.role)}</small><span class="fighter-chips">${selection.fighters[0]===f.id?'<span class="fighter-chip">J1</span>':''}${!single&&selection.fighters[1]===f.id?'<span class="fighter-chip p2">J2</span>':''}</span></button>`).join('')}</div>
-    <div class="selection-summary">${selectionArtist(0)}<div class="selection-vs" aria-hidden="true">VS</div>${single?`<div class="selection-program"><h3>${selection.mode==='arcade'?'Les six actes':selection.mode==='boss'?'Les anomalies':selection.mode==='survival'?'Dix vagues':selection.mode==='story'?'Quatre chapitres':selection.mode==='tournament'?'La coupe du cirque':'Le mannequin'}</h3><p>Une succession de défis préparée par Caine.</p></div>`:selectionArtist(1)}</div>
-    ${selection.mode==='story'?storyLibraryMarkup(selected[0].id):''}<div class="selection-controls">${costumePicker(selected[0], 'variant-0', 'Apparence joueur 1', selection.variants[0])}${single ? '' : costumePicker(selected[1], 'variant-1', selection.mode === 'local' ? 'Apparence joueur 2' : 'Apparence adversaire', selection.variants[1])}<label class="field"><span>DIFFICULTÉ CPU</span><select id="select-difficulty">${[['easy','Détente'],['normal','Équilibrée'],['hard','Exigeante']].map(([id,name])=>`<option value="${id}" ${profile.settings.difficulty===id?'selected':''}>${name}</option>`).join('')}</select></label><button class="primary" data-action="start">LEVER LE RIDEAU ↗</button></div>
-    <div class="section-heading"><h2>Le décor</h2><span>${selection.mode==='story'?'LES SCÈNES SUIVENT L’HISTOIRE':PROGRAM_MODES.includes(selection.mode)?'DÉCOR DU PREMIER DUEL':'ARÈNES SANS DANGER ALÉATOIRE'}</span></div><div class="stages">${STAGES.map((stage,i)=>`<button class="stage-card ${previewStage.id===stage.id?'selected':''}" data-stage="${stage.id}" ${selection.mode==='story'?'disabled':''} aria-pressed="${previewStage.id===stage.id}" style="--stage-color:${stage.palette.accent}"><b>${escapeHTML(stage.name)}</b><span>${stage.series ? escapeHTML(CROSSOVER_SERIES.find(series=>series.id===stage.series)?.name || stage.series) : 'SCÈNE '+String(i+1).padStart(2,'0')}</span></button>`).join('')}${homeStages.map(stage=>`<button class="stage-card ${previewStage.id===stage.id?'selected':''}" data-stage="${stage.id}" ${selection.mode==='story'?'disabled':''} aria-pressed="${previewStage.id===stage.id}" style="--stage-color:${stage.palette.accent}"><b>${escapeHTML(stage.name)}</b><span>SCÈNE DÉDIÉE · ${escapeHTML(getFighter(stage.dedicatedTo).name)}</span></button>`).join('')}</div><section class="stage-preview" aria-labelledby="stage-preview-title"><canvas id="stage-preview" role="img" aria-label="Aperçu : ${escapeHTML(previewStage.name)}" data-stage-preview="${previewStage.id}"></canvas><div><span class="eyebrow">${selection.mode==='story'?'PREMIER CHAPITRE':'PROCHAINE SCÈNE'}</span><h3 id="stage-preview-title">${escapeHTML(previewStage.name)}</h3><p>${escapeHTML(previewStage.description)}</p>${fidelityDetails(previewStage.fidelity,'Repères du décor','stage-fidelity')}</div></section><p class="small-note">La garde-robe réunit les archives de CainOS et les tenues crossover créées pour Encore. Les capacités et leurs valeurs sont des adaptations pour le combat. Les anciens membres et formes abstraites sont des adversaires simulés dans ce mode libre.</p>`;
-  new CombatRenderer($('#stage-preview')).previewStage(previewStage);
+  const mode = MODES.find(item => item.id === selection.mode);
+  const roster = rosterForMode(mode.id);
+  const single = singleSelection();
+  main.innerHTML = `<section class="selection-show" data-selection-step="fighters">${selectionHeading(mode, false)}
+    <div class="selection-summary">${selectionArtist(0)}<div class="selection-vs" aria-hidden="true">${single ? '✦' : 'VS'}</div>${single ? programBill(mode) : selectionArtist(1)}</div>
+    <div class="pick-header"><div class="pick-side" role="group" aria-label="Choix du joueur"><button data-side="0">Joueur 1</button>${single ? '' : `<button data-side="1">${selectionSideName(1)}</button>`}</div>
+      <label class="roster-search"><span aria-hidden="true">⌕</span><input type="search" id="roster-search" placeholder="Chercher un artiste" aria-label="Chercher un artiste"></label>
+      <span class="roster-count" role="status"></span></div>
+    <div class="roster" role="group" aria-label="Artistes jouables">${roster.map(rosterCard).join('')}</div>
+    <div class="show-wardrobes">${selectionWardrobe(0)}${single ? '' : selectionWardrobe(1)}</div>
+    ${selection.mode === 'story' ? storyLibraryMarkup(selection.fighters[0]) : ''}
+    <div class="show-actions"><button class="text-button" data-action="${selection.mode === 'challenge' ? 'challenges' : 'home'}">← ${selection.mode === 'challenge' ? 'Les défis' : 'Les modes'}</button><button class="primary show-continue" data-action="choose-stage">${selection.mode === 'story' ? 'Voir la première arène' : 'Choisir l’arène'} <span aria-hidden="true">→</span></button></div></section>`;
+  updateRosterChoices();
+  filterRoster('');
   portraits();
+  if (entering || focusSelector) focusSelection(focusSelector || `[data-fighter="${selection.fighters[selection.side]}"]`);
+}
+function filterRoster(query) {
+  const search = searchText(query.trim());
+  let count = 0;
+  for (const card of main.querySelectorAll('[data-fighter]')) {
+    card.hidden = !card.dataset.search.includes(search);
+    if (!card.hidden) count++;
+  }
+  main.querySelector('.roster-count').textContent = count ? `${count} artiste${count === 1 ? '' : 's'}` : 'Aucun artiste trouvé';
+}
+function updateRosterChoices() {
+  for (const button of main.querySelectorAll('[data-side]')) {
+    const current = Number(button.dataset.side) === selection.side;
+    button.classList.toggle('active', current);
+    button.setAttribute('aria-pressed', String(current));
+  }
+  for (const card of main.querySelectorAll('[data-fighter]')) {
+    const id = card.dataset.fighter;
+    card.classList.toggle('selected', selection.fighters[0] === id);
+    card.classList.toggle('rival', !singleSelection() && selection.fighters[1] === id);
+    card.setAttribute('aria-pressed', String(selection.fighters[selection.side] === id));
+    card.querySelector('.fighter-chips').innerHTML = rosterChips(id);
+  }
+}
+function refreshChosenFighter(side) {
+  refreshSelectionArtist(side);
+  const wardrobe = main.querySelector(`[data-costume-picker="variant-${side}"]`);
+  wardrobe.outerHTML = selectionWardrobe(side);
+  updateRosterChoices();
+  if (selection.mode === 'story') {
+    main.querySelector('.story-library').outerHTML = storyLibraryMarkup(selection.fighters[0]);
+    main.querySelector('.selection-program').outerHTML = programBill(MODES.find(mode => mode.id === 'story'));
+  }
+}
+function focusSelection(selector) {
+  queueMicrotask(() => {
+    if (screen !== 'select' || modal.open) return;
+    const target = main.querySelector(selector);
+    if (!target) return;
+    target.focus({ preventScroll: true });
+    const grid = target.closest('.roster, .stages');
+    if (grid) {
+      const item = target.getBoundingClientRect(), box = grid.getBoundingClientRect();
+      if (item.top < box.top || item.bottom > box.bottom) grid.scrollTop += item.top - box.top;
+    }
+  });
+}
+function stageLabel(stage) {
+  if (stage.dedicatedTo) return 'Scène de ' + getFighter(stage.dedicatedTo).name;
+  return stage.series ? CROSSOVER_SERIES.find(series => series.id === stage.series)?.name || stage.series : 'Digital Circus';
+}
+function stageCard(stage, index, { chapter = false, active = false } = {}) {
+  const label = chapter ? 'Chapitre ' + (index + 1) : stageLabel(stage);
+  return `<button class="stage-card ${active ? 'selected' : ''}" ${chapter && index !== 0 ? '' : `data-stage="${stage.id}"`} aria-pressed="${active}" ${chapter ? 'disabled' : ''} style="--stage-color:${stage.palette.accent}">
+    <span aria-hidden="true" class="stage-thumbnail" data-theme="${stage.theme || stage.id}"></span><span class="stage-ticket"><small>${escapeHTML(label)}</small><b>${escapeHTML(stage.name)}</b></span></button>`;
+}
+let stageProjector = null;
+function stageCaption(stage, story) {
+  return `<span class="eyebrow">${story ? 'Premier chapitre' : escapeHTML(stageLabel(stage))}</span><h2 id="stage-preview-title">${escapeHTML(stage.name)}</h2><p>${escapeHTML(stage.description)}</p>`;
+}
+function projectStage(stage) {
+  const canvas = $('#stage-preview');
+  const projector = canvas.closest('.stage-projector');
+  projector.dataset.reel = projector.dataset.reel === 'left' ? 'right' : 'left';
+  canvas.dataset.stagePreview = stage.id;
+  canvas.setAttribute('aria-label', 'Aperçu : ' + stage.name);
+  main.querySelector('.stage-caption').innerHTML = stageCaption(stage, selection.mode === 'story');
+  main.querySelector('.show-stage-source').innerHTML = fidelityDetails(stage.fidelity, 'Repères du décor', 'stage-fidelity');
+  for (const card of main.querySelectorAll('[data-stage]')) {
+    card.classList.toggle('selected', card.dataset.stage === stage.id);
+    card.setAttribute('aria-pressed', String(card.dataset.stage === stage.id));
+  }
+  // Reuse the renderer so a slower earlier painting cannot replace the current choice.
+  void stageProjector.previewStage(stage);
+}
+function renderStageSelect() {
+  setScreen('select');
+  const mode = MODES.find(item => item.id === selection.mode);
+  const story = selection.mode === 'story' && getStoryRoute(selection.fighters[0]);
+  const dedicated = [...new Set(singleSelection() ? selection.fighters.slice(0, 1) : selection.fighters)]
+    .filter(id => FIGHTERS.some(fighter => fighter.id === id)).map(getDedicatedStage).filter(Boolean);
+  const choices = story ? story.chapters.map(chapter => getStage(chapter.stageId)) : [...STAGES, ...dedicated];
+  if (!story && !choices.some(item => item.id === selection.stage)) selection.stage = getStage(selection.stage).theme || STAGES[0].id;
+  const stage = story ? choices[0] : getStage(selection.stage);
+  const fighters = singleSelection() ? selection.fighters.slice(0, 1) : selection.fighters;
+  main.innerHTML = `<section class="selection-show" data-selection-step="stages">${selectionHeading(mode, true)}
+    <div class="scouting-layout"><section class="stage-preview" aria-labelledby="stage-preview-title"><div class="stage-projector"><div class="stage-frame"><canvas id="stage-preview" role="img"></canvas></div></div><div class="stage-caption"></div></section>
+      <section class="stage-reel" aria-labelledby="stage-reel-heading"><h2 id="stage-reel-heading">${story ? 'Les lieux du récit' : 'Les décors'} <span>${choices.length}</span></h2><div class="stages" role="group" aria-label="Décors du jeu">${choices.map((item, i) => stageCard(item, i, {chapter: !!story, active: i === 0 && !!story})).join('')}</div></section></div>
+    <div class="show-match-ticket"><div>${fighters.map((id, side) => `<span><small>${selectionSideName(side)}</small><strong>${escapeHTML(getFighter(id).name)}</strong></span>`).join('<i aria-hidden="true">×</i>')}</div>
+      <label class="field"><span>Difficulté CPU</span><select id="select-difficulty">${[['easy','Détente'],['normal','Équilibrée'],['hard','Exigeante']].map(([id, name]) => `<option value="${id}" ${profile.settings.difficulty === id ? 'selected' : ''}>${name}</option>`).join('')}</select></label>
+      <button class="primary show-continue" data-action="start">Lever le rideau <span aria-hidden="true">→</span></button></div>
+    <div class="show-actions"><button class="text-button" data-action="choose-fighters">← Les artistes</button></div><div class="show-stage-source"></div></section>`;
+  stageProjector = new CombatRenderer($('#stage-preview'));
+  projectStage(stage);
+  focusSelection(story ? '[data-action="start"]' : `[data-stage="${stage.id}"]`);
 }
 const costumeFilters = new Map();
 
-function costumeOptions(fighter, selected, original, filter) {
-  const choices = [{ id: original, name: 'Apparence originale' }, ...COSTUMES.filter(item => item.fighterId === fighter.id)];
+function costumeOptions(fighter, selected, original, filter, mode) {
+  const choices = [{ id: original, name: 'Apparence originale' }, ...costumesForMode(mode).filter(item => item.fighterId === fighter.id)];
   const visible = choices.filter(item => matchesCostumeFilter(item, filter.series, filter.style));
   const current = choices.find(item => item.id === selected);
   const option = item => `<option value="${item.id}" ${item.id === selected ? 'selected' : ''}>${escapeHTML(item.name)}</option>`;
@@ -254,7 +395,7 @@ function costumePicker(fighter, id, label, selected, original = '') {
   costumeFilters.set(id, filter);
   const option = (value, name, current) => `<option value="${value}" ${current === value ? 'selected' : ''}>${escapeHTML(name)}</option>`;
   return `<div class="costume-picker" data-costume-picker="${id}" data-owner="${fighter.id}" data-original="${original}">
-    <label class="field"><span>${escapeHTML(label)}</span><select id="${id}">${costumeOptions(fighter, selected, original, filter)}</select></label>
+    <label class="field"><span>${escapeHTML(label)}</span><select id="${id}">${costumeOptions(fighter, selected, original, filter, id.startsWith('variant-') ? selection.mode : 'training')}</select></label>
     <details class="costume-filters" ${filter.series || filter.style ? 'open' : ''}><summary>Filtrer les tenues</summary>
     <label class="field"><span>Univers</span><select data-costume-filter="series">${option('','Tous les univers',filter.series)}${option('circus','The Amazing Digital Circus',filter.series)}${CROSSOVER_SERIES.map(item => option(item.id,item.name,filter.series)).join('')}</select></label>
     <label class="field"><span>Interprétation</span><select data-costume-filter="style" ${filter.series === 'circus' ? 'disabled' : ''}>${interpretationOptions(filter)}</select></label></details></div>`;
@@ -267,7 +408,7 @@ function resetSelectionPresentation() {
 function selectionSideName(side) { return side === 0 ? 'Joueur 1' : selection.mode === 'local' ? 'Joueur 2' : 'Adversaire'; }
 function announceSelection(side, restored = false) {
   const fighter = getFighter(selection.fighters[side]);
-  const variant = COSTUMES.find(item => item.id === selection.variants[side] && item.fighterId === fighter.id);
+  const variant = costumesForMode(selection.mode).find(item => item.id === selection.variants[side] && item.fighterId === fighter.id);
   $('#selection-status').textContent = `${selectionSideName(side)} : ${fighter.name}, ${variant?.name || 'apparence originale'}. ${restored ? 'Choix précédent rétabli.' : 'Choix retenu.'}`;
 }
 function updateSelectionPortraitStatus(side) {
@@ -279,8 +420,8 @@ function updateSelectionPortraitStatus(side) {
   card.querySelector('[data-selection-portrait-status]').textContent = selectionPortraitStatus(state.portrait);
 }
 function selectArtist(side, fighterId, variantId = '') {
-  if (!FIGHTERS.some(item => item.id === fighterId)) return false;
-  if (variantId && !COSTUMES.some(item => item.id === variantId && item.fighterId === fighterId)) return false;
+  if (!rosterForMode(selection.mode).some(item => item.id === fighterId)) return false;
+  if (variantId && !costumesForMode(selection.mode).some(item => item.id === variantId && item.fighterId === fighterId)) return false;
   const changed = selectionPresentation.choose(side, { fighterId, variantId });
   selection.fighters[side] = fighterId; selection.variants[side] = variantId;
   return changed;
@@ -290,15 +431,17 @@ function undoSelection(side) {
   if (!previous) return;
   selection.fighters[side] = previous.fighterId; selection.variants[side] = previous.variantId;
   selection.side = side;
-  renderSelect(); announceSelection(side, true);
-  // The undo button becomes disabled. Return focus to this side's restored card.
-  queueMicrotask(() => { if (screen === 'select') main.querySelector(`[data-fighter="${previous.fighterId}"]`)?.focus({ preventScroll: true }); });
+  refreshChosenFighter(side);
+  $('#roster-search').value = '';
+  filterRoster('');
+  announceSelection(side, true);
+  focusSelection(`[data-fighter="${previous.fighterId}"]`);
 }
 function selectionArtist(side) {
   const fighter = getFighter(selection.fighters[side]);
-  const appearance = COSTUMES.find(v=>v.id===selection.variants[side] && v.fighterId===fighter.id) || fighter;
+  const appearance = costumesForMode(selection.mode).find(v=>v.id===selection.variants[side] && v.fighterId===fighter.id) || fighter;
   const state = selectionPresentation.snapshot(side);
-  return `<div class="selected-artist" data-selection-artist="${side}" data-appearance-id="${appearance.id}" data-selection-brief="${state.selectionBriefId}" data-portrait-state="${state.portrait}">${portraitMarkup(appearance.id,'selected-portrait',240,280)}<div><span class="eyebrow">${selectionSideName(side).toUpperCase()}</span><h3>${escapeHTML(fighter.name)}</h3><p class="selected-costume">${escapeHTML(appearance===fighter?'Apparence originale':appearance.name)}</p><p>${escapeHTML(fighter.role)} · 10 techniques</p><p class="selection-choice-status" data-selection-portrait-status>${selectionPortraitStatus(state.portrait)}</p><div class="selection-artist-actions"><button class="text-button" data-appearance="${appearance.id}" aria-label="Comparer l’apparence de ${escapeHTML(fighter.name)}">Voir la tenue ↗</button><button class="text-button" id="undo-selection-${side}" data-undo-selection="${side}" aria-label="Annuler le dernier choix — ${selectionSideName(side)}" ${state.previous?'':'disabled'}>Annuler le dernier choix</button></div></div></div>`;
+  return `<div class="selected-artist" style="--fighter-color:${fighter.color}" data-selection-artist="${side}" data-appearance-id="${appearance.id}" data-selection-brief="${state.selectionBriefId}" data-portrait-state="${state.portrait}">${portraitMarkup(appearance.id,'selected-portrait',340,360)}<div><span class="eyebrow">${selectionSideName(side).toUpperCase()}</span><h3>${escapeHTML(fighter.name)}</h3><p class="selected-costume">${escapeHTML(appearance===fighter?'Apparence originale':appearance.name)}</p><p>${escapeHTML(fighter.role)} · 10 techniques</p><p class="selection-choice-status" data-selection-portrait-status>${selectionPortraitStatus(state.portrait)}</p><div class="selection-artist-actions"><button class="text-button" data-appearance="${appearance.id}" aria-label="Comparer l’apparence de ${escapeHTML(fighter.name)}">Voir la tenue ↗</button><button class="text-button" id="undo-selection-${side}" data-undo-selection="${side}" aria-label="Annuler le dernier choix — ${selectionSideName(side)}" ${state.previous?'':'disabled'}>Annuler le dernier choix</button></div></div></div>`;
 }
 function refreshSelectionArtist(side) {
   const current = main.querySelector(`[data-selection-artist="${side}"]`);
@@ -310,8 +453,8 @@ function refreshSelectionArtist(side) {
   if (target) void paintPortrait(target);
 }
 async function showAppearance(id, restoreSelect=false) {
-  const variant = COSTUMES.find(v=>v.id===id);
-  const fighter = variant ? getFighter(variant.fighterId) : FIGHTERS.find(f=>f.id===id);
+  const variant = COMBAT_COSTUMES.find(v=>v.id===id);
+  const fighter = variant ? getFighter(variant.fighterId) : COMBAT_FIGHTERS.find(f=>f.id===id);
   if (!fighter) return;
   const appearance = variant || fighter;
   showDialog(`<span class="ticket-label">LA GARDE-ROBE</span><h2 id="modal-title">Les apparences de ${escapeHTML(fighter.name)}</h2>${costumePicker(fighter, 'wardrobe-variant', 'Apparence à comparer', appearance.id, fighter.id)}<div class="wardrobe-labels"><span>Apparence originale</span><span>${escapeHTML(variant?.name || 'Apparence originale')}</span></div><canvas id="wardrobe-preview" data-appearance-id="${appearance.id}" role="img" aria-label="Comparaison à la même échelle : ${escapeHTML(fighter.name)} et ${escapeHTML(variant?.name || 'son apparence originale')}"></canvas><p id="wardrobe-load" class="small-note" role="status">Préparation des illustrations…</p><p class="small-note">Les deux apparences sont montrées à l’échelle utilisée dans l’arène. Changer de tenue conserve les mêmes techniques.</p>${fidelityDetails(appearance.fidelity,'Repères de cette apparence','costume-fidelity')}${costumeReviewDetails(appearance.fidelity?.assetReview)}<div class="modal-actions"><button class="primary" data-try-appearance="${appearance.id}">Essayer en entraînement</button><button class="secondary" data-action="close-modal">Fermer</button></div>`);
@@ -378,9 +521,15 @@ async function showFinisherGallery(fighterId, finisherId = '', variantId = '') {
 }
 function renderArchives() {
   setScreen('archives');
-  const matching = ARCHIVE.filter(item=>(`${item.name} ${item.id}`.toLocaleLowerCase('fr').includes(archiveQuery.toLocaleLowerCase('fr'))) && (archiveFilter==='all'||archiveFilter==='playable'&&FIGHTERS.some(f=>f.id===item.id)||archiveFilter==='variant'&&VARIANTS.some(v=>v.id===item.id)||archiveFilter==='archive'&&!FIGHTERS.some(f=>f.id===item.id)&&!VARIANTS.some(v=>v.id===item.id)));
+  const query = archiveQuery.toLocaleLowerCase('fr');
+  const matching = ARCHIVE.map(item => {
+    const appearance = archiveCombatAppearance(item.id);
+    const type = appearance ? (appearance.moves ? 'playable' : 'variant') : 'archive';
+    return { item, appearance, type };
+  }).filter(({item, type}) => (item.name + ' ' + item.id).toLocaleLowerCase('fr').includes(query)
+    && (archiveFilter === 'all' || type === archiveFilter));
   const pages=Math.max(1,Math.ceil(matching.length/24)); archivePage=Math.min(archivePage,pages-1);
-  main.innerHTML=`${title('LA MÉMOIRE DU CIRQUE','Les archives de CainOS',`${ARCHIVE.length} apparences inventoriées, dont ${FIGHTERS.length} combattants et ${VARIANTS.length} variantes d’apparence. Les fiches d’archive ne deviennent pas automatiquement des combattants.`)}<div class="toolbar"><input type="search" id="archive-search" value="${escapeHTML(archiveQuery)}" placeholder="Chercher un personnage ou une variante…" aria-label="Rechercher dans les archives"><select id="archive-filter" aria-label="Filtrer les archives">${[['all','Toutes les apparences'],['playable','Combattants jouables'],['variant','Costumes de combattants'],['archive','Archives à adapter']].map(([id,name])=>`<option value="${id}" ${archiveFilter===id?'selected':''}>${name}</option>`).join('')}</select><span class="small-note">${matching.length} résultats</span></div><div class="archive-grid">${matching.slice(archivePage*24,archivePage*24+24).map(item=>`<article class="archive-card" data-archive-id="${item.id}">${archivePortraitMarkup(item)}<h3>${escapeHTML(item.name)}</h3><p>${escapeHTML(item.provenance)}</p><span class="badge ${FIGHTERS.some(f=>f.id===item.id)?'success':''}">${FIGHTERS.some(f=>f.id===item.id)?'COMBATTANT':VARIANTS.some(v=>v.id===item.id)?'APPARENCE':'ARCHIVE'}</span>${item.baseFighterId?`<button class="text-button archive-appearance" data-appearance="${item.id}" aria-label="Voir ${escapeHTML(item.name)} dans la garde-robe">Voir la tenue ↗</button>`:''}</article>`).join('')||'<p class="empty-state">Aucune apparition ne correspond à cette recherche.</p>'}</div><div class="toolbar"><button class="secondary" data-page="-1" ${archivePage===0?'disabled':''}>← Précédent</button><span class="small-note">Page ${archivePage+1} / ${pages}</span><button class="secondary" data-page="1" ${archivePage===pages-1?'disabled':''}>Suivant →</button></div>`;
+  main.innerHTML=`${title('LA MÉMOIRE DU CIRQUE','Les archives de CainOS',`${ARCHIVE.length} fiches. Ouvre une apparence jouable pour l’essayer dans la salle d’entraînement.`)}<div class="toolbar"><input type="search" id="archive-search" value="${escapeHTML(archiveQuery)}" placeholder="Chercher un personnage ou une variante…" aria-label="Rechercher dans les archives"><select id="archive-filter" aria-label="Filtrer les archives">${[['all','Toutes les apparences'],['playable','Combattants jouables'],['variant','Costumes de combattants'],['archive','Archives à adapter']].map(([id,name])=>`<option value="${id}" ${archiveFilter===id?'selected':''}>${name}</option>`).join('')}</select><span class="small-note">${matching.length} résultats</span></div><div class="archive-grid">${matching.slice(archivePage*24,archivePage*24+24).map(({item, appearance, type})=>`<article class="archive-card" data-archive-id="${item.id}">${archivePortraitMarkup(item)}<h3>${escapeHTML(item.name)}</h3><p>${escapeHTML(item.provenance)}</p><span class="badge ${type==='playable'?'success':''}">${appearance?.guest?'INVITÉ':type==='playable'?'COMBATTANT':type==='variant'?'APPARENCE':'ARCHIVE'}</span>${appearance?`<button class="text-button archive-appearance" data-appearance="${appearance.id}" aria-label="Voir ${escapeHTML(item.name)} dans la garde-robe">Voir la tenue ↗</button>`:''}</article>`).join('')||'<p class="empty-state">Aucune apparition ne correspond à cette recherche.</p>'}</div><div class="toolbar"><button class="secondary" data-page="-1" ${archivePage===0?'disabled':''}>← Précédent</button><span class="small-note">Page ${archivePage+1} / ${pages}</span><button class="secondary" data-page="1" ${archivePage===pages-1?'disabled':''}>Suivant →</button></div>`;
   portraits();
 }
 function renderSettings() {
@@ -825,7 +974,7 @@ function showControls(){
 }
 
 function download(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);}
-function readSavedReplay(){const raw=storage.getItem(REPLAY_KEY);if(!raw)throw new Error('Termine un duel pour disposer d’un replay.');return validateReplay(JSON.parse(raw),FIGHTERS.map(f=>f.id),ALL_STAGES.map(s=>s.id));}
+function readSavedReplay(){const raw=storage.getItem(REPLAY_KEY);if(!raw)throw new Error('Termine un duel pour disposer d’un replay.');return validateReplay(JSON.parse(raw),COMBAT_FIGHTERS.map(f=>f.id),ALL_STAGES.map(s=>s.id));}
 async function replayLast(){try{const replay=readSavedReplay();await startMatch({mode:'versus',replay});}catch(error){toast(error.message);}}
 function navigate(next){
   if(active&&!active.finished&&screen==='fight'){
@@ -845,6 +994,8 @@ function navigateMenu(action) {
   if(storyReader&&action==='back'){leaveStoryReader();return;}
   if(action==='back'){
     if(modal.open){if(active&&screen==='fight'){if(!active.finished)resumeGame();}else closeDialog();}
+    else if (screen === 'select' && main.querySelector('[data-selection-step="stages"]')) renderSelect('[data-action="choose-stage"]');
+    else if (screen === 'select' && selection.mode === 'challenge') renderChallenges();
     else if(screen!=='home')navigate('home');
     return;
   }
@@ -879,10 +1030,10 @@ async function handleClick(event){
     if(button.dataset.playVisit){await playVisit(button.dataset.playVisit);return;}
     if(button.dataset.mode){chooseMode(button.dataset.mode);return;}
     if(button.dataset.challenge){selection.challenge=button.dataset.challenge;selection.mode='challenge';selection.side=0;renderSelect();return;}
-    if(button.dataset.side){selection.side=Number(button.dataset.side);renderSelect();return;}
-    if(button.dataset.fighter){const changed=selectArtist(selection.side,button.dataset.fighter);renderSelect();if(changed)announceSelection(selection.side);return;}
+    if(button.dataset.side){selection.side=Number(button.dataset.side);updateRosterChoices();return;}
+    if(button.dataset.fighter){if(selectArtist(selection.side,button.dataset.fighter)){refreshChosenFighter(selection.side);announceSelection(selection.side);}return;}
     if(button.dataset.undoSelection!==undefined){undoSelection(Number(button.dataset.undoSelection));return;}
-    if(button.dataset.stage){selection.stage=button.dataset.stage;renderSelect();return;}
+    if(button.dataset.stage){selection.stage=button.dataset.stage;projectStage(getStage(selection.stage));return;}
     if(button.dataset.finaleFighter){await showFinisherGallery(button.dataset.finaleFighter);return;}
     if(button.dataset.finaleId){await showFinisherGallery(button.dataset.finaleArtist,button.dataset.finaleId,$('#finale-costume')?.value||'');return;}
     if(button.dataset.codex){codexId=button.dataset.codex;renderCodex();return;}
@@ -890,8 +1041,8 @@ async function handleClick(event){
     if(button.dataset.page){archivePage+=Number(button.dataset.page);renderArchives();return;}
     if(button.dataset.appearance){await showAppearance(button.dataset.appearance);return;}
     if(button.dataset.tryAppearance){
-      const variant=COSTUMES.find(v=>v.id===button.dataset.tryAppearance);
-      const fighter=variant?getFighter(variant.fighterId):FIGHTERS.find(f=>f.id===button.dataset.tryAppearance);
+      const variant=COMBAT_COSTUMES.find(v=>v.id===button.dataset.tryAppearance);
+      const fighter=variant?getFighter(variant.fighterId):COMBAT_FIGHTERS.find(f=>f.id===button.dataset.tryAppearance);
       if(!fighter)return;
       selection.fighters[0]=fighter.id;selection.variants[0]=variant?.id||'';selection.mode='training';selection.side=0;
       closeDialog();await startMatch({mode:'training'});return;
@@ -900,6 +1051,8 @@ async function handleClick(event){
       case 'finale-toggle':finisherGallery?.toggle();break;
       case 'finale-replay':finisherGallery?.replay();break;
       case 'visits':renderVisits(active?.visit?.world);break;
+      case 'choose-stage':renderStageSelect();break;
+      case 'choose-fighters':renderSelect('[data-action="choose-stage"]');break;
       case 'start':await requestStart();break;
       case 'start-new':await startMatch();break;
       case 'resume-program':if(profile.program)await startMatch({mode:profile.program.mode,run:profile.program});break;
@@ -960,6 +1113,10 @@ document.addEventListener('click',handleClick);
 document.addEventListener('keydown', event => {
   if (bindingCapture || document.hidden || !osVisible) return;
   if (screen === 'fight' && !modal.open) return;
+  if (screen === 'select' && !modal.open && event.key === 'Escape' && !event.repeat) {
+    if (event.target.id === 'roster-search' && event.target.value) return;
+    event.preventDefault(); navigateMenu('back'); return;
+  }
   navigateKeyboardGroup(event);
 });
 document.addEventListener('keydown',event=>{
@@ -991,7 +1148,7 @@ document.addEventListener('change',event=>{
       if (!crossoverStylesFor(filter.series, filter.fighter).includes(filter.style)) filter.style = '';
       style.innerHTML = interpretationOptions(filter);
     }
-    select.innerHTML = costumeOptions(getFighter(picker.dataset.owner), select.value, picker.dataset.original, filter);
+    select.innerHTML = costumeOptions(getFighter(picker.dataset.owner), select.value, picker.dataset.original, filter, id.startsWith('variant-') ? selection.mode : 'training');
     return;
   }
   if(target.id.startsWith('variant-')){const side=Number(target.id.at(-1));const changed=selectArtist(side,selection.fighters[side],target.value);refreshSelectionArtist(side);if(changed)announceSelection(side);}
@@ -1009,6 +1166,7 @@ document.addEventListener('change',event=>{
   }
 });
 document.addEventListener('input', event => {
+  if (event.target.id === 'roster-search') { filterRoster(event.target.value); return; }
   if (event.target.id !== 'archive-search') return;
   const input = event.target;
   archiveQuery = input.value; clearTimeout(searchTimer);
@@ -1061,7 +1219,7 @@ $('#import-profile').addEventListener('change',async event=>{
 });
 $('#import-replay').addEventListener('change',async event=>{
   const file=event.target.files[0];event.target.value='';if(!file)return;
-  try{if(file.size>2_000_000)throw new Error('Ce replay est trop volumineux.');const replay=validateReplay(JSON.parse(await file.text()),FIGHTERS.map(f=>f.id),ALL_STAGES.map(s=>s.id));await startMatch({mode:'versus',replay});}catch(error){toast(error.message);}
+  try{if(file.size>2_000_000)throw new Error('Ce replay est trop volumineux.');const replay=validateReplay(JSON.parse(await file.text()),COMBAT_FIGHTERS.map(f=>f.id),ALL_STAGES.map(s=>s.id));await startMatch({mode:'versus',replay});}catch(error){toast(error.message);}
 });
 // A read-only view enables QA without injecting commands into game logic.
 window.Encore=Object.freeze({version:GAME_VERSION,get screen(){return screen;},get ready(){return active?.ready||false;},get paused(){return active?.engine.paused||false;},get snapshot(){return active?.engine.getSnapshot()||null;},get training(){return active?.training?.snapshot(active.engine.state.fighters)||null;},get finales(){return finisherGallery?.snapshot||null;},get presentation(){return active?{finisherId:active.finisher?.id||null,finisherDuration:active.finisher?.durationFrames||0,phase:active.presentationPhase,frames:Math.floor(active.presentationElapsed*60),resultPresented:active.resultPresented}:null;},get stats(){return active?JSON.parse(JSON.stringify(active.stats.map(s=>({...s,unique:[...s.unique]})))):null;},get profile(){return JSON.parse(JSON.stringify(profile));},get program(){return active?.run?JSON.parse(JSON.stringify(active.pendingNext||active.run)):null;},get offline(){return offline.getState();},get audio(){return audio.diagnostics;}});

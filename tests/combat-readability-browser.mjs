@@ -44,6 +44,7 @@ async function ready() {
 async function start(mode, mirror = false) {
   await page.locator('.mode-card[data-mode="' + mode + '"]').click();
   if (mirror) { await page.locator('[data-side="1"]').click(); await page.locator('[data-fighter="pomni"]').click(); }
+  await click('choose-stage');
   await click('start'); await ready(); await advance(1900); await page.locator('#arena').focus();
   assert.equal((await snapshot()).phase, 'fight');
 }

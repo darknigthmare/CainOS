@@ -92,6 +92,7 @@ try {
       return window.crossoverSources.get(canvas) === source;
     }, {side, source: costumeSource(pairCostumes[side], 'selection')});
   }
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore.ready && window.Encore.snapshot.phase === 'fight');
   for (const entry of pairCostumes) assert.ok(fetched.has(costumeSource(entry, 'stance')));

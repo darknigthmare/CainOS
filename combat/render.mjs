@@ -1,3 +1,4 @@
+import { equipCostume } from './data.mjs';
 import { projectileArtSpec, ProjectileArtLoader } from './projectile-art.mjs';
 import { getHurtbox, getHitbox } from './engine.mjs';
 import { removeAtlasMatte, applySpritePalette, projectilePresentation, trapPresentation } from './render-presentation.mjs';
@@ -130,16 +131,20 @@ function extractFrame(img, spec, index = 0, animated = false) {
 }
 
 function visualRecord(fighter, variant) {
-  if (!variant) return fighter;
-  const picked = typeof variant === 'object' ? variant : fighter.variants?.find(item => item.id === variant);
-  if (!picked?.sprite) return fighter;
+  if (!variant || !fighter) return fighter;
+  const id = typeof variant === 'string' ? variant : variant.id;
+  const equipped = equipCostume(fighter, id);
+  if (equipped !== fighter) return equipped;
+  // Older callers may supply a private list or an explicit visual definition.
+  const picked = typeof variant === 'object' ? variant : fighter.variants?.find(item => item.id === id);
+  if (!picked?.sprite || picked.fighterId && picked.fighterId !== fighter.id) return fighter;
   return { ...fighter, ...picked, animation: picked.animation || null };
 }
 
 export function getFrame(fighter, action = 'idle', tick = 0, variant = null, explicitFrame = null) {
   const f = visualRecord(fighter, variant);
   if (!f) return null;
-  if (f.sprite?.crossoverDirectory) {
+  if (f.sprite?.crossoverDirectory || f.sprite?.stanceArt) {
     const frame = loadFighterIllustration('stance', f);
     return frame?.canvas ? frame : null;
   }
@@ -158,7 +163,7 @@ export function getFrame(fighter, action = 'idle', tick = 0, variant = null, exp
 }
 
 async function prepareFighter(f) {
-  if (f?.sprite?.crossoverDirectory) return loadFighterIllustration('stance', f);
+  if (f?.sprite?.crossoverDirectory || f?.sprite?.stanceArt) return loadFighterIllustration('stance', f);
   await Promise.all([loadImage(f?.sprite?.src), loadImage(f?.animation?.src)]);
   getFrame(f, 'idle', 0);
   if (f?.animation) for (const action of ['walk', 'attack', 'hurt', 'talk']) getFrame(f, action, 0);
@@ -166,7 +171,7 @@ async function prepareFighter(f) {
 
 export async function drawPortrait(target, fighter, options = {}) {
   const f = visualRecord(fighter, options.variant);
-  const illustration = (options.selection || f?.sprite?.crossoverDirectory) && await loadFighterIllustration('selection', f);
+  const illustration = (options.selection || f?.sprite?.crossoverDirectory || f?.sprite?.selectionArt) && await loadFighterIllustration('selection', f);
   if (!illustration) await prepareFighter(f);
   const ctx = target.getContext('2d');
   if (!ctx) return false;
@@ -773,7 +778,7 @@ export class CombatRenderer {
     const projectileLoad = this.projectileArt.preload(fighters);
     const fighterLoads = (fighters || []).map(async fighter => {
       for (const src of [fighter.sprite?.src, fighter.animation?.src].filter(Boolean)) requestedSources.add(sourceURL(src));
-      if (fighter.sprite?.crossoverDirectory) {
+      if (fighter.sprite?.crossoverDirectory || fighter.sprite?.stanceArt) {
         if (!await prepareFighter(fighter)) missing.push({ src: fighter.sprite.src, error: 'Illustration de garde indisponible' });
       } else {
         await Promise.all([prepareFighter(fighter), loadFighterIllustration('stance', fighter)]);
@@ -811,6 +816,10 @@ export class CombatRenderer {
     const request = ++this.previewRequest;
     const needed = () => this.canvas.isConnected && this.previewRequest === request;
     const options = { stage, reducedMotion: true };
+    // The shared loader retains the most recent complete paintings. The selector
+    // itself owns only the current view, including a fresh fallback on a failed retry.
+    this.stageArt.clear();
+    this.backgrounds.clear();
     this.render(null, options);
     const paintings = await loadStagePlanes(stage, needed);
     if (paintings && needed()) {
@@ -875,7 +884,9 @@ export class CombatRenderer {
     const stance = (baseOnly || pose.state === 'idle' || pose.state === 'guard') && standingIllustration(f);
     const action = illustratedAction(pose, actor.attack);
     const actionArt = actionIllustration(f, action);
-    const artwork = stance || actionArt || (f.sprite?.crossoverDirectory && standingIllustration(f));
+    // An unauthored move keeps this appearance on screen while its action art
+    // decodes. Historical animation sheets still supply their genuine frames.
+    const artwork = stance || actionArt || (!f.animation && standingIllustration(f));
     // Shift weight around the foot support of the single standing drawing.
     // Use simulation frames so pausing a match also holds its pose.
     if (stance && !baseOnly && !reducedMotion) pose.lean += 0.014 * Math.sin(tick * TAU / 112);
@@ -916,6 +927,14 @@ export class CombatRenderer {
     ctx.translate(-geometry.anchor.x, -geometry.anchor.y);
     ctx.globalAlpha = pose.alpha * (actor.buffs?.cloak ? 0.42 : 1);
     ctx.imageSmoothingEnabled = !!artwork;
+    if (f.sprite?.projection) {
+      // A cropped archive portrait appears on a diegetic display with a visible
+      // lower edge. The original drawing keeps its aspect ratio and silhouette.
+      const { x: left, y: top, width, height } = frame.bounds;
+      const rim = Math.max(2, height * 0.035);
+      rect(ctx, left - rim, top - rim, width + 2 * rim, height + 2 * rim, '#302844', '#ead79e', rim * 0.65);
+      rect(ctx, left, top, width, height, '#273b51');
+    }
     drawPoseArtwork(ctx, frame, articulated);
     if (actor.flash > 0 && !reducedMotion) {
       // A subtle outline avoids overwriting the original sprite's palette.

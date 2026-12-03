@@ -1,4 +1,4 @@
-import { FIGHTERS, STAGES, getDedicatedStage } from '../combat/data.mjs';
+import { rosterForMode, STAGES, getDedicatedStage } from '../combat/data.mjs';
 /** End-to-end tests against a running static server. No test-only gameplay hooks. */
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -47,7 +47,8 @@ try {
   assert.equal(await page.evaluate(()=>window.Encore.profile.settings.rounds),1);
   checked('Settings persist across reload');
   await page.locator('.mode-card[data-mode="training"]').click();
-  assert.equal(await page.locator('.fighter-card').count(),FIGHTERS.length);
+  assert.equal(await page.locator('.fighter-card').count(),rosterForMode('training').length);
+  await page.locator('[data-action="choose-stage"]').click();
   const initialStages=[...STAGES,...['pomni','jax'].map(getDedicatedStage)];
   assert.deepEqual(await page.locator('.stage-card').evaluateAll(cards=>cards.map(card=>card.dataset.stage)),initialStages.map(stage=>stage.id));
   await page.locator('[data-stage="manor"]').click();
@@ -82,6 +83,7 @@ try {
   checked('Move list pauses and resumes the current encounter');
   await page.locator('[data-action="pause"]').click();await page.getByRole('button',{name:'Accueil',exact:true}).click();
   await page.locator('.mode-card[data-mode="local"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();await page.waitForFunction(()=>window.Encore.ready&&window.Encore.snapshot.phase==='fight');
   const secondBefore=await page.evaluate(()=>window.Encore.snapshot.fighters[1].x);
   await page.keyboard.down('ArrowLeft');await page.waitForTimeout(250);await page.keyboard.up('ArrowLeft');
@@ -89,7 +91,9 @@ try {
   checked('Player 2 has independent local controls');
   await page.locator('[data-action="pause"]').click();await page.getByRole('button',{name:'Accueil',exact:true}).click();
   await page.locator('.mode-card[data-mode="challenge"]').click();assert.equal(await page.locator('[data-challenge]').count(),6);
-  await page.locator('[data-challenge="specialist"]').click();await page.locator('[data-action="start"]').click();await page.waitForFunction(()=>window.Encore.ready);
+  await page.locator('[data-challenge="specialist"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
+  await page.locator('[data-action="start"]').click();await page.waitForFunction(()=>window.Encore.ready);
   // Use explicit UI controls so the exercise is a complete user journey.
   for(const key of ['KeyJ','KeyK','KeyI','KeyL']){await page.keyboard.press(key);await page.waitForTimeout(950);}
   await page.waitForFunction(()=>window.Encore.profile.challenges.includes('specialist'),null,{timeout:5000});
@@ -109,7 +113,9 @@ try {
   await page.locator('.desktop-icon[data-window="combat"]').dblclick();
   const frame=page.frameLocator('#circus-combat-frame');
   await frame.locator('.mode-card[data-mode="training"]').waitFor();
-  await frame.locator('.mode-card[data-mode="training"]').click();await frame.locator('[data-action="start"]').click();
+  await frame.locator('.mode-card[data-mode="training"]').click();
+  await frame.locator('[data-action="choose-stage"]').click();
+  await frame.locator('[data-action="start"]').click();
   const loadedFrame=page.frames().find(f=>f.url().includes('embedded=1'));
   await loadedFrame.waitForFunction(()=>window.Encore.ready);
   await page.locator('#win-combat .win-min').click();
@@ -144,7 +150,9 @@ try {
   const phone=await mobile.newPage();phone.on('pageerror',e=>errors.push(`mobile: ${e.message}`));
   await phone.goto(`${base}/combat/`,{waitUntil:'networkidle'});
   assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-  await phone.locator('.mode-card[data-mode="training"]').click();await phone.locator('[data-action="start"]').click();await phone.waitForFunction(()=>window.Encore.ready);
+  await phone.locator('.mode-card[data-mode="training"]').click();
+  await phone.locator('[data-action="choose-stage"]').tap();
+  await phone.locator('[data-action="start"]').click();await phone.waitForFunction(()=>window.Encore.ready);
   assert.ok(await phone.locator('.touch-controls').isVisible());
   // Use real touch events; synthetic pointer ids cannot obtain capture in Chromium.
   await phone.locator('[data-control="light"]').tap();await phone.waitForTimeout(100);

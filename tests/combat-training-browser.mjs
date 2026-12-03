@@ -26,7 +26,8 @@ try{
   await page.clock.pauseAt(new Date('2026-10-23T08:10:00Z'));
   await page.waitForFunction(version=>window.Encore?.version===version,GAME_VERSION,{polling:50});
   const baseline=await page.evaluate(key=>({profile:window.Encore.profile,replay:localStorage.getItem(key)}),REPLAY_KEY);
-  await page.locator('.mode-card[data-mode="training"]').click();await click('start');
+  await page.locator('.mode-card[data-mode="training"]').click();await click('choose-stage');
+  await click('start');
   await page.waitForFunction(()=>window.Encore.ready,null,{polling:50});
   await frozen(true);const before=(await snapshot()).frame;await advance(500);assert.equal((await snapshot()).frame,before);
   await focus();await page.keyboard.press('KeyJ');await step();let state=await snapshot();

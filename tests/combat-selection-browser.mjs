@@ -1,4 +1,4 @@
-/** Focused public-UI journeys for static selection on limited-memory browsers.
+/** Public journeys for the two-step selection and its reduced-motion portraits.
  * Supplements, never replaces, the full 64-artist accessibility CI gate.
  * Native selectOption changes jump directly to the named outfit; confirmation
  * and undo use ordinary keyboard events. No application state is assigned.
@@ -38,7 +38,7 @@ try {
   const before = await saved(page);
   await press(page, '.mode-card[data-mode="versus"]');
   await press(page, '[data-side="1"]'); await press(page, '[data-fighter="pomni"]');
-  assert.deepEqual(await page.locator('[data-fighter="pomni"] .fighter-chip').allTextContents(), ['J1', 'J2']);
+  assert.deepEqual(await page.locator('[data-fighter="pomni"] .fighter-chip').allTextContents(), ['J1', 'CPU']);
   assert.match(await page.locator('#selection-status').textContent(), /Adversaire : Pomni/);
   await page.evaluate(() => { window.__observedChoices = 0; new MutationObserver(() => window.__observedChoices++).observe(document.querySelector('#selection-status'), { childList: true }); });
   await page.keyboard.press('Enter'); assert.equal(await page.evaluate(() => window.__observedChoices), 0);
@@ -89,16 +89,39 @@ try {
   await press(page, '[data-mode="training"]');
   assert.equal(await page.locator('#undo-selection-0').isDisabled(), true);
   assert.equal(await page.locator('#undo-selection-1').isDisabled(), true);
-  await press(page, '[data-fighter="pomni"]'); await press(page, '[data-action="start"]');
+  assert.equal(await page.locator('[data-selection-step="fighters"]').isVisible(), true);
+  assert.equal(await page.locator('[data-action="start"]').count(), 0);
+  const search = page.getByRole('searchbox', { name: 'Chercher un artiste' });
+  const sunName = await page.locator('[data-fighter="sun"] strong').textContent();
+  await search.fill(sunName);
+  assert.equal(await page.locator('[data-fighter="sun"]').isVisible(), true);
+  assert.equal(await page.locator('[data-fighter="jax"]').isVisible(), false);
+  await press(page, '[data-fighter="sun"]');
+  await search.fill('');
+  await press(page, '[data-side="1"]');
+  await press(page, '[data-fighter="moon"]');
+  await press(page, '[data-action="choose-stage"]');
+  assert.equal(await page.locator('[data-selection-step="stages"]').isVisible(), true);
+  await press(page, '[data-stage="falseexit"]');
+  const stageName = await page.locator('#stage-preview-title').textContent();
+  await page.keyboard.press('Escape');
+  await focus(page, '[data-action="choose-stage"]');
+  assert.equal(await page.locator('[data-selection-artist="0"]').getAttribute('data-appearance-id'), 'sun');
+  assert.equal(await page.locator('[data-selection-artist="1"]').getAttribute('data-appearance-id'), 'moon');
+  await page.keyboard.press('Enter');
+  await focus(page, '[data-stage="falseexit"]');
+  await press(page, '[data-action="start"]');
   await page.waitForFunction(() => window.Encore.ready);
   assert.equal(await page.evaluate(() => window.Encore.screen), 'fight');
+  assert.deepEqual(await page.evaluate(() => window.Encore.snapshot.fighters.map(fighter => fighter.id)), ['sun', 'moon']);
+  assert.ok((await page.locator('.fight-caption').textContent()).includes(stageName));
   assert.equal(await page.locator('#selection-status').textContent(), '');
   await press(page, '[data-action="pause"]'); await press(page, '#modal [data-action="home"]');
   await press(page, '.mode-card[data-mode="versus"]');
   assert.equal(await page.locator('#undo-selection-0').isDisabled(), true);
   assert.equal(await page.locator('#undo-selection-1').isDisabled(), true);
   assert.deepEqual(await saved(page), before);
-  record('actual match start requires no extra confirmation and leaving or re-entering clears temporary histories without saving anything');
+  record('the arena step restores the chosen guests and stage after Escape; their training duel uses the same artists and arena');
   await browser.close(); browser = null;
 
   // A fresh process isolates the narrow-screen journey from decoded desktop art.
@@ -118,6 +141,12 @@ try {
   await page.waitForTimeout(150);
   assert.equal(await page.locator('[data-selection-artist="0"] canvas').evaluate(canvas => canvas.toDataURL()), pixels);
   await page.locator('.selection-summary').screenshot({ path: path.join(output, 'mobile-static-selection.png') });
+  await page.locator('[data-action="choose-stage"]').tap();
+  await page.locator('[data-stage="manor"]').tap();
+  assert.equal(await page.locator('#stage-preview').getAttribute('data-stage-preview'), 'manor');
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  await page.locator('[data-action="choose-fighters"]').tap();
+  await focus(page, '[data-action="choose-stage"]');
   assert.deepEqual(await saved(page), mobileBefore);
   record('390px standalone selection stays static with reduced motion, has no overflow and returns keyboard focus after undo');
 
