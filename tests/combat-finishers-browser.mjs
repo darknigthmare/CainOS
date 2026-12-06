@@ -9,7 +9,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { COSTUMES, FIGHTERS, STAGES, VARIANTS } from '../combat/data.mjs';
+import { COMBAT_COSTUMES, COSTUMES, FIGHTERS, STAGES, VARIANTS } from '../combat/data.mjs';
 import { FINISHER_CATALOG, FINISHER_VARIANTS } from '../combat/finisher-catalog.mjs';
 import { ART_FILES } from '../combat/offline-manifest.mjs';
 import { REPLAY_KEY, SAVE_KEY, validateReplay } from '../combat/session.mjs';
@@ -255,11 +255,13 @@ try {
 
   await setReduced(true);
   const costumeBaseline = await persistent();
+  const archiveAppearances = [...VARIANTS, ...COMBAT_COSTUMES.filter(item =>
+    !COSTUMES.includes(item) && FIGHTERS.some(fighter => fighter.id === item.fighterId))];
   for (const fighter of FIGHTERS) {
-    const variants = VARIANTS.filter(item => item.fighterId === fighter.id);
+    const variants = archiveAppearances.filter(item => item.fighterId === fighter.id);
     await openArtist(fighter.id);
     const offered = await page.locator('#finale-costume option').evaluateAll(options => options.map(option => option.value).filter(Boolean));
-    assert.deepEqual(offered.sort(), COSTUMES.filter(item => item.fighterId === fighter.id).map(item => item.id).sort());
+    assert.deepEqual(offered.sort(), COMBAT_COSTUMES.filter(item => item.fighterId === fighter.id).map(item => item.id).sort());
     for (const variant of variants) {
       await page.locator('#finale-costume').selectOption(variant.id);
       await waitReady(`${fighter.id}.impact`);
@@ -274,9 +276,9 @@ try {
     }
     await closeGallery();
   }
-  assert.equal(costumeChecks.length, VARIANTS.length);
-  await assertPersistent(costumeBaseline, `All ${VARIANTS.length} archive costumes`);
-  checked(`${VARIANTS.length} costumes : profil, sauvegarde brute et replay non vide inchangés`);
+  assert.equal(costumeChecks.length, archiveAppearances.length);
+  await assertPersistent(costumeBaseline, `All ${archiveAppearances.length} archive costumes`);
+  checked(`${archiveAppearances.length} costumes : profil, sauvegarde brute et replay non vide inchangés`);
   assert.ok(!/indisponible/i.test(await page.locator('#toast').textContent()), 'No missing-art toast');
   for (let offset = 0; offset < contacts.length; offset += 21) {
     sheets.push(await makeContactSheet(offset / 21, contacts.slice(offset, offset + 21), Math.ceil(contacts.length / 21)));

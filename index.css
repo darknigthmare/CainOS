@@ -5423,3 +5423,19 @@ body:not([data-fps-interaction-channel="none"]) .circus-dos-overlay.doom .circus
     box-sizing: border-box;
   }
 }
+
+/* Encore owns the viewport while its window is active. Keep the iframe mounted so
+   minimising it suspends the same match and reopening it restores the pause menu. */
+body.encore-foreground { margin: 0; overflow: hidden; }
+.encore-foreground :is(.crt-monitor,.crt-bezel,.crt-screen,.crt-glass,#desktop-workspace,#windows-container,#win-combat) {
+  position: fixed !important; inset: 0 !important; margin: 0 !important; padding: 0 !important;
+  width: 100% !important; height: 100% !important; min-width: 0 !important; min-height: 0 !important;
+  max-width: none !important; max-height: none !important; border: 0 !important;
+  border-radius: 0 !important; box-shadow: none !important; transform: none !important;
+}
+.encore-foreground .crt-monitor > :not(.crt-bezel),
+.encore-foreground .crt-glass > :not(#desktop-workspace),
+.encore-foreground #desktop-workspace > :not(#windows-container),
+.encore-foreground #windows-container > :not(#win-combat),
+.encore-foreground #win-combat > :not(.combat-window-body) { visibility: hidden; pointer-events: none; }
+.encore-foreground #win-combat > .combat-window-body { position: absolute; inset: 0; margin: 0; padding: 0; border: 0; }

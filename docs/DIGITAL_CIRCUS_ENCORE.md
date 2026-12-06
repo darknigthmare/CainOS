@@ -5,6 +5,52 @@ Version jouable : **0.7.0**, règles de simulation **0.5.0** — sortie initiale
 **27 novembre 2026**. Le guide général de combat est associé à la bible le
 **25 novembre**, ses deux extensions le **27 novembre 2026**.
 
+## Le Grand Duel · 3 décembre 2026
+
+Depuis CainOS ou la version autonome, **Versus CPU** ou **Duel local** ouvre la sélection des artistes.
+J1 choisit son artiste et sa tenue, puis le rival ou J2 fait son choix. L’écran
+suivant projette le décor sélectionné. **Lever le rideau** charge les deux
+apparences et l’arène dans le même moteur que les autres modes.
+
+L’arène prend toute la surface disponible. **Échap**, **Start** et le bouton
+**Pause** ouvrent l’entracte et figent la simulation. **Liste des coups** montre
+les dix techniques de l’artiste choisi et les touches associées à son côté.
+**Commandes** présente aussi la manette et le tactile. En entraînement, ouvre
+le laboratoire depuis l’entracte. En tournoi, tu y trouveras le tableau.
+Dans CainOS, **Bureau CainOS** permet de revenir au bureau puis de rouvrir
+le duel suspendu. **Plein écran** agrandit le jeu lorsque le navigateur le permet.
+
+| Fonction du suivi | Comportement jouable |
+| --- | --- |
+| PRE-01 · distribution | Le versus CPU, le duel local et l’entraînement proposent 110 combattants. Les parcours conservent leurs 64 artistes et les rencontres prévues dans leurs sauvegardes. |
+| PRE-03 · apparences | Les modes libres proposent 587 tenues en plus des 110 apparences de base. La sélection et la garde-robe des archives aboutissent au même dessin en combat. Les replays enregistrent l’identité et la tenue de chaque côté. |
+| PRE-06 · décors | La sélection présente les 27 arènes partagées et les arrangements des artistes retenus lorsqu’ils en possèdent. Le mode Histoire présente les lieux déjà prévus pour ses chapitres. |
+| PRE-11 et CTL-08 · mouvement et commandes | Le spectacle anime les lettres de l’enseigne, les artistes à l’affiche et les transitions. Les sélections disposent d’un focus clavier et manette, de boutons tactiles et d’une présentation à mouvement réduit. |
+
+Les **46 invités** ont chacun un identifiant, un corps de collision et les dix
+commandes du kit d’exhibition d’Encore. Ainsi, Soleil et Lune peuvent
+s’affronter en duel local. Les douze apparences supplémentaires comprennent
+les rivaux en tenue de baseball, deux dessins d’Abel et les membres illustrés de
+groupes d’archives. Les deux anciennes fiches d’Evil Pomni donnent accès à la
+même invitée. Cinq invités dont la source est cadrée en buste apparaissent sur
+un moniteur du cirque. [Distribution des invités](../combat/guest-roster.mjs)
+
+Parmi les **697 apparences** sélectionnables en mode libre, 548 disposent de
+dessins d’action. Le contrôle du catalogue rattache les 4 555 dessins publiés
+à une apparence et à une pose du moteur. Les 149 autres gardent leur propre silhouette pendant les
+coups et les déplacements. Les attaques, collisions et jauges restent actives
+dans les deux cas. Les gestes de sélection dessinés image par image pour chaque
+artiste et la comparaison canonique plan par plan restent à produire.
+[Résolution des illustrations](../combat/illustrations.mjs)
+
+La garde-robe relie **170 des 184 fiches historiques** au jeu. Les quatorze
+autres sont neuf accessoires ou fragments, trois effets et les deux icônes
+barrées « What-if » de Ragatha et Gangle. Le vestiaire de campagne conserve
+ses 575 tenues. [Catalogue et correspondances](../combat/data.mjs) ·
+[Contrôles de non-régression](../tests/combat-guest-roster.test.mjs)
+
+## Catalogue de campagne publié le 27 novembre 2026
+
 Encore partage son moteur entre l’application CainOS et le jeu autonome :
 **64 combattants, 640 techniques, 27 arènes au total, 9 modes, 575 costumes et
 184 archives**. Les 27 arènes comprennent **18 décors hors crossovers et neuf

@@ -61,18 +61,19 @@ try {
   await page.route(blocked, route => { failedRequests++; return route.abort(); });
   const fallback = await page.evaluate(async () => {
     const { getFighter, VARIANTS } = await import('/combat/data.mjs');
-    const { CombatRenderer, getFrame } = await import('/combat/render.mjs');
+    const { CombatRenderer } = await import('/combat/render.mjs');
     const { loadFighterIllustration } = await import('/combat/illustrations.mjs');
     const variant = VARIANTS.find(item => item.id === 'maidjax');
     const f = { ...getFighter('jax'), costume: variant.id, sprite: variant.sprite, animation: variant.animation || null };
     const renderer = new CombatRenderer(document.createElement('canvas'));
     await renderer.preload([f]);
     if (await loadFighterIllustration('poses', f, 'crouch')) return false;
-    const archive = getFrame(f, 'idle', 0);
+    const stance = await loadFighterIllustration('stance', f);
+    if (!stance) throw new Error('Expected the published Maid Jax stance');
     const ctx = renderer.ctx, draw = ctx.drawImage.bind(ctx);
     let draws = 0;
     ctx.drawImage = (source, ...args) => {
-      if (source === archive.canvas) draws++;
+      if (source === stance.canvas) draws++;
       return draw(source, ...args);
     };
     for (let tick = 0; tick < 12; tick++) {
@@ -84,7 +85,7 @@ try {
   assert.equal(failedRequests, 1);
   await page.unroute(blocked);
   await page.clock.fastForward(5100);
-  checked('A missing action keeps its exact-costume archive without repeated requests per frame', { frames: 12, failedRequests });
+  checked('A missing action keeps its exact-costume stance without repeated requests per frame', { frames: 12, failedRequests });
   if (!appearances.some(item => item.id === 'maidjax')) requests.delete('/assets/encore/poses/maidjax/crouch.webp');
 
   // Run the production selection logic and capture the actual drawImage call,

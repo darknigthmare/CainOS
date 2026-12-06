@@ -85,6 +85,7 @@ async function enterTournament() {
 async function start(mode, fighter = 'jax') {
   await page.locator(`.mode-card[data-mode="${mode}"]`).click();
   await page.locator(`[data-fighter="${fighter}"]`).click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('#select-difficulty').selectOption('easy');
   await page.locator('[data-action="start"]').click();
   if (await page.locator('#modal [data-action="start-new"]').count()) await page.locator('#modal [data-action="start-new"]').click();
@@ -204,8 +205,8 @@ async function reloadCheckpoint(expected) {
 
 async function showBracket() {
   const resultButton = page.locator('#modal[open] [data-action="bracket"]');
-  if (await resultButton.count()) await resultButton.click();
-  else await page.locator('.fight-toolbar [data-action="bracket"]').click();
+  if (!await resultButton.count()) await page.locator('main [data-action="pause"]').click();
+  await resultButton.click();
   assert.equal(await page.locator('.tournament-bracket > section').count(), 3);
   assert.equal(await page.locator('.bracket-match').count(), 7);
   assert.ok((await page.locator('#modal').textContent()).includes('simulés'));
@@ -351,6 +352,7 @@ try {
   await home();
   const preserved = await profile();
   await page.locator('.mode-card[data-mode="tournament"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();
   assert.ok(await page.locator('#modal [data-action="start-new"]').isVisible());
   assert.deepEqual(await profile(), preserved);

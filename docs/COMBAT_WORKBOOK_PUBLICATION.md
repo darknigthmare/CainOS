@@ -1,5 +1,13 @@
 # Publication du classeur de suivi
 
+## Suivi du 3 décembre 2026
+
+L’avenant de la bible décrit la distribution des modes libres, le parcours
+artistes → arène et le raccordement des sprites pour les repères **PRE-01,
+PRE-03, PRE-06, PRE-11 et CTL-08**. Le classeur et ses empreintes documentent
+la publication du 27 novembre. Ses 64 artistes et 575 costumes correspondent
+au catalogue de campagne. [Avenant Le Grand Duel](DIGITAL_CIRCUS_ENCORE.md#le-grand-duel--3-décembre-2026)
+
 ## Association du guide à la bible — 25 novembre 2026
 
 La passe documentaire ajoute **Guide combat** : 30 rubriques, 100 exigences

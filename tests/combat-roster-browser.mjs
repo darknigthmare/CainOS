@@ -1,5 +1,5 @@
 /**
- * Real Versus CPU duels, one for every fighter in the current roster.
+ * Real Versus CPU duels, one for every campaign fighter in the current roster.
  * Uses normal menus, settings and physical keyboard events. Encore snapshots and
  * storage are read only. No production hook, state injection or health change.
  * clock.runFor delivers every RAF; it accelerates wall time, not simulation steps.
@@ -11,7 +11,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { FIGHTERS, STAGES } from '../combat/data.mjs';
+import { FIGHTERS, STAGES, getDedicatedStage, rosterForMode } from '../combat/data.mjs';
 import { GAME_VERSION, SAVE_KEY, REPLAY_KEY, replayRulesVersion, validateReplay } from '../combat/session.mjs';
 
 let playwright;
@@ -70,7 +70,7 @@ const advance = ms => page.clock.runFor(ms);
 
 async function selectAndStart(fighter, opponent, stage) {
   await page.locator('.mode-card[data-mode="versus"]').click();
-  assert.equal(await page.locator('.roster [data-fighter]').count(), FIGHTERS.length);
+  assert.equal(await page.locator('.roster [data-fighter]').count(), rosterForMode('versus').length);
   await page.locator('[data-side="0"]').click();
   await page.locator(`[data-fighter="${fighter.id}"]`).click();
   assert.equal(await page.locator(`[data-fighter="${fighter.id}"]`).getAttribute('aria-pressed'), 'true');
@@ -82,6 +82,10 @@ async function selectAndStart(fighter, opponent, stage) {
   await page.locator('#variant-1').selectOption('');
   assert.equal(await page.locator(`[data-fighter="${opponent.id}"]`).getAttribute('aria-pressed'), 'true');
   assert.equal(await page.locator('[data-selection-artist="1"]').getAttribute('data-appearance-id'), opponent.id);
+  await page.locator('[data-action="choose-stage"]').click();
+  const dedicated = [...new Set([fighter.id, opponent.id])].map(getDedicatedStage).filter(Boolean);
+  const arenaIds = await page.locator('.stage-card').evaluateAll(cards => cards.map(card => card.dataset.stage));
+  assert.deepEqual(arenaIds, [...STAGES, ...dedicated].map(arena => arena.id));
   await page.locator('#select-difficulty').selectOption('easy');
   await page.locator(`[data-stage="${stage.id}"]`).click();
   assert.equal(await page.locator(`[data-stage="${stage.id}"]`).getAttribute('aria-pressed'), 'true');
@@ -248,7 +252,7 @@ try {
   const earned = await profile();
   assert.deepEqual(report.playedMatches.map(match => match.fighter), FIGHTERS.map(fighter => fighter.id));
   assert.equal(new Set(report.playedMatches.map(match => match.fighter)).size, FIGHTERS.length);
-  checked('All roster fighters are selected through the Versus CPU menu', 'J1 appearance, CPU rival, stage, initial health and stored match configuration checked for every duel.');
+  checked('All campaign roster fighters are selected through the Versus CPU menu', 'J1 appearance, CPU rival, stage, initial health and stored match configuration checked for every duel.');
   assert.equal(earned.stats.matches, FIGHTERS.length); assert.equal(earned.stats.wins + earned.stats.losses, FIGHTERS.length);
   checked('All roster keyboard duels reach a real match result', 'One winning round per duel, commands executed by J1, no abandoned or injected result; wins and losses both accepted.');
   assert.equal(earned.history.length, 12);

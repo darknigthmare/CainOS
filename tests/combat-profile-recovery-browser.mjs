@@ -111,6 +111,7 @@ try {
   // exercises app.refreshStoredProfile before it persists an earned reward.
   await page.locator('.mode-card[data-mode="challenge"]').click();
   await page.locator('[data-challenge="specialist"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore.ready && window.Encore.snapshot.phase === 'fight');
   for (const key of ['KeyT', 'KeyK', 'KeyI', 'KeyL']) {

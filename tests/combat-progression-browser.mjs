@@ -64,6 +64,7 @@ async function home() {
 async function start(mode, fighter = 'jax') {
   await page.locator(`.mode-card[data-mode="${mode}"]`).click();
   await page.locator(`[data-fighter="${fighter}"]`).click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('#select-difficulty').selectOption('easy');
   await page.locator('[data-action="start"]').click();
   if(await page.locator('[data-action="start-new"]').count())await page.locator('[data-action="start-new"]').click();
@@ -145,6 +146,7 @@ async function checkVolatileProfile() {
     await volatile.locator('.mode-card[data-mode="challenge"]').click();
     await volatile.locator(`[data-challenge="${challenge}"]`).click();
     await volatile.locator('[data-fighter="jax"]').click();
+    await volatile.locator('[data-action="choose-stage"]').click();
     await volatile.locator('[data-action="start"]').click();
     await volatile.waitForFunction(() => window.Encore.ready, null, { polling: 50 });
     await volatile.clock.runFor(1800);
@@ -314,6 +316,7 @@ try {
   assert.equal(await isolated.locator('#os-link').isVisible(), false);
   assert.equal(await isolated.evaluate(() => window.Encore.profile.stats.matches), 0, 'Other origin has its own profile');
   await isolated.locator('.mode-card[data-mode="training"]').click();
+  await isolated.locator('[data-action="choose-stage"]').click();
   await isolated.locator('[data-action="start"]').click();
   await isolated.waitForFunction(() => window.Encore.ready && window.Encore.snapshot.phase === 'fight');
   await isolated.keyboard.press('KeyJ');

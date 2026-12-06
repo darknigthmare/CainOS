@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { emptyProfile, SAVE_KEY } from '../combat/session.mjs';
-import { COSTUMES, FIGHTERS } from '../combat/data.mjs';
+import { COSTUMES, FIGHTERS, rosterForMode } from '../combat/data.mjs';
 
 let playwright;
 try { playwright = await import('playwright'); }
@@ -37,8 +37,9 @@ async function pageFor(entry = '/combat/', fixture = null) {
 }
 async function select(page, mode, fighter) {
   await page.locator(`.mode-card[data-mode="${mode}"]`).click();
-  assert.equal(await page.locator('.roster [data-fighter]').count(), FIGHTERS.length);
-  assert.deepEqual(await page.locator('.roster [data-fighter]').evaluateAll(items => items.map(item => item.dataset.fighter)), FIGHTERS.map(item => item.id));
+  const roster = rosterForMode(mode);
+  assert.equal(await page.locator('.roster [data-fighter]').count(), roster.length);
+  assert.deepEqual(await page.locator('.roster [data-fighter]').evaluateAll(items => items.map(item => item.dataset.fighter)), roster.map(item => item.id));
   await page.locator(`[data-fighter="${fighter}"]`).click();
 }
 try {
@@ -59,18 +60,21 @@ try {
   assert.deepEqual(queenieCrossovers.map(costume => [costume.crossover.series, costume.crossover.style]),
     crossoverSeries.flatMap(series => ['hommage', 'resident', 'fusion'].map(style => [series, style])),
     'Every published series keeps Queenie’s three distinct styles');
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-stage="home-queenie"]').click();
   assert.equal(await page.locator('[data-stage="home-queenie"]').getAttribute('aria-pressed'), 'true');
-  pass('64 fighters are selectable; Queenie keeps her original appearance and exactly her 27 published crossovers');
+  pass('The local roster matches the catalogue; Queenie keeps her original appearance and exactly her 27 published crossovers');
+  await page.locator('[data-action="choose-fighters"]').click();
   await page.locator('[data-fighter="pomni"]').click();
   const picker = page.locator('[data-costume-picker="variant-0"]');
   await picker.locator('summary').click();
   await picker.locator('[data-costume-filter="series"]').selectOption('murderdrones');
   await picker.locator('[data-costume-filter="style"]').selectOption('fusion');
   await page.locator('#variant-0').selectOption('glitch-murderdrones-pomni-fusion');
-  await page.locator('[data-stage="coppernine"]').click();
   assert.equal(await page.locator('[data-selection-artist="0"]').getAttribute('data-appearance-id'), 'glitch-murderdrones-pomni-fusion');
   await page.screenshot({ path: path.join(output, 'merged-wardrobe.png'), fullPage: false });
+  await page.locator('[data-action="choose-stage"]').click();
+  await page.locator('[data-stage="coppernine"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore.ready && window.Encore.snapshot.phase === 'fight');
   assert.equal(await page.evaluate(() => window.Encore.snapshot.fighters[0].id), 'pomni');
@@ -78,6 +82,7 @@ try {
 
   const arcade = await pageFor();
   await select(arcade, 'arcade', 'max');
+  await arcade.locator('[data-action="choose-stage"]').click();
   await arcade.locator('[data-stage="home-max"]').click();
   await arcade.locator('[data-action="start"]').click();
   await arcade.waitForFunction(() => window.Encore.ready);
@@ -92,6 +97,7 @@ try {
 
   const tournament = await pageFor();
   await select(tournament, 'tournament', 'queenie');
+  await tournament.locator('[data-action="choose-stage"]').click();
   await tournament.locator('[data-action="start"]').click();
   await tournament.waitForFunction(() => window.Encore.ready);
   assert.equal(await tournament.locator('#modal[open] .story-intro').count(), 1);
@@ -143,6 +149,7 @@ try {
   assert.equal(await story.locator('.story-roadmap article').count(), 4);
   assert.equal(await story.locator('.story-roadmap .rival-chapter').count(), 1);
   await story.locator('#modal [data-action="close-modal"]').click();
+  await story.locator('[data-action="choose-stage"]').click();
   await story.locator('[data-action="start"]').click();
   await story.waitForFunction(() => window.Encore.ready);
   await story.locator('[data-action="story-skip"]').click();

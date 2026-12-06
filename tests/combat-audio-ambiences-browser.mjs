@@ -89,6 +89,7 @@ try {
   await page.waitForFunction(() => window.Encore.screen === 'home');
   await page.locator('[data-mode="training"]').click();
   await page.waitForFunction(() => window.Encore.screen === 'select');
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-stage="bigtop"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore?.screen === 'fight' && window.Encore.ready);
@@ -128,6 +129,7 @@ try {
   await page.locator('[data-setting="sound"]').check();
   await page.getByRole('button', { name: 'Jouer', exact: true }).click();
   await page.locator('[data-mode="training"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore?.screen === 'fight' && window.Encore.ready);
   await page.locator('[data-action="pause"]').click();

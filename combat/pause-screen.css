@@ -1,0 +1,53 @@
+dialog[data-pause-view] {
+  width: min(94vw, 900px); max-width: none; max-height: 91dvh; padding: clamp(17px, 3vw, 34px);
+  box-sizing: border-box; color: #fff0ce; background: linear-gradient(135deg,#39223e,#1e182e 63%);
+  border: 1px solid #977558; border-radius: 9px; box-shadow: 0 18px 80px #090511b3;
+  overflow-y: auto; scrollbar-color: #b089a7 #261d31;
+}
+dialog[data-pause-view="main"] { width: min(92vw, 430px); }
+dialog[data-pause-view]::backdrop { background: #120f21b5; }
+dialog[data-pause-view] h2 { font: 800 clamp(2rem,4vw,3.4rem)/1 var(--show-display, "Arial Narrow",sans-serif); text-transform: uppercase; margin: 7px 0 12px; letter-spacing: -.025em; }
+dialog[data-pause-view] .ticket-label { font-weight: bold; color: #ffce69; }
+dialog[data-pause-view] :focus-visible { outline: 3px solid #ffe397; outline-offset: 2px; }
+.pause-bill { color: #ffedc9; font-weight: bold; line-height: 1.5; margin: 0 0 14px; }
+.pause-bill i { color: #ff9c9e; font-family: Georgia,serif; padding: 0 3px; }
+.pause-bill small { display: block; font: 11px/1.5 var(--mono); color: #d7c7da; margin-top: 2px; }
+.pause-menu { display: grid; gap: 5px; border-top: 1px solid #76526c; padding-top: 12px; }
+.pause-menu > button { display: flex; align-items: center; justify-content: space-between; min-height: 41px; padding: 8px 14px; text-align: left; }
+.pause-menu .primary, .pause-footer .primary { background: #ffcf58; color: #211629; }
+.pause-option { font-weight: bold; background: #33273b; border: 1px solid #69516b; border-radius: 3px; }
+.pause-option:hover, .pause-artists button:hover { background: #4b344e; border-color: #dfb284; }
+.pause-option span[aria-hidden] { color: #e6bb97; }
+.pause-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 16px 0 0; padding-top: 12px; border-top: 1px solid #705568; }
+.pause-artists { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 16px 0 8px; }
+.pause-artists button { padding: 8px 12px; border: 1px solid #67516d; background: #2b2034; border-radius: 4px; text-align: left; }
+.pause-artists button[aria-pressed=true] { border-color: #ffd775; box-shadow: inset 0 -2px #ffd775; background: #4d3445; }
+.pause-artists small { display: block; font: 10px/1.4 var(--mono); color: #f5ce92; text-transform: uppercase; }
+.pause-artists b { font: 800 clamp(1.1rem,2.4vw,1.7rem)/1.15 var(--show-display,sans-serif); }
+.pause-kit { color: #dacbdd; font-size: 12px; }
+dialog[data-pause-view] .training-lab { border: 0; margin: 0; padding: 0; background: none; }
+dialog[data-pause-view] .training-heading .ticket-label { display: none; }
+dialog[data-pause-view] .training-heading h3 { margin: 0; font-size: 1rem; }
+dialog[data-pause-view] .keys-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+dialog[data-pause-view] .move-table { width: 100%; }
+@media(max-width:570px) {
+  dialog[data-pause-view] { padding: 15px; }
+  dialog[data-pause-view] .keys-grid { grid-template-columns: minmax(0,1fr); }
+  dialog[data-pause-view] .move-table { min-width: 0; }
+  dialog[data-pause-view] .move-table th, dialog[data-pause-view] .move-table td { padding: 5px 3px; overflow-wrap: anywhere; }
+  dialog[data-pause-view] .move-table .move-fidelity { min-width: 0; }
+  dialog[data-pause-view] .training-heading { flex-wrap: wrap; }
+}
+@keyframes pause-card-in {
+  from { opacity: .35; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+dialog[data-pause-view] #modal-content > h2,
+dialog[data-pause-view] .pause-menu,
+dialog[data-pause-view] .pause-artists { animation: pause-card-in .17s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  dialog[data-pause-view] #modal-content > h2, dialog[data-pause-view] .pause-menu, dialog[data-pause-view] .pause-artists { animation: none; }
+}
+.reduced-motion dialog[data-pause-view] #modal-content > h2,
+.reduced-motion dialog[data-pause-view] .pause-menu,
+.reduced-motion dialog[data-pause-view] .pause-artists { animation: none; }

@@ -89,16 +89,27 @@ export class InputController {
       button.addEventListener('contextmenu', e => e.preventDefault());
     });
   }
+  pollPause(pads = this.gamepads()) {
+    // Check only Start when training is frozen. Movement and strikes remain
+    // buffered until the player explicitly advances one frame.
+    const pressed = pads.some((pad, side) => pad?.buttons?.[9]?.pressed && !this.padPrevious[side]?.[9]);
+    for (const [side, pad] of pads.entries()) this.padPrevious[side][9] = !!pad?.buttons?.[9]?.pressed;
+    if (pressed) { this.clear(); this.onPause(); }
+    return pressed;
+  }
+  pollFrozenTraining(onStep) {
+    const pads = this.gamepads();
+    if (this.pollPause(pads)) return;
+    const step = pads.some((pad, side) => pad?.buttons?.[8]?.pressed && !this.padPrevious[side]?.[8]);
+    for (const [side, pad] of pads.entries()) this.padPrevious[side][8] = !!pad?.buttons?.[8]?.pressed;
+    if (step) onStep();
+  }
   poll(fighters = [], local = false) {
     this.refreshBindings();
     const pads = this.gamepads();
     if(!this.enabled()){this.clear();this.rememberPads(pads);return [{},{}];}
     this.lastPollMode='combat';
-    // Pause belongs to the whole encounter, even when both players press Start
-    // on the same tick. Consume it before producing either player's commands.
-    if(pads.some((pad,index)=>pad?.buttons?.[9]?.pressed&&!this.padPrevious[index]?.[9])) {
-      this.clear(); this.rememberPads(pads); this.onPause(); return [{},{}];
-    }
+    if(this.pollPause(pads))return [{},{}];
     const touchTaps=new Set(this.touchTaps.values());
     const result = [0,1].map(index => {
       const map = this.bindings[index];
@@ -130,7 +141,7 @@ export class InputController {
     return result;
   }
   /** Menu navigation is opt-in; the UI retains focus, click and Back semantics. */
-  pollMenu(now=performance.now(), { disabled=false }={}) {
+  pollMenu(now=performance.now(), { disabled=false, pauseMenu=false }={}) {
     // Calling the optional menu poll from a shared RAF must not consume combat
     // button edges or change controller ownership while a fight is active.
     if(this.enabled())return null;
@@ -142,7 +153,7 @@ export class InputController {
       const x=dx||((Math.abs(pad?.axes?.[0]||0)>.55)?pad.axes[0]:0);
       const y=dy||((Math.abs(pad?.axes?.[1]||0)>.55)?pad.axes[1]:0);
       const direction=(x||y)?Math.abs(y)>=Math.abs(x)?(y<0?'up':'down'):(x<0?'left':'right'):null;
-      return { direction, back:edge(1), select:edge(0)||edge(9), active:!!direction||button(0)||button(1)||button(9) };
+      return { direction, back:edge(1), resume:pauseMenu && edge(9), select:edge(0)||edge(9), active:!!direction||button(0)||button(1)||button(9) };
     });
     const busy=states.some(state=>state.active);
     if(this.lastPollMode==='combat')this.menuNeedsNeutral=busy;
@@ -152,7 +163,7 @@ export class InputController {
       this.menuNeedsNeutral=busy;this.menuDirection=null;return null;
     }
     if(this.menuNeedsNeutral){if(!busy)this.menuNeedsNeutral=false;this.menuDirection=null;return null;}
-    let action=states.some(state=>state.back)?'back':states.some(state=>state.select)?'select':null;
+    let action=states.some(state=>state.resume)?'resume':states.some(state=>state.back)?'back':states.some(state=>state.select)?'select':null;
     const direction=states.find(state=>state.direction)?.direction || null;
     if(!action && direction){
       if(direction!==this.menuDirection){action=direction;this.menuNextAt=time+350;}

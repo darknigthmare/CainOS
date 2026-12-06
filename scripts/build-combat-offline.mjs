@@ -7,6 +7,10 @@ import { FIGHTERS, ARCHIVE, GAME } from '../combat/data.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const folder = path.join(root, 'combat');
 const core = fs.readdirSync(folder).filter(name => /\.(?:mjs|js|css|html|svg|png|webmanifest)$/.test(name) && name !== 'offline-manifest.mjs').sort();
+// The entry screen stays illustrated on an offline launch, even before the full art pack is downloaded.
+for (const name of fs.readdirSync(path.join(folder, 'marquee')).sort()) {
+  if (/\.(?:webp|ttf)$/.test(name)) core.push('marquee/' + name);
+}
 const illustrations = [];
 const collectIllustrations = (directory) => {
   if (!fs.existsSync(directory)) return;

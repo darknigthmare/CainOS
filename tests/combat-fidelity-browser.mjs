@@ -10,7 +10,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
 import { FIGHTERS, STAGES, VARIANTS, getReplayFighter } from '../combat/data.mjs';
-import { FIDELITY_SOURCES } from '../combat/fidelity.mjs';
+import { FIDELITY_SOURCES, getIllustratedFighterFidelity, getFidelitySources } from '../combat/fidelity.mjs';
 import { getStoryRoute } from '../combat/stories.mjs';
 import { CombatEngine, FIXED_DT } from '../combat/engine.mjs';
 import { GAME_VERSION, REPLAY_VERSIONS, REPLAY_KEY, replayRulesVersion, packInput, replayInputs, validateReplay } from '../combat/session.mjs';
@@ -70,14 +70,19 @@ try {
     assert.ok(await page.locator('.fighter-fidelity[open] .fidelity-copy').isVisible());
     assert.match(await page.locator('.fighter-fidelity').textContent(), /Dans Encore/);
     const links = await page.locator('.fidelity-sources a').evaluateAll(nodes => nodes.map(node => ({ href: node.href, rel: node.rel, target: node.target })));
-    assert.ok(links.length > 0, fighter.id);
+    const fidelity = getIllustratedFighterFidelity(fighter.id);
+    const fighterSources = await page.locator('.fighter-fidelity .fidelity-sources a').evaluateAll(nodes => nodes.map(node => node.href));
+    assert.deepEqual(fighterSources, getFidelitySources(fidelity.sourceIds).map(source => source.url), fighter.id);
+    if (fidelity.sourceKind === 'original-encore') {
+      assert.match(await page.locator('.fighter-fidelity').textContent(), /Création originale/);
+    } else assert.ok(fighterSources.length > 0, fighter.id);
     for (const link of links) {
       assert.ok(registeredURLs.has(link.href), `unregistered source ${link.href}`);
       assert.equal(link.target, '_blank');
       assert.match(link.rel, /noopener/);
     }
   }
-  checked('All 14 fighters and 140 techniques expose their shared source notes', 'Every displayed reference resolves to the central register; adaptation text remains separate from the observed traits.');
+  checked(`All ${FIGHTERS.length} fighters and their ${FIGHTERS.length * 10} techniques expose their source or original-design notes`, 'Every displayed reference resolves to the central register; adaptation text remains separate from the observed traits.');
 
   await page.locator('[data-codex="pomni"]').click();
   const disclosure = page.locator('.fighter-fidelity summary');
@@ -93,6 +98,7 @@ try {
 
   await page.locator('[data-nav="home"]').first().click();
   await page.locator('.mode-card[data-mode="versus"]').click();
+  await page.locator('[data-action="choose-stage"]').click();
   for (const stage of STAGES) {
     await page.locator(`[data-stage="${stage.id}"]`).click();
     assert.equal(await page.locator('#stage-preview').getAttribute('data-stage-preview'), stage.id);
@@ -116,12 +122,16 @@ try {
   await page.locator('.mode-card[data-mode="story"]').click();
   for (const fighter of FIGHTERS) {
     await page.locator(`[data-fighter="${fighter.id}"]`).click();
-    const expected = getStoryRoute(fighter.id).chapters[0].stageId;
+    const chapters = getStoryRoute(fighter.id).chapters;
+    const expected = chapters[0].stageId;
+    await page.locator('[data-action="choose-stage"]').click();
     assert.equal(await page.locator('#stage-preview').getAttribute('data-stage-preview'), expected);
+    assert.equal(await page.locator('.stage-card:disabled').count(), chapters.length);
     assert.equal(await page.locator(`[data-stage="${expected}"]`).getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.locator(`[data-stage="${expected}"]`).isDisabled(), true);
+    await page.locator('[data-action="choose-fighters"]').click();
   }
-  assert.equal(await page.locator('.stage-card:disabled').count(), STAGES.length);
-  checked('Story selection previews the first chapter of all 14 routes', 'The preview follows the chosen artist and chapter rather than a previously chosen free-duel arena.');
+  checked(`Story selection previews the first chapter of all ${FIGHTERS.length} routes`, 'The preview follows the chosen artist and chapter rather than a previously chosen free-duel arena.');
 
   await page.locator('[data-nav="home"]').first().click();
   const originalProfile = await page.evaluate(() => window.Encore.profile);
@@ -182,6 +192,7 @@ try {
   await mobile.goto(`${base}/combat/`, { waitUntil: 'networkidle' });
   await mobile.waitForFunction(() => window.Encore?.screen === 'home');
   await mobile.locator('.mode-card[data-mode="versus"]').tap();
+  await mobile.locator('[data-action="choose-stage"]').tap();
   await mobile.locator('[data-stage="cellar"]').tap();
   await mobile.locator('.stage-fidelity summary').tap();
   assert.equal(await mobile.locator('#stage-preview').getAttribute('data-stage-preview'), 'cellar');
