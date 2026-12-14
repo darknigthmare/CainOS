@@ -4,6 +4,7 @@
  * Each cycle is finite and uses at most four voices. There is no engine RNG.
  */
 import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
 const freeze = value => {
   if (value && typeof value === 'object') {
     Object.values(value).forEach(freeze);
@@ -29,6 +30,17 @@ const sideshowAmbiences = {
   sideshowroof: ambience('sideshowroof', 'Vent sur les wagons', 'Deux passages de vent et une vibration métallique espacée au-dessus du convoi ; création sonore Encore.', 8.6, [
     air(780, 1650, 2.2, 0, 'bandpass', .017, .5), tone(185, 97, .24, 2.8, 'triangle', .009),
     air(1700, 920, 2.1, 4.5, 'bandpass', .014, .5),
+  ]),
+};
+const continuationAmbiences = {
+  pomniroom: ambience('pomniroom', 'Chambre silencieuse', 'Un souffle feutré et un léger craquement du bois ; création sonore Encore.', 10.7, [
+    air(310, 260, 2.0, 0, 'lowpass', .009), tone(157, 111, .24, 4.7, 'triangle', .006),
+  ]),
+  therapyroom: ambience('therapyroom', 'Entre deux questions', 'Un souffle doux sous les pauses de la mélodie ; création sonore Encore.', 11.6, [
+    air(420, 350, 2.7, 0, 'lowpass', .008), tone(196, 194, 1.1, 5.2, 'sine', .005),
+  ]),
+  caoffice: ambience('caoffice', 'Ventilateurs des terminaux', 'Ronflement électrique faible et ventilation des postes ; création sonore Encore.', 9.9, [
+    tone(120, 121, 2.0, 0, 'sine', .008), air(510, 420, 2.6, 2.4, 'lowpass', .011), tone(182, 180, .8, 6.7, 'sine', .005),
   ]),
 };
 export const AUDIO_AMBIENCES = freeze({
@@ -114,5 +126,6 @@ export const AUDIO_AMBIENCES = freeze({
     tone(64, 62, 2.6, 0, 'sine', .009), air(310, 190, 2.0, 4.3, 'lowpass', .009), tone(96, 94, 1.7, 8.0, 'triangle', .005),
   ]),
   ...Object.fromEntries(SIDESHOW_STAGES.map(({ id }) => [id, sideshowAmbiences[id]])),
+  ...Object.fromEntries(CONTINUATION_20261214_STAGES.map(({ id }) => [id, continuationAmbiences[id]])),
 });
 export const AMBIENCE_STAGE_IDS = Object.freeze(Object.keys(AUDIO_AMBIENCES));

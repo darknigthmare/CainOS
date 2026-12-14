@@ -1,5 +1,6 @@
 import { CROSSOVER_STAGES } from './crossover-stages.mjs';
 import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
 import { createLegacyCrossoverCostumes, createNpcCrossoverCostumes } from './crossovers.mjs';
 import { COSTUME_ADDITIONS } from './costume-additions.mjs';
 import { orderCostumeExtensions } from './costume-order.mjs';
@@ -274,6 +275,8 @@ export const STAGES = [
   stage('abstractionthreshold', 'Le seuil de l’abstraction', 'Une création Encore : faille d’obsidienne, yeux lointains et passerelle minérale horizontale.', { sky: '#080c19', back: '#172637', accent: '#91e7ee', floor: '#263749', grid: '#526479' }, 'adaptation', { provenance: 'Lieu original Encore', sourceStatus: 'Création originale, aucun lieu officiel revendiqué' }),
   ...SIDESHOW_STAGES.map(({ id, name, description, palette, sourceId }) =>
     stage(id, name, description, palette, sourceId, { provenance: 'Décor Sideshow adapté pour Encore' })),
+  ...CONTINUATION_20261214_STAGES.map(({ id, name, description, palette, sourceId }) =>
+    stage(id, name, description, palette, sourceId, { provenance: 'Intérieur de la série adapté pour Encore' })),
 ];
 
 // One dedicated arrangement per playable artist, next to the shared
@@ -452,9 +455,16 @@ export const BASE_SPRITE_GUEST_COSTUMES = createBaseSpriteCostumes(guests.fighte
 // Later campaign additions must also follow those twelve guest appearances
 // in free play, preserving the complete 587-appearance published prefix.
 const PRE_GUEST_CAMPAIGN_COSTUME_COUNT = 575;
+// The first Sideshow lot published four campaign appearances, then Bazooble.
+// Future campaign additions must follow that guest too: all 592 IDs stay put.
+const INITIAL_SIDESHOW_CAMPAIGN_COSTUME_COUNT = 579;
+const INITIAL_SIDESHOW_GUEST_COSTUME_IDS = new Set(['sideshow-bazooble']);
 export const COMBAT_COSTUMES = Object.freeze([
   ...COSTUMES.slice(0, PRE_GUEST_CAMPAIGN_COSTUME_COUNT), ...guests.costumes,
-  ...COSTUMES.slice(PRE_GUEST_CAMPAIGN_COSTUME_COUNT), ...BASE_SPRITE_GUEST_COSTUMES,
+  ...COSTUMES.slice(PRE_GUEST_CAMPAIGN_COSTUME_COUNT, INITIAL_SIDESHOW_CAMPAIGN_COSTUME_COUNT),
+  ...BASE_SPRITE_GUEST_COSTUMES.filter(item => INITIAL_SIDESHOW_GUEST_COSTUME_IDS.has(item.id)),
+  ...COSTUMES.slice(INITIAL_SIDESHOW_CAMPAIGN_COSTUME_COUNT),
+  ...BASE_SPRITE_GUEST_COSTUMES.filter(item => !INITIAL_SIDESHOW_GUEST_COSTUME_IDS.has(item.id)),
 ]);
 const freeModes = new Set(['versus', 'local', 'training']);
 export const rosterForMode = mode => freeModes.has(mode) ? COMBAT_FIGHTERS : FIGHTERS;

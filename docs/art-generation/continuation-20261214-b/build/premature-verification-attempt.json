@@ -1,0 +1,30 @@
+{
+  "schema": "cainos-hardlink-qa-verification/1",
+  "createdAt": "2026-12-14T13:06:12.399Z",
+  "planFile": "/tmp/cainos-continuation-build-tools/before.json",
+  "sourceRoot": "/workspace/scratch/5febf2385680/CainOS",
+  "manifest": {
+    "offlineVersion": "0.7.0-1b58a38efb46",
+    "artVersion": "56330c38f8faf3f0",
+    "artCount": 6338,
+    "artBytes": 3695767581
+  },
+  "modality": "Original build scripts; asset copying replaced by exclusive hard links; runtime and HTML copied normally.",
+  "limitations": [
+    "Output assets share source inodes during QA; these are not independent physical asset copies.",
+    "Do not edit linked output assets. Generated files and runtime code are ordinary independent copies."
+  ],
+  "sourceUnchanged": true,
+  "builds": {},
+  "pass": false,
+  "originalScriptHashes": {
+    "scripts/build-combat.mjs": "9ccf5209aa0b0dabd446766ae073dbe3d6ec3a137abd68bd349674b6b63877a6",
+    "scripts/build-static.js": "f2f8d7b150f822002b91d237ac52450dce970d16f90a5ad049a55eb4c92244fd",
+    "scripts/build-output.cjs": "a0b04cff555e953d6537894852bf9572da4e459a2d4b162439964b1b22da51bf",
+    "scripts/build-combat-offline.mjs": "4a2b2e84aad991630111ae84aa94e3fe194631b32823b99113f08574c0fd45dd",
+    "package.json": "66449eda38ed6095d56bad1dc2463cdde644c54b48fc882ad27cf8dee38ce2cc"
+  },
+  "checkedSourceFiles": 6459,
+  "failure": "Error: ENOENT: no such file or directory, lstat '/workspace/scratch/5febf2385680/cainos-qa-20261214-b'\n    at Object.lstatSync (node:fs:1774:25)\n    at safeChain (/tmp/cainos-continuation-build-tools/preload.cjs:19:21)\n    at verify (file:///tmp/cainos-continuation-build-tools/verify-builds.mjs:165:7)\n    at file:///tmp/cainos-continuation-build-tools/verify-builds.mjs:234:7\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)",
+  "completedAt": "2026-12-14T13:06:23.142Z"
+}

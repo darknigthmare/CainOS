@@ -22,3 +22,8 @@ export const PRE_SIDESHOW_STAGE_IDS = Object.freeze([
   ...PRE_ABSTRACTION_STAGE_IDS, 'memoryfracture', 'abstractionthreshold',
 ]);
 
+/** The first Sideshow release, before the three interior additions. */
+export const INITIAL_SIDESHOW_STAGE_IDS = Object.freeze([
+  ...PRE_SIDESHOW_STAGE_IDS, 'sideshowtrain', 'sideshowroof',
+]);
+

@@ -208,7 +208,11 @@ export function illustratedHeightRatio(fighter, action) {
 export function frameGeometry(fighter, frame, idle, pose, facing = 1, heightRatio = 1) {
   const height = fighter.visual?.height || fighter.combat?.simulationBody?.height || 230;
   const heightScale = height * heightRatio / Math.max(1, idle.bounds.height);
-  const maxWidth = fighter.visual?.maxIllustratedWidth;
+  // A reviewed replacement can correct a guest's default art without mutating
+  // its historical fighter object. Its frame retains the costume's width cap.
+  const authoredMaxWidth = frame.visual?.maxIllustratedWidth;
+  const maxWidth = Number.isFinite(authoredMaxWidth) && authoredMaxWidth > 0
+    ? authoredMaxWidth : fighter.visual?.maxIllustratedWidth;
   // New morphologies can lower or bend without growing their whole body.
   // A width limit reduces both axes by the same factor about the same anchor.
   const scale = Number.isFinite(maxWidth) && maxWidth > 0

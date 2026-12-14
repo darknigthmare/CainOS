@@ -197,7 +197,15 @@ try {
   // The lightweight single-process Chromium closes all contexts together.
   // Defer this context's disposal to the final browser.close() below.
   checked('An unavailable train painting keeps a labelled neutral surface and returns on a normal retry');
-  assert.equal(artRequests.size, 10, 'Exactly the separately authored selection and stance textures');
+  for (const definition of SIDESHOW_BASE_DEFINITIONS) for (const slot of ['selection', 'stance']) {
+    assert.ok(artRequests.has(`/assets/encore/base-costumes/${definition.id}/${slot}.png`), definition.id + '/' + slot + ': requested native texture');
+  }
+  // Later reviewed defaults can be loaded by their roster cards during this
+  // original five-family journey. Every extra request must still be a known
+  // published Sideshow portrait or stance, never an invented action drawing.
+  const allowedArt = new Set(COMBAT_COSTUMES.filter(item => item.id.startsWith('sideshow-')).flatMap(item =>
+    ['selection', 'stance'].map(slot => `/assets/encore/base-costumes/${item.id}/${slot}.png`)));
+  assert.ok([...artRequests].every(url => allowedArt.has(url)));
   assert.ok([...artRequests].every(url => /\/(selection|stance)\.png$/.test(url)));
   assert.deepEqual(report.errors, []);
   assert.deepEqual(await hashes(), report.sourceHashes, 'The inspected runtime and manifest must not change during this journey');

@@ -315,6 +315,9 @@ const painters = Object.freeze({
   backstage: hallway, spudsy, kingdom, falseexit: falseExit,
   sideshowtrain: ctx => unavailableSideshowScene(ctx, 'Sideshow · Le wagon des passagers', '#382619'),
   sideshowroof: ctx => unavailableSideshowScene(ctx, 'Sideshow · Le toit du train', '#433738'),
+  pomniroom: ctx => unavailableSideshowScene(ctx, 'La chambre de Pomni', '#38253a'),
+  therapyroom: ctx => unavailableSideshowScene(ctx, 'L’espace de thérapie', '#382d25'),
+  caoffice: ctx => unavailableSideshowScene(ctx, 'Le bureau C&A', '#343a38'),
 });
 
 /** Return false for scenes still rendered by their existing, scoped drawing. */

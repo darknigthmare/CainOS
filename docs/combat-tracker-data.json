@@ -4,58 +4,58 @@
   "counts": {
     "fighters": 64,
     "moves": 640,
-    "stages": 29,
+    "stages": 32,
     "modes": 9,
     "atlas": 184,
-    "variants": 579,
+    "variants": 580,
     "archiveOnly": 68,
     "storyRoutes": 64,
     "storyChapters": 256,
     "storyPanels": 384,
     "storyBriefings": 256,
-    "musicThemes": 29,
+    "musicThemes": 32,
     "soundEffects": 26,
-    "offlineImages": 6327,
-    "offlineBytes": 3678241666,
+    "offlineImages": 6338,
+    "offlineBytes": 3695767581,
     "features": 107,
-    "production": 4087,
+    "production": 4114,
     "scenarios": 408,
-    "qa": 2552,
+    "qa": 2562,
     "presentationSequences": 320,
     "animatedStages": 14,
-    "rebuiltStages": 15,
+    "rebuiltStages": 18,
     "refinedCostumes": 20,
     "costumeReplacementSheets": 5,
     "finishers": 192,
-    "audioAmbiences": 29,
+    "audioAmbiences": 32,
     "archiveVariants": 52,
     "dedicatedStages": 64,
     "friendships": 64,
-    "costumeAdditions": 62,
+    "costumeAdditions": 63,
     "pendingCostumeAdditions": 0,
     "pendingCostumeArtFiles": 0,
     "crossovers": 465,
-    "baseOnlyCostumes": 95,
-    "baseOnlyOfficialCostumes": 17,
+    "baseOnlyCostumes": 96,
+    "baseOnlyOfficialCostumes": 18,
     "baseOnlyCrossoverCostumes": 78,
-    "sharedStages": 20,
+    "sharedStages": 23,
     "crossoverStages": 9,
-    "totalStages": 29,
+    "totalStages": 32,
     "projectileMotifs": 33,
     "campaignIllustrationFiles": 160,
     "illustratedStoryPanels": 104,
     "composedStoryPanels": 280,
-    "baseOnlyGuestCostumes": 1,
-    "baseOnlyFamiliesAcrossModes": 96,
+    "baseOnlyGuestCostumes": 4,
+    "baseOnlyFamiliesAcrossModes": 100,
     "combatFighters": 110,
-    "combatVariants": 592
+    "combatVariants": 596
   },
   "qaSummary": {
-    "Réussi": 2520,
-    "Échec": 0,
+    "Réussi": 2528,
+    "Échec": 1,
     "Non exécuté": 24,
     "À vérifier": 2,
-    "Partiel": 6
+    "Partiel": 7
   },
   "features": [
     [
@@ -19669,6 +19669,72 @@
       "Peinture complète adaptée à la caméra de duel 1280 × 720, avec sol horizontal à y568. Le cadrage, la largeur jouable et les surfaces masquées restent une recomposition Encore. Aucun plan de théâtre ni faux découpage en parallaxe.",
       "Référence visuelle consultée — comparaison partielle",
       "Le plan officiel et la peinture native sont comparés séparément. La géographie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie ni les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "pomniroom",
+      "La chambre de Pomni",
+      "Implémenté",
+      "Implémenté",
+      "pomniroom",
+      1280,
+      568,
+      65,
+      1215,
+      "Aucune collision de décor",
+      "Prévu",
+      "ep2",
+      "Le lit de bois, les tissus rouges et les encadrements bleus de la chambre de Pomni.\nMusique : Le réveil recommence · 82 BPM.",
+      "PNG natif 1672 × 941 ; 1937029 octets ; SHA-256 8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404.\nassets/encore/stages/pomniroom/scene-20261214-b.png",
+      "GLITCH — Chambre de Pomni, Candy Carrier Chaos! : https://www.youtube.com/watch?v=4ofJpOEXrZs&t=80s\nObservations et limites : docs/art-generation/continuation-20261214-b/references/storyboard-sources.json",
+      "Murs rouges encadrés de bandes bleues, porte brune à panneaux et bouton doré.\nLit à tête de bois ocre arrondie et pointes latérales, draperie et literie rouges.\nCubes alphabet colorés empilés et sol rouge aux deux lignes dorées ; premier plan dégagé.",
+      "Peinture complète pour la caméra latérale 1280 × 720, piste horizontale à y568. Le cadrage, le dégagement du sol et les surfaces masquées restent une recomposition Encore. Aucun faux découpage de cette image en plans de parallaxe.",
+      "Référence visuelle consultée — comparaison partielle",
+      "Les aperçus officiels consultés font 320 × 180 pixels par case et sont espacés de dix secondes. Les éléments observés sont documentés séparément ; la géométrie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie pas les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "therapyroom",
+      "L’espace de thérapie",
+      "Implémenté",
+      "Implémenté",
+      "therapyroom",
+      1280,
+      568,
+      65,
+      1215,
+      "Aucune collision de décor",
+      "Prévu",
+      "ep3",
+      "Le canapé rouge et les tableaux de la séance entre Caine et Zooble.\nMusique : Une question en suspens · 76 BPM.",
+      "PNG natif 1672 × 941 ; 1615890 octets ; SHA-256 62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8.\nassets/encore/stages/therapyroom/scene-20261214-b.png",
+      "GLITCH — Espace de thérapie de Caine et Zooble : https://www.youtube.com/watch?v=bKjfw77cxeQ&t=630s\nObservations et limites : docs/art-generation/continuation-20261214-b/references/storyboard-sources.json",
+      "Canapé rouge capitonné aux accoudoirs courbes, murs bruns et cadres de paysages surréalistes.\nTable ronde en bois, lampe à abat-jour blanc et plante verte, rideau rouge et draperie orange festonnée.\nGrand sol en damier noir/crème, élargi au premier plan pour la piste de duel.",
+      "Peinture complète pour la caméra latérale 1280 × 720, piste horizontale à y568. Le cadrage, le dégagement du sol et les surfaces masquées restent une recomposition Encore. Aucun faux découpage de cette image en plans de parallaxe.",
+      "Référence visuelle consultée — comparaison partielle",
+      "Les aperçus officiels consultés font 320 × 180 pixels par case et sont espacés de dix secondes. Les éléments observés sont documentés séparément ; la géométrie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie pas les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "caoffice",
+      "Le bureau C&A",
+      "Implémenté",
+      "Implémenté",
+      "caoffice",
+      1280,
+      568,
+      65,
+      1215,
+      "Aucune collision de décor",
+      "Prévu",
+      "ep8",
+      "Les postes à écrans CRT sous les tubes fluorescents du bureau C&A.\nMusique : Écran de veille · 88 BPM.",
+      "PNG natif 1672 × 941 ; 2227493 octets ; SHA-256 a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8.\nassets/encore/stages/caoffice/scene-20261214-b.png",
+      "GLITCH — Bureau C&A et écrans CRT, épisode 8 : https://www.youtube.com/watch?v=DMNlzf8PiEM&t=1460s\nObservations et limites : docs/art-generation/continuation-20261214-b/references/storyboard-sources.json",
+      "Plateau gris froid, plafond suspendu en dalles et rangées de plafonniers fluorescents blancs.\nColonnes, cloisons basses et stores vénitiens ; postes à surfaces sombres et écrans CRT beiges.\nClaviers et souris beiges, écrans noirs ; large sol gris dégagé au centre sans logo C&A inventé sur un poste.",
+      "Peinture complète pour la caméra latérale 1280 × 720, piste horizontale à y568. Le cadrage, le dégagement du sol et les surfaces masquées restent une recomposition Encore. Aucun faux découpage de cette image en plans de parallaxe.",
+      "Référence visuelle consultée — comparaison partielle",
+      "Les aperçus officiels consultés font 320 × 180 pixels par case et sont espacés de dix secondes. Les éléments observés sont documentés séparément ; la géométrie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie pas les collisions ni les règles de combat.",
       ""
     ]
   ],
@@ -75158,6 +75224,330 @@
       "Vent au-dessus du convoi",
       "Motif de repli lorsque la peinture est indisponible. Masqué sous la scène complète ; aucune animation de personnage ni collision ajoutée.",
       ""
+    ],
+    [
+      "CONT14B-asset-sideshow-eviljax-selection",
+      "Dessin de base",
+      "Evil Jax",
+      "Evil Jax — Good vs Evil · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png",
+      "PNG natif 1024 × 1536 ; 1420669 octets ; SHA-256 0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e.",
+      "Produit dérivé officiel ; portrait et garde du rival existant. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver les longues oreilles roses, la salopette lavande, les yeux et dents jaunes de la référence. Aucun nœud rouge ni rapiéçage ajouté. Le rival conserve son identité et son kit d’exhibition.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-eviljax-stance",
+      "Dessin de base",
+      "Evil Jax",
+      "Evil Jax — Good vs Evil · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png",
+      "PNG natif 1024 × 1536 ; 1478540 octets ; SHA-256 6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569.",
+      "Produit dérivé officiel ; portrait et garde du rival existant. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver les longues oreilles roses, la salopette lavande, les yeux et dents jaunes de la référence. Aucun nœud rouge ni rapiéçage ajouté. Le rival conserve son identité et son kit d’exhibition.",
+      ""
+    ],
+    [
+      "COST-sideshow-eviljax",
+      "Tenue invité",
+      "Evil Jax",
+      "Evil Jax — Good vs Evil",
+      "Implémenté",
+      "P1",
+      "combat/continuation-base-content-20261214-b.mjs · assets/encore/base-costumes/sideshow-eviljax",
+      "Portrait et garde séparés. Tous les états sans dessin spécifique conservent la garde de cette même famille.",
+      "Les produits officiels nomment Evil Jax et montrent sa peau rose et sa salopette lavande. Les vues de produit guident la correction des anciennes illustrations ; elles ne certifient pas les mesures du modèle animé ni une transformation de Jax principal.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-evilragatha-selection",
+      "Dessin de base",
+      "Evil Ragatha",
+      "Evil Ragatha — Good vs Evil · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+      "PNG natif 1095 × 1437 ; 1325260 octets ; SHA-256 71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99.",
+      "Produit dérivé et bande-annonce officiels ; portrait et garde du rival existant. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver la poupée aux cheveux bleus, robe rose, nœud rose et œil bouton rouge. Aucun bras humain ou accessoire de baseball non observé. Le kit d’exhibition reste celui du rival evilragatha.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-evilragatha-stance",
+      "Dessin de base",
+      "Evil Ragatha",
+      "Evil Ragatha — Good vs Evil · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+      "PNG natif 1094 × 1437 ; 1504590 octets ; SHA-256 78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d.",
+      "Produit dérivé et bande-annonce officiels ; portrait et garde du rival existant. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver la poupée aux cheveux bleus, robe rose, nœud rose et œil bouton rouge. Aucun bras humain ou accessoire de baseball non observé. Le kit d’exhibition reste celui du rival evilragatha.",
+      ""
+    ],
+    [
+      "COST-sideshow-evilragatha",
+      "Tenue invité",
+      "Evil Ragatha",
+      "Evil Ragatha — Good vs Evil",
+      "Implémenté",
+      "P1",
+      "combat/continuation-base-content-20261214-b.mjs · assets/encore/base-costumes/sideshow-evilragatha",
+      "Portrait et garde séparés. Tous les états sans dessin spécifique conservent la garde de cette même famille.",
+      "Evil Ragatha est nommée dans Good vs Evil et visible dans la bande-annonce Sideshow. Les cheveux bleus, la robe et le nœud roses ainsi que le bouton rouge distinguent son dessin des anciennes archives rouges et violettes. Les parties masquées et les mesures du modèle animé restent hors de cette comparaison.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-kingerhammerrope-selection",
+      "Dessin de base",
+      "Kinger",
+      "Kinger — marteau et corde · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+      "PNG natif 1039 × 1514 ; 1220039 octets ; SHA-256 cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0.",
+      "Photogramme de la bande-annonce officielle ; composition statique pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver le corps de pièce d’échecs, la robe royale, le casque-seau kaki et les deux gants flottants. Un gant tient le marteau et l’autre la corde. Ne pas ajouter de bras ni substituer le cerceau de bugtamerkinger.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-kingerhammerrope-stance",
+      "Dessin de base",
+      "Kinger",
+      "Kinger — marteau et corde · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png",
+      "PNG natif 1039 × 1514 ; 1162766 octets ; SHA-256 2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9.",
+      "Photogramme de la bande-annonce officielle ; composition statique pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver le corps de pièce d’échecs, la robe royale, le casque-seau kaki et les deux gants flottants. Un gant tient le marteau et l’autre la corde. Ne pas ajouter de bras ni substituer le cerceau de bugtamerkinger.",
+      ""
+    ],
+    [
+      "COST-sideshow-kingerhammerrope",
+      "Tenue Circus",
+      "Kinger",
+      "Kinger — marteau et corde",
+      "Implémenté",
+      "P1",
+      "combat/continuation-base-content-20261214-b.mjs · assets/encore/base-costumes/sideshow-kingerhammerrope",
+      "Portrait et garde séparés. Tous les états sans dessin spécifique conservent la garde de cette même famille.",
+      "Le plan vers 79 secondes montre Kinger sous un casque-seau kaki à anse, avec un marteau et une corde dans ses gants flottants. Le nom de la tenue décrit les objets visibles ; il ne lui attribue pas un métier, un nouveau personnage ou un épisode non publié.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-evilragatharifle-selection",
+      "Dessin de base",
+      "Evil Ragatha",
+      "Evil Ragatha — fusil du train · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+      "PNG natif 1536 × 1024 ; 1798892 octets ; SHA-256 e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee.",
+      "Photogramme de la bande-annonce officielle ; composition statique pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver les cheveux bleus, la robe et le nœud roses ainsi que le bouton rouge, avec le fusil et le bipied visibles dans la référence. L’arme appartient à la composition statique ; les dix techniques et projectiles éventuels restent ceux du kit d’exhibition existant.",
+      ""
+    ],
+    [
+      "CONT14B-asset-sideshow-evilragatharifle-stance",
+      "Dessin de base",
+      "Evil Ragatha",
+      "Evil Ragatha — fusil du train · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+      "PNG natif 1536 × 1024 ; 1834747 octets ; SHA-256 ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e.",
+      "Photogramme de la bande-annonce officielle ; composition statique pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. Tous les états sans dessin spécifique réutilisent la garde. Le costume conserve le propriétaire, ses techniques et son corps de simulation. Les poses pour le duel restent des adaptations Encore ; les parties non documentées et la correspondance pixel à pixel ne sont pas certifiées. Conserver les cheveux bleus, la robe et le nœud roses ainsi que le bouton rouge, avec le fusil et le bipied visibles dans la référence. L’arme appartient à la composition statique ; les dix techniques et projectiles éventuels restent ceux du kit d’exhibition existant.",
+      ""
+    ],
+    [
+      "COST-sideshow-evilragatharifle",
+      "Tenue invité",
+      "Evil Ragatha",
+      "Evil Ragatha — fusil du train",
+      "Implémenté",
+      "P1",
+      "combat/continuation-base-content-20261214-b.mjs · assets/encore/base-costumes/sideshow-evilragatharifle",
+      "Portrait et garde séparés. Tous les états sans dessin spécifique conservent la garde de cette même famille.",
+      "Le plan vers 43 secondes montre Evil Ragatha avec un grand fusil noir et son bipied. La paire illustre ces accessoires visibles, sans inventer un modèle réel d’arme, une mécanique de munitions ou un épisode supplémentaire.",
+      ""
+    ],
+    [
+      "CONT14B-presentation-eviljax",
+      "Correction de présentation",
+      "Evil Jax",
+      "Dessin par défaut et alias des archives",
+      "Implémenté",
+      "P1",
+      "combat/guest-roster.mjs · combat/illustrations.mjs · combat/continuation-base-content-20261214-b.mjs",
+      "eviljax ; rivalbaseballjax → sideshow-eviljax. Même plafond de largeur pour le dessin par défaut et la tenue sélectionnée.",
+      "Les identifiants historiques, techniques, statistiques et corps de simulation sont préservés. Aucun combattant ni copie de fichier supplémentaires ; Bazooble réutilise la paire déjà publiée dans le lot précédent.",
+      ""
+    ],
+    [
+      "CONT14B-presentation-evilragatha",
+      "Correction de présentation",
+      "Evil Ragatha",
+      "Dessin par défaut et alias des archives",
+      "Implémenté",
+      "P1",
+      "combat/guest-roster.mjs · combat/illustrations.mjs · combat/continuation-base-content-20261214-b.mjs",
+      "evilragatha ; rivalbaseballragatha → sideshow-evilragatha. Même plafond de largeur pour le dessin par défaut et la tenue sélectionnée.",
+      "Les identifiants historiques, techniques, statistiques et corps de simulation sont préservés. Aucun combattant ni copie de fichier supplémentaires ; Bazooble réutilise la paire déjà publiée dans le lot précédent.",
+      ""
+    ],
+    [
+      "CONT14B-presentation-evilzooble",
+      "Correction de présentation",
+      "Bazooble / Evil Zooble",
+      "Dessin par défaut et alias des archives",
+      "Implémenté",
+      "P1",
+      "combat/guest-roster.mjs · combat/illustrations.mjs · combat/continuation-base-content-20261214-b.mjs",
+      "evilzooble ; rivalbaseballzooble ; bazooble → sideshow-bazooble. Même plafond de largeur pour le dessin par défaut et la tenue sélectionnée.",
+      "Les identifiants historiques, techniques, statistiques et corps de simulation sont préservés. Aucun combattant ni copie de fichier supplémentaires ; Bazooble réutilise la paire déjà publiée dans le lot précédent.",
+      ""
+    ],
+    [
+      "CONT14B-stage-pomniroom",
+      "Arène",
+      "La chambre de Pomni",
+      "Peinture complète",
+      "Implémenté",
+      "P1",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png",
+      "PNG natif 1672 × 941 ; 1937029 octets ; SHA-256 8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404.",
+      "Peinture complète pour la caméra latérale 1280 × 720, piste horizontale à y568. Le cadrage, le dégagement du sol et les surfaces masquées restent une recomposition Encore. Aucun faux découpage de cette image en plans de parallaxe. Les aperçus officiels consultés font 320 × 180 pixels par case et sont espacés de dix secondes. Les éléments observés sont documentés séparément ; la géométrie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie pas les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "CONT14B-music-pomniroom",
+      "Arène",
+      "La chambre de Pomni",
+      "Musique de l’arène",
+      "Implémenté",
+      "P1",
+      "combat/audio.mjs",
+      "Le réveil recommence · 82 BPM ; arrangement synthétique spécifique.",
+      "Composition originale Encore ; aucun extrait audio de la série.",
+      ""
+    ],
+    [
+      "CONT14B-ambience-pomniroom",
+      "Arène",
+      "La chambre de Pomni",
+      "Ambiance sonore",
+      "Implémenté",
+      "P1",
+      "combat/audio-ambiences.mjs",
+      "Chambre silencieuse. Un souffle feutré et un léger craquement du bois ; création sonore Encore.",
+      "Ambiance originale du jeu, indépendante de la musique et réglable par le moteur.",
+      ""
+    ],
+    [
+      "CONT14B-motion-pomniroom",
+      "Repli d’arène",
+      "La chambre de Pomni",
+      "Ambiance visuelle de repli",
+      "Implémenté",
+      "P1",
+      "combat/render-stage-motion.mjs",
+      "Calme de la chambre",
+      "Motif de repli lorsque la peinture est indisponible. Masqué sous la scène complète ; aucune animation de personnage ni collision ajoutée.",
+      ""
+    ],
+    [
+      "CONT14B-stage-therapyroom",
+      "Arène",
+      "L’espace de thérapie",
+      "Peinture complète",
+      "Implémenté",
+      "P1",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png",
+      "PNG natif 1672 × 941 ; 1615890 octets ; SHA-256 62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8.",
+      "Peinture complète pour la caméra latérale 1280 × 720, piste horizontale à y568. Le cadrage, le dégagement du sol et les surfaces masquées restent une recomposition Encore. Aucun faux découpage de cette image en plans de parallaxe. Les aperçus officiels consultés font 320 × 180 pixels par case et sont espacés de dix secondes. Les éléments observés sont documentés séparément ; la géométrie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie pas les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "CONT14B-music-therapyroom",
+      "Arène",
+      "L’espace de thérapie",
+      "Musique de l’arène",
+      "Implémenté",
+      "P1",
+      "combat/audio.mjs",
+      "Une question en suspens · 76 BPM ; arrangement synthétique spécifique.",
+      "Composition originale Encore ; aucun extrait audio de la série.",
+      ""
+    ],
+    [
+      "CONT14B-ambience-therapyroom",
+      "Arène",
+      "L’espace de thérapie",
+      "Ambiance sonore",
+      "Implémenté",
+      "P1",
+      "combat/audio-ambiences.mjs",
+      "Entre deux questions. Un souffle doux sous les pauses de la mélodie ; création sonore Encore.",
+      "Ambiance originale du jeu, indépendante de la musique et réglable par le moteur.",
+      ""
+    ],
+    [
+      "CONT14B-motion-therapyroom",
+      "Repli d’arène",
+      "L’espace de thérapie",
+      "Ambiance visuelle de repli",
+      "Implémenté",
+      "P1",
+      "combat/render-stage-motion.mjs",
+      "Silence entre deux questions",
+      "Motif de repli lorsque la peinture est indisponible. Masqué sous la scène complète ; aucune animation de personnage ni collision ajoutée.",
+      ""
+    ],
+    [
+      "CONT14B-stage-caoffice",
+      "Arène",
+      "Le bureau C&A",
+      "Peinture complète",
+      "Implémenté",
+      "P1",
+      "assets/encore/stages/caoffice/scene-20261214-b.png",
+      "PNG natif 1672 × 941 ; 2227493 octets ; SHA-256 a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8.",
+      "Peinture complète pour la caméra latérale 1280 × 720, piste horizontale à y568. Le cadrage, le dégagement du sol et les surfaces masquées restent une recomposition Encore. Aucun faux découpage de cette image en plans de parallaxe. Les aperçus officiels consultés font 320 × 180 pixels par case et sont espacés de dix secondes. Les éléments observés sont documentés séparément ; la géométrie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie pas les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "CONT14B-music-caoffice",
+      "Arène",
+      "Le bureau C&A",
+      "Musique de l’arène",
+      "Implémenté",
+      "P1",
+      "combat/audio.mjs",
+      "Écran de veille · 88 BPM ; arrangement synthétique spécifique.",
+      "Composition originale Encore ; aucun extrait audio de la série.",
+      ""
+    ],
+    [
+      "CONT14B-ambience-caoffice",
+      "Arène",
+      "Le bureau C&A",
+      "Ambiance sonore",
+      "Implémenté",
+      "P1",
+      "combat/audio-ambiences.mjs",
+      "Ventilateurs des terminaux. Ronflement électrique faible et ventilation des postes ; création sonore Encore.",
+      "Ambiance originale du jeu, indépendante de la musique et réglable par le moteur.",
+      ""
+    ],
+    [
+      "CONT14B-motion-caoffice",
+      "Repli d’arène",
+      "Le bureau C&A",
+      "Ambiance visuelle de repli",
+      "Implémenté",
+      "P1",
+      "combat/render-stage-motion.mjs",
+      "Ronflement des postes de travail",
+      "Motif de repli lorsque la peinture est indisponible. Masqué sous la scène complète ; aucune animation de personnage ni collision ajoutée.",
+      ""
     ]
   ],
   "scenarios": [
@@ -108538,6 +108928,116 @@
       "docs/art-generation/sideshow-20261214/qa-summary.json",
       "3 678 241 666 octets d’images construits, artVersion 5aaa6429843d1bce ; résultat final distinct de l’essai historique 137",
       ""
+    ],
+    [
+      "CONT14B-NATIVE",
+      "Fichiers natifs",
+      "Onze PNG conservés et mesurés",
+      "Réussi",
+      "Haute",
+      "Onze fichiers natifs copiés à l’identique : huit dessins de personnage et trois scènes, 17 525 915 octets ; dimensions, SHA-256 et alpha consignés.",
+      "docs/art-generation/continuation-20261214-b/native-files.json",
+      "Chaque copie du projet correspond à sa sortie native. Les bornes alpha servent au rendu sans modifier les pixels.",
+      "La garde avec fusil conserve une frange de très faible alpha au bord supérieur ; ce point est décrit dans la revue, pas assimilé à une transparence mathématiquement parfaite."
+    ],
+    [
+      "CONT14B-VISUAL",
+      "Revue visuelle",
+      "Quatre paires et trois lieux comparés",
+      "Réussi",
+      "Haute",
+      "Revue indépendante des originaux sur fonds sombre/crème et comparaison aux références officielles. La lunette ajoutée, le pavillon du fusil et la brume sous ourlet ont été corrigés par de nouvelles sorties natives.",
+      "docs/art-generation/continuation-20261214-b/visual-review.md",
+      "Réussite limitée aux critères visuels observés ; le manchon du fusil, les poses, la géométrie des lieux et les vues masquées gardent les limites consignées.",
+      "Les scènes restent des adaptations latérales de plans observés, sans certification globale 1:1."
+    ],
+    [
+      "CONT14B-CATALOGUE",
+      "Catalogue",
+      "Publication et préfixes historiques",
+      "Réussi",
+      "Haute",
+      "64/110 combattants, 580/596 tenues, 32 arènes et 6 338 images. Les préfixes de 579/592 tenues et 29 arènes, les identités et les kits historiques sont préservés.",
+      "docs/art-generation/continuation-20261214-b/catalogue-check.json",
+      "Les octets des 6 327 images historiques reproduisent leur précédent ART_VERSION ; ajout exact de 11 PNG et 17 525 915 octets.",
+      "Aucun combattant créé ; ART_VERSION 56330c38f8faf3f0, 3 695 767 581 octets d’images au total."
+    ],
+    [
+      "CONT14B-ALIASES",
+      "Présentation",
+      "Rivaux par défaut et alias d’archives",
+      "Réussi",
+      "Haute",
+      "Sept identifiants historiques et alias utilisent les paires revues d’Evil Jax, Evil Ragatha et Bazooble. Le plafond de largeur reste identique entre dessin par défaut et tenue sélectionnée.",
+      "docs/art-generation/continuation-20261214-b/catalogue-check.json",
+      "Les contrôles navigateur confirment les trois présentations par défaut, leurs archives, les miroirs et les tailles. Bazooble réutilise la paire précédente.",
+      "Propriétaires, techniques, statistiques et corps de simulation conservés."
+    ],
+    [
+      "CONT14B-SOURCES",
+      "Provenance",
+      "Sept sources officielles et limites des plans",
+      "Réussi",
+      "Haute",
+      "Quatre familles et trois lieux reliés aux sources officielles effectivement consultées : produits GLITCH, photogrammes de l’annonce et six planches d’épisodes.",
+      "docs/art-generation/continuation-20261214-b/sources.json",
+      "Les vignettes officielles font 320 × 180 pixels par case, toutes les dix secondes. Les produits dérivés ne sont pas des feuilles de mesures du modèle animé.",
+      "Publication de The Train One vérifiée ; aucun visionnage intégral de cet épisode dans cette passe, aucun contenu supposé pour les épisodes 2 à 7."
+    ],
+    [
+      "CONT14B-NODE",
+      "Tests Node",
+      "Relance finale de la campagne courante",
+      "Réussi",
+      "Haute",
+      "503 tests Node exécutés : 503 réussis, zéro échec et zéro test ignoré dans la relance finale de npm qa.",
+      "docs/art-generation/continuation-20261214-b/qa.log",
+      "Résultats de la continuation courante ; aucun résultat historique réutilisé. Les 120 tests ciblés restent un reçu distinct et ne sont pas additionnés aux 503.",
+      "Le premier essai à 500/503 est conservé séparément dans CONT14B-NODE-FIRST-ATTEMPT."
+    ],
+    [
+      "CONT14B-BROWSER",
+      "Navigateur",
+      "Chargement, modes, tailles et repli",
+      "Réussi",
+      "Haute",
+      "Chromium 158 : 11 contrôles réussis, zéro erreur JavaScript. Quatre paires, trois décors, trois défauts corrigés, miroirs, plafond de largeur, ancre du fusil et panne/reprise vérifiés.",
+      "docs/art-generation/continuation-20261214-b/browser/browser-report.json",
+      "Rapport lié aux empreintes courantes et aux captures. Les cinq contrôles des deux builds restent un reçu distinct : browser-builds/browser-builds-report.json.",
+      "Navigateur de bureau headless ; aucune session sur appareil physique déclarée."
+    ],
+    [
+      "CONT14B-BUILD",
+      "Build",
+      "Builds autonome et CainOS vérifiés",
+      "Réussi",
+      "Haute",
+      "npm qa terminé avec code 0. Tous les fichiers des deux builds ont été rehachés : autonome 6 446 fichiers ; CainOS 6 454. Les 6 459 fichiers sources contrôlés restent inchangés.",
+      "docs/art-generation/continuation-20261214-b/qa-summary.json",
+      "Scripts de production inchangés. Un preload extérieur remplace uniquement la copie des images par des liens physiques ; le code et les fichiers générés sont des copies indépendantes.",
+      "Autonome : 6 338 images liées + 108 fichiers code ; CainOS : 6 342 assets liés + 112 fichiers code. Les images des sorties partagent leurs inodes avec la source : ce contrôle ne constitue pas deux copies physiques indépendantes. Cinq contrôles de lancement des builds réussis, zéro erreur."
+    ],
+    [
+      "CONT14B-CANONICAL",
+      "Fidélité",
+      "Portée de la comparaison 1:1",
+      "Partiel",
+      "Haute",
+      "Les couleurs, formes et accessoires documentés ont été comparés. Les mesures exactes, la géométrie complète, les vues masquées et les cycles d’action ne sont pas certifiés.",
+      "docs/art-generation/continuation-20261214-b/visual-review.md",
+      "Les tests et empreintes ne démontrent pas une correspondance canonique ou pixel à pixel. Les neuf familles du 14 décembre restent des paires statiques.",
+      "Conserver les limites précises du manchon du fusil, de son cadrage/alpha et des planches de décors ; poursuivre les comparaisons nécessaires."
+    ],
+    [
+      "CONT14B-NODE-FIRST-ATTEMPT",
+      "Historique des tests Node",
+      "Premier essai — fixture d’import isolée",
+      "Échec",
+      "Haute",
+      "Premier essai : 503 tests exécutés, 500 réussis et 3 échecs ERR_MODULE_NOT_FOUND dans la fixture temporaire des formats d’illustration.",
+      "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log",
+      "La fixture a été corrigée pour copier ses dépendances de continuation, sans mutation du runtime. La relance finale à 503/503 figure dans CONT14B-NODE.",
+      "Résultat historique conservé. Ces trois échecs ne décrivent pas le dernier état de la QA ; ils ne sont ni effacés ni comptés comme trois échecs courants."
     ]
   ],
   "sources": [
@@ -110151,70 +110651,169 @@
       "kind": "Index de provenance du lot",
       "url": "docs/art-generation/sideshow-20261214/sources.json",
       "scope": "Dix-sept fichiers, 16 312 653 octets ; vues promotionnelles et produits dérivés distingués. Copie conforme des fichiers consultés ; aucune certification globale 1:1."
+    },
+    {
+      "id": "glitch-sideshow-eviljax-20261214-b",
+      "title": "GLITCH — Evil Jax, Good vs Evil et Animatez",
+      "kind": "Produit dérivé officiel ; portrait et garde du rival existant",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "Les produits officiels nomment Evil Jax et montrent sa peau rose et sa salopette lavande. Les vues de produit guident la correction des anciennes illustrations ; elles ne certifient pas les mesures du modèle animé ni une transformation de Jax principal.\nAutres vues officielles : https://glitchproductions.store/products/evil-jax-animatez"
+    },
+    {
+      "id": "glitch-sideshow-evilragatha-20261214-b",
+      "title": "GLITCH — Evil Ragatha, Good vs Evil et bande-annonce Sideshow",
+      "kind": "Produit dérivé et bande-annonce officiels ; portrait et garde du rival existant",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "Evil Ragatha est nommée dans Good vs Evil et visible dans la bande-annonce Sideshow. Les cheveux bleus, la robe et le nœud roses ainsi que le bouton rouge distinguent son dessin des anciennes archives rouges et violettes. Les parties masquées et les mesures du modèle animé restent hors de cette comparaison.\nAutres vues officielles : https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=43s"
+    },
+    {
+      "id": "glitch-sideshow-kingerhammerrope-20261214-b",
+      "title": "GLITCH — Kinger avec marteau et corde, bande-annonce Sideshow",
+      "kind": "Photogramme de la bande-annonce officielle ; composition statique pour Encore",
+      "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=79s",
+      "scope": "Le plan vers 79 secondes montre Kinger sous un casque-seau kaki à anse, avec un marteau et une corde dans ses gants flottants. Le nom de la tenue décrit les objets visibles ; il ne lui attribue pas un métier, un nouveau personnage ou un épisode non publié."
+    },
+    {
+      "id": "glitch-sideshow-evilragatharifle-20261214-b",
+      "title": "GLITCH — Evil Ragatha avec fusil, bande-annonce Sideshow",
+      "kind": "Photogramme de la bande-annonce officielle ; composition statique pour Encore",
+      "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=43s",
+      "scope": "Le plan vers 43 secondes montre Evil Ragatha avec un grand fusil noir et son bipied. La paire illustre ces accessoires visibles, sans inventer un modèle réel d’arme, une mécanique de munitions ou un épisode supplémentaire."
+    },
+    {
+      "id": "glitch-pomniroom-episode2-20261214",
+      "title": "GLITCH — Chambre de Pomni, Candy Carrier Chaos!",
+      "url": "https://www.youtube.com/watch?v=4ofJpOEXrZs&t=80s",
+      "kind": "Épisode officiel ; repère de décor",
+      "scope": "Repérage de la chambre vers 1:20–1:30 : lit en bois ocre, murs et rideaux rouges, encadrements bleus, cubes alphabet et tapis rouge à lignes dorées. Les plans consultés documentent les éléments visibles ; ils ne constituent pas un plan architectural intégral. Le couloir des résidents reste un autre lieu."
+    },
+    {
+      "id": "glitch-therapyroom-episode3-20261214",
+      "title": "GLITCH — Espace de thérapie de Caine et Zooble",
+      "url": "https://www.youtube.com/watch?v=bKjfw77cxeQ&t=630s",
+      "kind": "Épisode officiel ; repère de décor",
+      "scope": "Séquence de thérapie vers 10:30–12:10 de l’épisode 3 : canapé rouge capitonné, murs bruns, tableaux, lampe blanche, table ronde, plante et grand damier noir/crème. Le cadre de duel élargit la scène ; la caisse Zooble’s issue d’un insert et les lieux hors champ ne sont pas déduits."
+    },
+    {
+      "id": "glitch-caoffice-episode8-20261214",
+      "title": "GLITCH — Bureau C&A et écrans CRT, épisode 8",
+      "url": "https://www.youtube.com/watch?v=DMNlzf8PiEM&t=1460s",
+      "kind": "Épisode officiel ; repère de décor",
+      "scope": "Plateau de bureaux vers 24:20–24:40 : espace gris, faux plafond fluorescent, cloisons basses, stores vénitiens, tables noires et ordinateurs CRT beiges. Le logo C&A aperçu plus tard dans le montage ne prouve pas sa présence sur ces postes. La peinture recombine les parties observées ; ni bâtiment complet ni fonctionnement de C&A ne sont reconstitués."
+    },
+    {
+      "id": "continuation-reference-index-20261214-b",
+      "title": "Continuation B — références officielles et empreintes",
+      "kind": "Index de provenance du lot",
+      "url": "docs/art-generation/continuation-20261214-b/sources.json",
+      "scope": "Références de quatre familles de personnages et trois lieux ; vues de produits, photogrammes et planches d’épisodes distingués. L’index doit décrire les fichiers réellement consultés."
+    },
+    {
+      "id": "continuation-stage-storyboards-20261214-b",
+      "title": "GLITCH — planches des épisodes 2, 3 et 8",
+      "kind": "Planches officielles et relevé des plans",
+      "url": "docs/art-generation/continuation-20261214-b/references/storyboard-sources.json",
+      "scope": "Six planches officielles ; cases de 320 × 180 pixels espacées de dix secondes. Mobilier et couleurs visibles documentés ; hors champ et continuité architecturale non vérifiés."
     }
   ],
-  "qaSummaryScope": "Historique intégral conservé ; nouvelles lignes Sideshow datées du 14 décembre 2026, sans transfert des anciens résultats à cette passe.",
+  "qaSummaryScope": "Historique intégral conservé ; nouvelles lignes de continuation B datées du 14 décembre 2026, sans transfert des anciens résultats à cette passe.",
   "currentQa": {
-    "campaign": "sideshow-2026-12-14",
+    "campaign": "continuation-b-2026-12-14",
     "asOf": "2026-12-14",
     "complete": true,
-    "scope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
+    "scope": "503 tests Node globaux, 11 contrôles Chromium et les deux builds réussis ; cinq contrôles supplémentaires de lancement des builds consignés à part. Toutes les empreintes des sorties et 6 459 sources vérifiées. La revue canonique conserve son périmètre propre.",
     "node": {
-      "tests": 495,
-      "passed": 495,
+      "tests": 503,
+      "passed": 503,
       "failed": 0,
       "skipped": 0,
-      "evidence": "docs/art-generation/sideshow-20261214/qa.log"
+      "evidence": "docs/art-generation/continuation-20261214-b/qa.log"
+    },
+    "targetedNode": {
+      "tests": 120,
+      "passed": 120,
+      "failed": 0,
+      "skipped": 0,
+      "evidence": "docs/art-generation/continuation-20261214-b/targeted-tests.log",
+      "scope": "Exécution ciblée antérieure distincte ; non additionnée aux 503 tests globaux."
     },
     "browser": {
-      "checks": 10,
-      "passed": 10,
+      "checks": 11,
+      "passed": 11,
       "javascriptErrors": 0,
-      "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+      "browserVersion": "158.0.8127.0",
+      "evidence": "docs/art-generation/continuation-20261214-b/browser/browser-report.json"
     },
     "build": {
       "status": "passed",
       "standalone": {
         "pass": true,
-        "artFiles": 6327
+        "files": 6446,
+        "artFiles": 6338,
+        "linkedAssets": 6338,
+        "independentCodeFiles": 108,
+        "everyFileRehashed": true
       },
       "cainos": {
         "pass": true,
-        "artFiles": 6327,
-        "artBytes": 3678241666,
-        "artVersion": "5aaa6429843d1bce",
-        "allBuiltArtHashed": true,
-        "coreFilesCompared": 102
+        "files": 6454,
+        "artFiles": 6338,
+        "linkedAssets": 6342,
+        "independentCodeFiles": 112,
+        "everyFileRehashed": true
       },
-      "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json"
+      "artBytes": 3695767581,
+      "artVersion": "56330c38f8faf3f0",
+      "offlineVersion": "0.7.0-1b58a38efb46",
+      "sourceFilesCompared": 6459,
+      "sourceUnchanged": true,
+      "modality": "Original build scripts; asset copying replaced by exclusive hard links; runtime and HTML copied normally.",
+      "limitations": [
+        "Output assets share source inodes during QA; these are not independent physical asset copies.",
+        "Do not edit linked output assets. Generated files and runtime code are ordinary independent copies."
+      ],
+      "evidence": "docs/art-generation/continuation-20261214-b/build/build-verification.json",
+      "command": "CAINOS_QA_PLAN=<snapshot> ENCORE_BUILD_OUTPUT=<fresh standalone QA directory> CAINOS_BUILD_OUTPUT=<fresh CainOS QA directory> NODE_OPTIONS=--require=<temporary preload.cjs> npm run qa",
+      "exitCode": 0
     },
-    "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json",
+    "builtLaunches": {
+      "checks": 5,
+      "passed": 5,
+      "javascriptErrors": 0,
+      "evidence": "docs/art-generation/continuation-20261214-b/browser-builds/browser-builds-report.json",
+      "httpErrors": 0,
+      "nativeFilesDecoded": 11,
+      "pauseReturnResumePassed": true,
+      "sourceHashesMatched": true,
+      "serversStopped": true
+    },
+    "evidence": "docs/art-generation/continuation-20261214-b/qa-summary.json",
     "previousAttempt": {
-      "campaign": "sideshow-2026-12-14",
+      "campaign": "continuation-b-first-attempt-2026-12-14",
       "asOf": "2026-12-14",
       "complete": false,
-      "scope": "Essai antérieur conservé : tests Node réussis, build interrompu avec code 137 avant la relance finale.",
       "node": {
-        "tests": 495,
-        "passed": 495,
-        "failed": 0,
+        "tests": 503,
+        "passed": 500,
+        "failed": 3,
         "skipped": 0,
-        "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+        "evidence": "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log"
       },
-      "browser": {
-        "checks": 10,
-        "passed": 10,
-        "javascriptErrors": 0,
-        "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
-      },
+      "scope": "Premier essai interrompu par trois imports absents dans la fixture temporaire ; fixture corrigée, runtime inchangé. Résultat historique distinct de la relance réussie.",
       "build": {
-        "status": "pending-isolated-retry",
-        "previousExitCode": 137,
-        "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
-      }
+        "status": "not-reached"
+      },
+      "evidence": "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log"
+    },
+    "previousVerificationAttempt": {
+      "kind": "Vérification prématurée des builds",
+      "pass": false,
+      "cause": "Les sorties n’existaient pas encore après le premier essai QA en échec.",
+      "resolution": "Les deux sorties ont été produites par la QA finale, puis toutes leurs empreintes ont été vérifiées.",
+      "evidence": "docs/art-generation/continuation-20261214-b/build/premature-verification-attempt.json"
     }
   },
-  "historicalQaRows": 2544,
+  "historicalQaRows": 2552,
   "qaCampaigns": [
     {
       "gameVersion": "0.7.0",
@@ -112540,6 +113139,102 @@
           "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
         }
       }
+    },
+    {
+      "campaign": "continuation-b-2026-12-14",
+      "asOf": "2026-12-14",
+      "complete": true,
+      "scope": "503 tests Node globaux, 11 contrôles Chromium et les deux builds réussis ; cinq contrôles supplémentaires de lancement des builds consignés à part. Toutes les empreintes des sorties et 6 459 sources vérifiées. La revue canonique conserve son périmètre propre.",
+      "node": {
+        "tests": 503,
+        "passed": 503,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "docs/art-generation/continuation-20261214-b/qa.log"
+      },
+      "targetedNode": {
+        "tests": 120,
+        "passed": 120,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "docs/art-generation/continuation-20261214-b/targeted-tests.log",
+        "scope": "Exécution ciblée antérieure distincte ; non additionnée aux 503 tests globaux."
+      },
+      "browser": {
+        "checks": 11,
+        "passed": 11,
+        "javascriptErrors": 0,
+        "browserVersion": "158.0.8127.0",
+        "evidence": "docs/art-generation/continuation-20261214-b/browser/browser-report.json"
+      },
+      "build": {
+        "status": "passed",
+        "standalone": {
+          "pass": true,
+          "files": 6446,
+          "artFiles": 6338,
+          "linkedAssets": 6338,
+          "independentCodeFiles": 108,
+          "everyFileRehashed": true
+        },
+        "cainos": {
+          "pass": true,
+          "files": 6454,
+          "artFiles": 6338,
+          "linkedAssets": 6342,
+          "independentCodeFiles": 112,
+          "everyFileRehashed": true
+        },
+        "artBytes": 3695767581,
+        "artVersion": "56330c38f8faf3f0",
+        "offlineVersion": "0.7.0-1b58a38efb46",
+        "sourceFilesCompared": 6459,
+        "sourceUnchanged": true,
+        "modality": "Original build scripts; asset copying replaced by exclusive hard links; runtime and HTML copied normally.",
+        "limitations": [
+          "Output assets share source inodes during QA; these are not independent physical asset copies.",
+          "Do not edit linked output assets. Generated files and runtime code are ordinary independent copies."
+        ],
+        "evidence": "docs/art-generation/continuation-20261214-b/build/build-verification.json",
+        "command": "CAINOS_QA_PLAN=<snapshot> ENCORE_BUILD_OUTPUT=<fresh standalone QA directory> CAINOS_BUILD_OUTPUT=<fresh CainOS QA directory> NODE_OPTIONS=--require=<temporary preload.cjs> npm run qa",
+        "exitCode": 0
+      },
+      "builtLaunches": {
+        "checks": 5,
+        "passed": 5,
+        "javascriptErrors": 0,
+        "evidence": "docs/art-generation/continuation-20261214-b/browser-builds/browser-builds-report.json",
+        "httpErrors": 0,
+        "nativeFilesDecoded": 11,
+        "pauseReturnResumePassed": true,
+        "sourceHashesMatched": true,
+        "serversStopped": true
+      },
+      "evidence": "docs/art-generation/continuation-20261214-b/qa-summary.json",
+      "previousAttempt": {
+        "campaign": "continuation-b-first-attempt-2026-12-14",
+        "asOf": "2026-12-14",
+        "complete": false,
+        "node": {
+          "tests": 503,
+          "passed": 500,
+          "failed": 3,
+          "skipped": 0,
+          "evidence": "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log"
+        },
+        "scope": "Premier essai interrompu par trois imports absents dans la fixture temporaire ; fixture corrigée, runtime inchangé. Résultat historique distinct de la relance réussie.",
+        "build": {
+          "status": "not-reached"
+        },
+        "evidence": "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log"
+      },
+      "previousVerificationAttempt": {
+        "kind": "Vérification prématurée des builds",
+        "pass": false,
+        "cause": "Les sorties n’existaient pas encore après le premier essai QA en échec.",
+        "resolution": "Les deux sorties ont été produites par la QA finale, puis toutes leurs empreintes ont été vérifiées.",
+        "evidence": "docs/art-generation/continuation-20261214-b/build/premature-verification-attempt.json"
+      }
     }
   ],
   "gamedevPass": {
@@ -114124,6 +114819,66 @@
       },
       "priorAttempts": "docs/art-generation/focus-20261127/qa/attempts",
       "sourceBeforeDigest": "3802f9bf19066f3fb3ec623ea6012867b587a2bb83e133e13c8bef7b55be2796"
+    },
+    {
+      "campaign": "sideshow-2026-12-14",
+      "asOf": "2026-12-14",
+      "complete": true,
+      "scope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
+      "node": {
+        "tests": 495,
+        "passed": 495,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/qa.log"
+      },
+      "browser": {
+        "checks": 10,
+        "passed": 10,
+        "javascriptErrors": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+      },
+      "build": {
+        "status": "passed",
+        "standalone": {
+          "pass": true,
+          "artFiles": 6327
+        },
+        "cainos": {
+          "pass": true,
+          "artFiles": 6327,
+          "artBytes": 3678241666,
+          "artVersion": "5aaa6429843d1bce",
+          "allBuiltArtHashed": true,
+          "coreFilesCompared": 102
+        },
+        "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json"
+      },
+      "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json",
+      "previousAttempt": {
+        "campaign": "sideshow-2026-12-14",
+        "asOf": "2026-12-14",
+        "complete": false,
+        "scope": "Essai antérieur conservé : tests Node réussis, build interrompu avec code 137 avant la relance finale.",
+        "node": {
+          "tests": 495,
+          "passed": 495,
+          "failed": 0,
+          "skipped": 0,
+          "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+        },
+        "browser": {
+          "checks": 10,
+          "passed": 10,
+          "javascriptErrors": 0,
+          "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+        },
+        "build": {
+          "status": "pending-isolated-retry",
+          "previousExitCode": 137,
+          "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+        }
+      }
     }
   ],
   "characterCoverage": {
@@ -182715,5 +183470,280 @@
       "docs/art-generation/sideshow-20261214/qa.log": "99265c47c566b69d638c451a3b684592126441546bb6e863be38850612f27443"
     },
     "baselineCommit": "abdd607b0261ed7dc3ab65c94d3ca7f3dbd24ab3"
+  },
+  "continuation20261214BIntegration": {
+    "campaignAppearanceFamilies": 1,
+    "guestAppearanceFamilies": 3,
+    "newFighters": 0,
+    "staticCharacterFiles": 8,
+    "stageSceneFiles": 3,
+    "newStages": 3,
+    "addedBytes": 17525915,
+    "assets": [
+      {
+        "id": "sideshow-eviljax",
+        "role": "selection",
+        "file": "assets/encore/base-costumes/sideshow-eviljax/selection.png",
+        "bytes": 1420669,
+        "sha256": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "id": "sideshow-eviljax",
+        "role": "stance",
+        "file": "assets/encore/base-costumes/sideshow-eviljax/stance.png",
+        "bytes": 1478540,
+        "sha256": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "id": "sideshow-evilragatha",
+        "role": "selection",
+        "file": "assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+        "bytes": 1325260,
+        "sha256": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+        "width": 1095,
+        "height": 1437
+      },
+      {
+        "id": "sideshow-evilragatha",
+        "role": "stance",
+        "file": "assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+        "bytes": 1504590,
+        "sha256": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+        "width": 1094,
+        "height": 1437
+      },
+      {
+        "id": "sideshow-kingerhammerrope",
+        "role": "selection",
+        "file": "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+        "bytes": 1220039,
+        "sha256": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+        "width": 1039,
+        "height": 1514
+      },
+      {
+        "id": "sideshow-kingerhammerrope",
+        "role": "stance",
+        "file": "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png",
+        "bytes": 1162766,
+        "sha256": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+        "width": 1039,
+        "height": 1514
+      },
+      {
+        "id": "sideshow-evilragatharifle",
+        "role": "selection",
+        "file": "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+        "bytes": 1798892,
+        "sha256": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "id": "sideshow-evilragatharifle",
+        "role": "stance",
+        "file": "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+        "bytes": 1834747,
+        "sha256": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "id": "pomniroom",
+        "role": "scene",
+        "file": "assets/encore/stages/pomniroom/scene-20261214-b.png",
+        "bytes": 1937029,
+        "sha256": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "therapyroom",
+        "role": "scene",
+        "file": "assets/encore/stages/therapyroom/scene-20261214-b.png",
+        "bytes": 1615890,
+        "sha256": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "caoffice",
+        "role": "scene",
+        "file": "assets/encore/stages/caoffice/scene-20261214-b.png",
+        "bytes": 2227493,
+        "sha256": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8",
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "productionRowCount": 27,
+    "identity": "Evil Jax et Evil Ragatha conservent leur identité invitée. Bazooble réutilise sa paire publiée. Kinger ajoute une seule tenue de campagne ; aucun combattant créé.",
+    "historicalPrefixes": {
+      "campaignCostumes": 579,
+      "combatCostumes": 592,
+      "stages": 29
+    },
+    "qaScope": "503 tests Node globaux, 11 contrôles Chromium et les deux builds réussis ; cinq contrôles supplémentaires de lancement des builds consignés à part. Toutes les empreintes des sorties et 6 459 sources vérifiées. La revue canonique conserve son périmètre propre.",
+    "evidenceFiles": [
+      "combat/continuation-base-content-20261214-b.mjs",
+      "combat/continuation-stages-20261214-b.mjs",
+      "combat/continuation-art-reviews-20261214-b.mjs",
+      "combat/data.mjs",
+      "combat/base-sprite-content.mjs",
+      "combat/guest-roster.mjs",
+      "combat/illustrations.mjs",
+      "combat/render.mjs",
+      "combat/audio.mjs",
+      "combat/audio-ambiences.mjs",
+      "combat/render-stage-motion.mjs",
+      "combat/offline-manifest.mjs",
+      "docs/art-generation/continuation-20261214-b/sources.json",
+      "docs/art-generation/continuation-20261214-b/references/storyboard-sources.json",
+      "docs/art-generation/continuation-20261214-b/native-files.json",
+      "docs/art-generation/continuation-20261214-b/visual-review.md",
+      "docs/art-generation/continuation-20261214-b/catalogue-check.json",
+      "docs/art-generation/continuation-20261214-b/qa.log",
+      "docs/art-generation/continuation-20261214-b/browser/browser-report.json",
+      "docs/art-generation/continuation-20261214-b/qa-summary.json",
+      "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log",
+      "docs/art-generation/continuation-20261214-b/browser-builds/browser-builds-report.json",
+      "docs/art-generation/continuation-20261214-b/browser-builds/cainos-fight.png",
+      "docs/art-generation/continuation-20261214-b/browser-builds/launch.log",
+      "docs/art-generation/continuation-20261214-b/browser-builds/standalone-fight.png",
+      "docs/art-generation/continuation-20261214-b/browser-builds/standalone-home.png",
+      "docs/art-generation/continuation-20261214-b/browser-builds/verify-launch.mjs",
+      "docs/art-generation/continuation-20261214-b/browser/browser.log",
+      "docs/art-generation/continuation-20261214-b/browser/caoffice-duel.png",
+      "docs/art-generation/continuation-20261214-b/browser/caoffice-preview.png",
+      "docs/art-generation/continuation-20261214-b/browser/evidence-integrity.json",
+      "docs/art-generation/continuation-20261214-b/browser/eviljax-default-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/evilragatha-default-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/evilzooble-default-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/pomniroom-duel.png",
+      "docs/art-generation/continuation-20261214-b/browser/pomniroom-preview.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-eviljax-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-eviljax-wardrobe.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatha-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatha-wardrobe.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatharifle-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatharifle-wardrobe.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-kingerhammerrope-selection.png",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-kingerhammerrope-wardrobe.png",
+      "docs/art-generation/continuation-20261214-b/browser/static-stances-both-sides.png",
+      "docs/art-generation/continuation-20261214-b/browser/therapyroom-duel.png",
+      "docs/art-generation/continuation-20261214-b/browser/therapyroom-preview.png",
+      "docs/art-generation/continuation-20261214-b/browser/therapyroom-unavailable.png",
+      "docs/art-generation/continuation-20261214-b/build/build-verification.json",
+      "docs/art-generation/continuation-20261214-b/build/evidence-integrity.json",
+      "docs/art-generation/continuation-20261214-b/build/full-copy.json",
+      "docs/art-generation/continuation-20261214-b/build/preload.cjs",
+      "docs/art-generation/continuation-20261214-b/build/premature-verification-attempt.json",
+      "docs/art-generation/continuation-20261214-b/build/source-snapshot.json",
+      "docs/art-generation/continuation-20261214-b/build/standalone-copy.json",
+      "docs/art-generation/continuation-20261214-b/build/verify-builds.mjs",
+      "docs/art-generation/continuation-20261214-b/build/verify.log",
+      "docs/art-generation/continuation-20261214-b/generation-prompts.json",
+      "docs/art-generation/continuation-20261214-b/references/scene-observations.md",
+      "docs/art-generation/continuation-20261214-b/references/video-retrieval.json",
+      "docs/art-generation/continuation-20261214-b/targeted-tests.log",
+      "docs/art-generation/continuation-20261214-b/verify-catalogue.mjs",
+      "tests/combat-continuation-20261214-browser.mjs",
+      "tests/combat-illustration-formats.test.mjs",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png",
+      "assets/encore/stages/caoffice/scene-20261214-b.png"
+    ],
+    "packet": "docs/art-generation/continuation-20261214-b/tracker-continuation.json",
+    "packetSHA256": "f14826ea831348d7365156a5d866b07791d6354b5e45693bb2fc5eebef8c3a76",
+    "sourceDigests": {
+      "combat/continuation-base-content-20261214-b.mjs": "32c4ca27bc3c6e5717f9f312a5c9049f7f0414d6e308fc3ce77f4e55348aea77",
+      "combat/continuation-stages-20261214-b.mjs": "e96bdcea96711e62d3d476b49b50bf7c3c7ffcb766586e0b0af1579de9935515",
+      "combat/continuation-art-reviews-20261214-b.mjs": "6e1ca51df989a2762ec78ebe8a8484f12007a25d5bed7f08702e7e0a8e8a0576",
+      "combat/data.mjs": "b56506131101e6f5a938909ef9c046ad0129195b00f3d6233ab1b13a09ae0dfb",
+      "combat/base-sprite-content.mjs": "730ee40b30b82e91b8673a4ae9391cdfaa37e40f866689067cd462ecb8bc3c1c",
+      "combat/guest-roster.mjs": "19195398299f5e1931a92569fb14f956f8bafa4a8fba472e71c2697aee81278c",
+      "combat/illustrations.mjs": "3cfb68867207ae6f7c886731722b44f8d505e236e18ba8828b50b03c745c0b4e",
+      "combat/render.mjs": "d6da6bbc9baff65381a322a55e5d8328405adf9d63359d8b2de5c16c7ad9ff6b",
+      "combat/audio.mjs": "8bad023fa006fc5abcd921ef47ff27326d3b04523670f92047d3586d9a0bbaa1",
+      "combat/audio-ambiences.mjs": "682704ec69a356c492516f9e65b9b1cfe69a9d9f91ed46b637b544c476c497cf",
+      "combat/render-stage-motion.mjs": "89ca9e0580df1dff76fd95ad21b821c339d1d937551bcf3a37521babb85119c9",
+      "combat/offline-manifest.mjs": "3d289ed3dcea87d73abf2187e004b36125e07d02f1e735e8b869ce93350124a4",
+      "docs/art-generation/continuation-20261214-b/sources.json": "93f6d518b35eea485b3b5fdc4d8bd8c1828d55fe17e81fb47ff872cd33fc30c7",
+      "docs/art-generation/continuation-20261214-b/references/storyboard-sources.json": "9095bfb3f7e9b81d05d49fecd3fd200337204d0f23d78287537b5b96e0ade3a2",
+      "docs/art-generation/continuation-20261214-b/native-files.json": "a28fa8ab60e80481c642017e468709ccf25d5639eb060c552880694b70349d7d",
+      "docs/art-generation/continuation-20261214-b/visual-review.md": "bbb8c544a3b82f1922fcaa088c75d5e33c27af7561223f9dbb3bb25113fedd28",
+      "docs/art-generation/continuation-20261214-b/catalogue-check.json": "6070850643ed1ac0ec06eb48739c2d2eca508bc340004f147fa1f605e34b2c82",
+      "docs/art-generation/continuation-20261214-b/qa.log": "692e36949f897e6303c4fca55f25ae798d0939ade74653f35669b7e36112cd4f",
+      "docs/art-generation/continuation-20261214-b/browser/browser-report.json": "6719d0bc033982b4ef246b3b86625e00d1a82bbfffec14d18e20725971713fa3",
+      "docs/art-generation/continuation-20261214-b/qa-summary.json": "67a113019818a8849e9b12ff02cc5ae16dd908729d0ab641880d702e6fce53ab",
+      "docs/art-generation/continuation-20261214-b/qa-first-attempt-fixture-imports.log": "77e65d5462ea6b5f94077ea049245b60ce0579a02f2940d3d556accd2dd3ea63",
+      "docs/art-generation/continuation-20261214-b/browser-builds/browser-builds-report.json": "f98034507e7ef6a18717fbff02789f89220dc3388e370b8d00155a72af8f48bf",
+      "docs/art-generation/continuation-20261214-b/browser-builds/cainos-fight.png": "6a633afb9ebe530d9b3a89f7c70bf856309336a1edff97841e538fb37c3c13c4",
+      "docs/art-generation/continuation-20261214-b/browser-builds/launch.log": "70d0665ae137ce18213b5aab3ff51b9977d89f9dc5f42b20abbcb38e42e4b805",
+      "docs/art-generation/continuation-20261214-b/browser-builds/standalone-fight.png": "6fb8cf48a53b98ec54226b5e0f44aff3e011317cf1499096b39c52bf88a3a763",
+      "docs/art-generation/continuation-20261214-b/browser-builds/standalone-home.png": "cd10ff171e119936525c1f68454f9244a5379b80f721f657fed4a45076b87ec8",
+      "docs/art-generation/continuation-20261214-b/browser-builds/verify-launch.mjs": "021053ae74bc4fab0d5155e8ab7948409c8ae04f7af9d63f2bc287bfaafbc568",
+      "docs/art-generation/continuation-20261214-b/browser/browser.log": "9a2f246241be5db695155ec12f17cfe587c6662639556808a117a4c835a66184",
+      "docs/art-generation/continuation-20261214-b/browser/caoffice-duel.png": "789f4bf8a84771b44a9977ecfbbea5ff427fd96e66d94425384e67dd6a0cefa3",
+      "docs/art-generation/continuation-20261214-b/browser/caoffice-preview.png": "45356d9baea4010082fb7bd8b5ca96b2561571013afb7a31523da5e3f536415f",
+      "docs/art-generation/continuation-20261214-b/browser/evidence-integrity.json": "ceee5234a2b5110b9f7abd33d36468e94565bc89d59234110a29e26c71d3c68f",
+      "docs/art-generation/continuation-20261214-b/browser/eviljax-default-selection.png": "79520dc48df3188298a2edd05e4ccc2a4d16ab5d8aea1666086d521c87f746d6",
+      "docs/art-generation/continuation-20261214-b/browser/evilragatha-default-selection.png": "5fec81ca0da143b21db114aa33497d842f0075b6d3a5e261884419f51e200222",
+      "docs/art-generation/continuation-20261214-b/browser/evilzooble-default-selection.png": "f99e9bd8b43fe708a3090c0c47f1185707e4902643fe0a9084d232a5d66bb52c",
+      "docs/art-generation/continuation-20261214-b/browser/pomniroom-duel.png": "3cee58e4c8664f9b32329b5d9fdc36e99036aadbd50c5cfdeca4f44a4a61ff87",
+      "docs/art-generation/continuation-20261214-b/browser/pomniroom-preview.png": "11d653b245fc2f7d3cc13efc01e5c0ffdbb92720582bfb64d8775e9124e2473a",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-eviljax-selection.png": "eae555a77fea27561794af2000234666632a7e55bc48003170ff466a6c7f7353",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-eviljax-wardrobe.png": "e95033e51d9f62ba529f14fe5b0ce8b319d820848f43933470d63fa84f6a2457",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatha-selection.png": "f6e7e68deda5f6eaf81877bf6f12ac69cf520a13278fee45a68a729def00fcda",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatha-wardrobe.png": "99b3f8fd46a23d15e1bf7392028361c1114ccfbbedf427d120c87844872019b8",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatharifle-selection.png": "d2ef737182353c22d83ee8c29ca11fc951e269abfdc91da593618cb65183ced9",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-evilragatharifle-wardrobe.png": "6d567157a561ae843792fec5df22f2ad9d6492620261c28d36a2f66adeb208a3",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-kingerhammerrope-selection.png": "a388f263402afda175209a715b395ee6c240d335aa19ec34dc883a0bed129d31",
+      "docs/art-generation/continuation-20261214-b/browser/sideshow-kingerhammerrope-wardrobe.png": "bed53da57c82691b9054e0c1451a8df58570eb1f653c20a3de77e747e7989c56",
+      "docs/art-generation/continuation-20261214-b/browser/static-stances-both-sides.png": "593471880079c15225048b304645f0b1c9bbbf5ed080eecc9b26459b2d58870a",
+      "docs/art-generation/continuation-20261214-b/browser/therapyroom-duel.png": "4c1b3946782ccd98539943b718416d9830f78048f82d968ce148cd28c708b611",
+      "docs/art-generation/continuation-20261214-b/browser/therapyroom-preview.png": "8429722f0a9a5d3aa3785041f110746a66d9b71ce4e39143f8428a158c4491e1",
+      "docs/art-generation/continuation-20261214-b/browser/therapyroom-unavailable.png": "768113773e009ad17a6b878da6bc63b8cf775e3796d5319cf17d331f0f0bbc36",
+      "docs/art-generation/continuation-20261214-b/build/build-verification.json": "1d8b6c1d814dd3fbafbb7c0b3bc5d267f2892a42a341b4f7efd4a9fd913605e7",
+      "docs/art-generation/continuation-20261214-b/build/evidence-integrity.json": "b30d7720320270529f3113accc78c6529f63830adf0fb896c03563a724139c2b",
+      "docs/art-generation/continuation-20261214-b/build/full-copy.json": "a2db906dbcd0d7c27fab7fd08ea4afd9338896032b2e3784cf148be754adc959",
+      "docs/art-generation/continuation-20261214-b/build/preload.cjs": "62ec3540906264fc21f846b265fefbb58b3560d7ad2a0c11a76b9b71521bf57f",
+      "docs/art-generation/continuation-20261214-b/build/premature-verification-attempt.json": "af2a7692eb695404e6aad199a1edbeb08e72d84f5f096c797987cac5e45718eb",
+      "docs/art-generation/continuation-20261214-b/build/source-snapshot.json": "d0c6af6b979021000b65bcd41150b687502b9e60122dd7e06e616f29b291cf72",
+      "docs/art-generation/continuation-20261214-b/build/standalone-copy.json": "440a55d376b4fce133ccedfaeda579660df714a3e87b9981cd8a919bede0b398",
+      "docs/art-generation/continuation-20261214-b/build/verify-builds.mjs": "a1a125553940a74f77cbdb34a68e926e992f0e5fdb4386f53dfc420e2a7a9258",
+      "docs/art-generation/continuation-20261214-b/build/verify.log": "bbf34ba5ac5688539cade085770183064c2d83d0e5d6426073869ac4ad9e0cfe",
+      "docs/art-generation/continuation-20261214-b/generation-prompts.json": "075cf187d0ff65678d53fe29e3c4d35e8e1d72b7ecb9f5fab6604c348d2c3437",
+      "docs/art-generation/continuation-20261214-b/references/scene-observations.md": "6847c3e1b0a1b5559fb69a9262723cea2fc3236a1a60d61efbf7d1847dfd6dd9",
+      "docs/art-generation/continuation-20261214-b/references/video-retrieval.json": "c0cf6dd028b5c05c6c32dd041937186bc971a570d38a2c599fb7204b366ed4f1",
+      "docs/art-generation/continuation-20261214-b/targeted-tests.log": "82c7bb03b03abf75a1f8935b4304d24107f5827e59b56a4d813d173716459b59",
+      "docs/art-generation/continuation-20261214-b/verify-catalogue.mjs": "d846e22b7d0ecdd9a277e686d75dfc839faa8c8830cc71329d03dc9d59a1230c",
+      "tests/combat-continuation-20261214-browser.mjs": "e47e613229ffc0c1fb4785f03d3a74a7e750e1a07b40f9fa3506163576fae9f3",
+      "tests/combat-illustration-formats.test.mjs": "17c4136a4eebc6432c5d690c0010116265a56ece93febce43c9f5d503d1f0f02",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "assets/encore/stages/caoffice/scene-20261214-b.png": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8"
+    },
+    "baselineCommit": "3fa88720e2fd6681dce9364fec3ef4af1f5aa376"
   }
 }

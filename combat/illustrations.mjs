@@ -1,6 +1,7 @@
 import { ART_FILES } from './offline-manifest.mjs';
 import { getCostumeNativeFacing } from './costume-resumption-20261120.mjs';
 import { focusArchivePortraitOverride } from './base-sprite-focus-20261127.mjs';
+import { continuationArchiveIllustrationOverride, continuationIllustrationVisual } from './continuation-base-content-20261214-b.mjs';
 
 const published = new Set(ART_FILES);
 const frames = { selection: new Map(), stance: new Map(), poses: new Map() };
@@ -53,7 +54,7 @@ export function campaignIllustration(fighterId, panelId) {
   return path ? new URL(path, import.meta.url).href : null;
 }
 
-async function readFrame(path, kind, nativeFacing) {
+async function readFrame(path, kind, nativeFacing, visual) {
   const image = new Image();
   image.src = new URL(path, import.meta.url).href;
   try {
@@ -76,7 +77,8 @@ async function readFrame(path, kind, nativeFacing) {
     }
     if (right < left || bottom < top) return null;
     const bounds = { x: left, y: top, width: right - left + 1, height: bottom - top + 1 };
-    return { canvas, x: 0, y: 0, width: canvas.width, height: canvas.height, bounds, nativeFacing };
+    return { canvas, x: 0, y: 0, width: canvas.width, height: canvas.height, bounds, nativeFacing,
+      ...(visual ? { visual } : {}) };
   } catch { return null; }
   finally { image.removeAttribute('src'); }
 }
@@ -87,8 +89,8 @@ export function loadFighterIllustration(kind, fighter, pose) {
   if (kind === 'poses' && fighter?.sprite?.baseOnly === true) return null;
   // Archive entries use the appearance ID directly. Match actors keep the
   // fighter's simulation ID and carry their chosen appearance in costume.
-  const archiveOverride = kind === 'selection' && !fighter?.costume
-    ? focusArchivePortraitOverride(fighter?.id, published) : null;
+  const archiveOverride = continuationArchiveIllustrationOverride(fighter?.costume || fighter?.id, kind, published)
+    || (kind === 'selection' && !fighter?.costume ? focusArchivePortraitOverride(fighter?.id, published) : null);
   const appearanceId = archiveOverride?.appearanceId || fighter?.sprite?.illustrationId || fighter?.costume || fighter?.id;
   if (!appearanceId || typeof Image === 'undefined') return null;
   const cache = frames[kind], key = kind === 'poses' ? appearanceId + '/' + pose : appearanceId;
@@ -114,7 +116,8 @@ export function loadFighterIllustration(kind, fighter, pose) {
     const nativeFacing = archiveOverride?.nativeFacing || (fighter.sprite?.baseOnly === true
       ? (fighter.sprite.nativeFacing === -1 ? -1 : 1)
       : getCostumeNativeFacing(appearanceId, kind === 'poses' ? pose : kind));
-    const task = decoders[nextDecoder].then(() => readFrame(path, kind, nativeFacing)).then(frame => {
+    const visual = continuationIllustrationVisual(appearanceId, published);
+    const task = decoders[nextDecoder].then(() => readFrame(path, kind, nativeFacing, visual)).then(frame => {
       if (frame) {
         if (cache.size >= limits[kind].count) cache.delete(cache.keys().next().value);
         cache.set(key, frame);

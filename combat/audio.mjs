@@ -1,5 +1,6 @@
 import { AUDIO_AMBIENCES } from './audio-ambiences.mjs';
 import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
 export { AUDIO_AMBIENCES } from './audio-ambiences.mjs';
 
 /** Original procedural arrangements for Encore. No recording or series score. */
@@ -13,6 +14,14 @@ const sideshowThemes = Object.freeze({
     [0, 2, null, 4, 2, 1, null, 3, 5, 3, 4, null, 2, 1, 3, 0], [0, 4, 0, 3], 'triangle', .12),
   sideshowroof: theme('sideshowroof', 'En tête du convoi', 138, 50, minor,
     [0, 4, 1, 3, null, 5, 4, 2, 6, 4, 3, null, 1, 2, 4, 0], [0, 3, 5, 4], 'triangle', .04),
+});
+const continuationThemes = Object.freeze({
+  pomniroom: theme('pomniroom', 'Le réveil recommence', 82, 60, minor,
+    [0, null, 2, 1, null, 4, 3, 1, 0, null, 5, 4, 2, null, 1, 0], [0, 3, 5, 4], 'sine'),
+  therapyroom: theme('therapyroom', 'Une question en suspens', 76, 57, [0, 2, 3, 5, 7, 9, 10],
+    [2, null, 0, null, 4, 3, null, 1, 5, null, 3, 2, null, 4, 1, 0], [0, 4, 3, 1], 'triangle', .025),
+  caoffice: theme('caoffice', 'Écran de veille', 88, 48, minor,
+    [0, 0, null, 4, 1, null, 3, null, 5, 2, null, 4, 1, null, 0, null], [0, 1, 4, 3], 'sine'),
 });
 export const AUDIO_THEMES = Object.freeze({
   bigtop: theme('bigtop', 'Rideau de pixels', 124, 60, major, [0, 2, 4, 6, 4, null, 1, 3, 5, 4, 2, null, 1, 2, 4, 0], [0, 3, 4, 2], 'triangle', .08),
@@ -43,6 +52,7 @@ export const AUDIO_THEMES = Object.freeze({
   memoryfracture: theme('memoryfracture', 'Éclats de mémoire', 84, 57, minor, [0, null, 4, 2, null, 1, null, 5, 3, null, 6, 4, null, 2, 1, null], [0, 5, 3, 1], 'sine', .02),
   abstractionthreshold: theme('abstractionthreshold', 'Au seuil du silence', 72, 43, [0, 1, 3, 5, 7, 8, 10], [0, null, null, 1, 4, null, 2, null, 5, null, 3, null, 1, null, 0, null], [0, 1, 4, 5], 'triangle'),
   ...Object.fromEntries(SIDESHOW_STAGES.map(({ id }) => [id, sideshowThemes[id]])),
+  ...Object.fromEntries(CONTINUATION_20261214_STAGES.map(({ id }) => [id, continuationThemes[id]])),
 });
 
 // [frequency, end frequency, seconds, delay, waveform, amplitude].

@@ -1,0 +1,878 @@
+{
+  "schema": "encore-reference-review/1",
+  "asOf": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "scope": "Four character appearance pairs and three scenic paintings; eleven selected native PNG files.",
+  "globalCanonicalOneToOneCertified": false,
+  "pixelExactCertified": false,
+  "nativeReceipt": {
+    "path": "native-files.json",
+    "sha256": "a28fa8ab60e80481c642017e468709ccf25d5639eb060c552880694b70349d7d",
+    "fileCount": 11,
+    "totalBytes": 17525915,
+    "allNativeAndProjectHashesRechecked": true
+  },
+  "storyboardReceipt": {
+    "path": "references/storyboard-sources.json",
+    "sha256": "9095bfb3f7e9b81d05d49fecd3fd200337204d0f23d78287537b5b96e0ade3a2",
+    "sheetCount": 6,
+    "tileDimensions": [
+      320,
+      180
+    ],
+    "intervalSeconds": 10,
+    "note": "Official YouTube preview sheets, not full-resolution continuous episode frames; exact retrieval URLs and local working hashes retained."
+  },
+  "seriesContext": {
+    "title": "DIGITAL CIRCUS: SIDESHOW",
+    "announcementUrl": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+    "officialAnnouncementPost": "https://bsky.app/profile/glitchprod.com/post/3n3ulkrxhqg2d",
+    "announcedEpisodeCount": 7,
+    "verifiedReleasedEpisode": {
+      "number": 1,
+      "title": "The Train One",
+      "url": "https://www.youtube.com/watch?v=HiV4mL3h-eg",
+      "releaseUTC": "2026-12-11T23:00:00Z",
+      "releaseEuropeParis": "2026-12-12T00:00:00+01:00"
+    },
+    "verificationScope": "Episode 1 publication verified; this pass did not inspect the complete episode. No episode 2–7 content, future costume, stage or finisher is inferred from the announced count."
+  },
+  "videoInspection": {
+    "workingLocalVideo": "/workspace/scratch/5febf2385680/sideshow_refs/sideshow-announcement-official.mp4",
+    "officialPrimaryUrl": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+    "officialPostUrl": "https://bsky.app/profile/glitchprod.com/post/3n3ulkrxhqg2d",
+    "sha256": "42277aeafe42214a79b02e90eaf7a9ffcafb890638e71ec00409e3e9a8fd0609",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "durationSeconds": 116.59766666666667,
+    "method": "Direct sparse-frame inspection through Video Tool; reported seconds use its local-video timestamp basis. Still references prepared afterward for image-edit input.",
+    "inspectedRelevantSeconds": [
+      43.518666667,
+      44.0,
+      79.022666667,
+      79.5
+    ]
+  },
+  "reviewMethod": {
+    "reviewer": "Independent visual review by official_references agent",
+    "characterAlphaBackgroundRGB": [
+      [
+        30,
+        32,
+        42
+      ],
+      [
+        247,
+        236,
+        215
+      ]
+    ],
+    "nativeAssetsModifiedByReviewer": false,
+    "method": "Native character PNGs alpha-composited on dark and cream backgrounds in temporary inspection previews; stages compared directly with official storyboard sheets; accessories compared with inspected video frames.",
+    "inEngineValidation": "Outside this independent image/source comparison; current runtime and browser evidence must be recorded separately.",
+    "generation": "Built-in image_gen.imagegen; prompts and edit history recorded in generation-prompts.json. Selected files are native model outputs, distinct from official reference media."
+  },
+  "sources": [
+    {
+      "id": "glitch-sideshow-eviljax-20261214-b",
+      "title": "GLITCH — Evil Jax, Good vs Evil et Animatez",
+      "author": "GLITCH Productions",
+      "kind": "official-merchandise-reference",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "additionalUrls": [
+        "https://glitchproductions.store/products/evil-jax-animatez"
+      ],
+      "referenceImages": [
+        {
+          "name": "evil-jax-animatez.webp",
+          "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilJax_Animatez.webp?v=1796252189",
+          "workingLocalPath": "/workspace/scratch/5febf2385680/sideshow_refs/evil-jax-animatez.webp",
+          "sha256": "f96eab67eb0fad1a5d13143d2151c1f9406dc890ec88f89eed41fd4ae4083577",
+          "bytes": 825858,
+          "versionedInThisDossier": false
+        },
+        {
+          "name": "good-vs-evil-100742.webp",
+          "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/20261110-100742.webp?v=1796663039",
+          "workingLocalPath": "/workspace/scratch/5febf2385680/sideshow_refs/good-vs-evil-100742.webp",
+          "sha256": "81f7712bb1a809d1bbde0af9ad72da2e65383495f007b5e04970430bf81d1b6a",
+          "bytes": 6267698,
+          "versionedInThisDossier": false
+        }
+      ],
+      "observations": [
+        "Peau rose, longue silhouette de lapin, salopette lavande, gants/attaches/yeux/dents jaunes, petites pupilles noires rectangulaires et sourcils inquiets."
+      ],
+      "limits": [
+        "La figurine officielle documente les signes distinctifs et les couleurs, pas les mesures exactes du modèle animé.",
+        "Les poses et le cadrage de jeu sont des compositions Encore ; les vues masquées ne sont pas certifiées."
+      ]
+    },
+    {
+      "id": "glitch-sideshow-evilragatha-20261214-b",
+      "title": "GLITCH — Evil Ragatha, Good vs Evil et annonce Sideshow",
+      "author": "GLITCH Productions",
+      "kind": "official-merchandise-and-video-reference",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "additionalUrls": [
+        "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=43s"
+      ],
+      "referenceImages": [
+        {
+          "name": "good-vs-evil-9.webp",
+          "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/9.webp?v=1796663039",
+          "workingLocalPath": "/workspace/scratch/5febf2385680/sideshow_refs/good-vs-evil-9.webp",
+          "sha256": "263cacda42789d99e66bfd8cdce73f85515b8c8f47daf8100340c00c58328edc",
+          "bytes": 678385,
+          "versionedInThisDossier": false
+        }
+      ],
+      "videoObservationSeconds": [
+        43.518666667,
+        44.0
+      ],
+      "observations": [
+        "Cheveux bleu-violet en brins, nœud rose, bouton rouge, œil blanc à paupière violette, robe rose à pièces rouges et bordures blanches.",
+        "Les dents triangulaires sont confirmées par la figurine officielle ; la vidéo guide l’identité animée et la tenue."
+      ],
+      "limits": [
+        "Les proportions de la figurine Animiniz ne sont pas assimilées à celles du personnage animé.",
+        "Les poses sans accessoire, la répartition précise des plis et les vues hors champ restent adaptées."
+      ]
+    },
+    {
+      "id": "glitch-sideshow-kingerhammerrope-20261214-b",
+      "title": "GLITCH — Kinger avec casque-seau, marteau et corde",
+      "author": "GLITCH Productions",
+      "kind": "official-video-reference",
+      "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=79s",
+      "videoObservationSeconds": [
+        79.022666667,
+        79.5
+      ],
+      "workingLocalReference": "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/frame-040.jpg",
+      "observations": [
+        "Seau métallique à anneaux, anse descendant sous les yeux et poignée brune distincte du visage.",
+        "Marteau à panne courbe et manche en bois, corde brune épaisse, gants flottants, robe violette bordée de fourrure crème tachetée."
+      ],
+      "limits": [
+        "Le plan officiel est une contre-plongée rapprochée ; la vue complète, le bas de robe et l’orientation de combat sont reconstruits.",
+        "Le nom de tenue décrit seulement les objets observés ; il ne crée ni métier ni nouvelle identité."
+      ]
+    },
+    {
+      "id": "glitch-sideshow-evilragatharifle-20261214-b",
+      "title": "GLITCH — Evil Ragatha et grand accessoire à bipied",
+      "author": "GLITCH Productions",
+      "kind": "official-video-reference",
+      "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=43s",
+      "videoObservationSeconds": [
+        43.518666667,
+        44.0
+      ],
+      "referenceFrames": [
+        {
+          "name": "sideshow-rifle-43-52s.jpg",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/sideshow-rifle-43-52s.jpg",
+          "seekSeconds": 43.518667,
+          "sha256": "42ddacf2b9a89f00094fe65e0c5d03c8b024b28ac93a6924b717c86b755d2de7",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "versionedInThisDossier": false,
+          "note": "Frame prepared for reference input after direct video inspection; extraction may select the nearest decoded 30 fps frame."
+        },
+        {
+          "name": "sideshow-rifle-44-00s.jpg",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/sideshow-rifle-44-00s.jpg",
+          "seekSeconds": 44.0,
+          "sha256": "35faf5900164b99fdec873aa7e7b894e1013340014bae7cf2dac31371db3b33e",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "versionedInThisDossier": false,
+          "note": "Frame prepared for reference input after direct video inspection; extraction may select the nearest decoded 30 fps frame."
+        }
+      ],
+      "observations": [
+        "Canon fin suivi d’un large manchon noir à transition brusque, bords droits, bouche annulaire plate ; la très grande bouche est amplifiée par la perspective.",
+        "Bipied noir visible ; aucune lunette séparée sur le boîtier. Le cercle près du visage correspond à l’œil saillant de Ragatha."
+      ],
+      "limits": [
+        "Le plan officiel dirige le canon vers la caméra ; aucun profil complet ne permet de certifier la longueur ni le diamètre exacts du manchon.",
+        "La forme retenue est un tube fin et un manchon épais aux bords droits ; aucun modèle réel d’arme n’est attribué.",
+        "Le slot stance utilise une posture statique de repos, accessoire abaissé ; ce n’est ni une frame de tir ni un cycle animé."
+      ]
+    },
+    {
+      "id": "glitch-pomniroom-episode2-20261214",
+      "title": "GLITCH — épisode 2, Candy Carrier Chaos! — chambre de Pomni",
+      "author": "GLITCH Productions",
+      "kind": "official-youtube-storyboard-reference",
+      "url": "https://www.youtube.com/watch?v=4ofJpOEXrZs&t=80s",
+      "storyboardIndex": "references/storyboard-sources.json",
+      "storyboards": [
+        {
+          "episode": 2,
+          "page": 0,
+          "url": "https://i.ytimg.com/sb/4ofJpOEXrZs/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKyp8bAG&sigh=rs$AOn4CLCALNd51ie-KHsf9DqZ9r1L5fXlig",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/episode2-L3-M0.jpg",
+          "sha256": "9583aeee340a53c62b383c6bd8ecf5abb24ce1558cf5ba09e8c9072e4bb725da",
+          "bytes": 39191,
+          "firstTimestampSeconds": 0.0,
+          "intervalSeconds": 10.0,
+          "tileDimensions": [
+            320,
+            180
+          ],
+          "tileCount": 9,
+          "versionedInThisDossier": false
+        },
+        {
+          "episode": 2,
+          "page": 1,
+          "url": "https://i.ytimg.com/sb/4ofJpOEXrZs/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKyp8bAG&sigh=rs$AOn4CLCALNd51ie-KHsf9DqZ9r1L5fXlig",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/episode2-L3-M1.jpg",
+          "sha256": "280ff78959884b983f1ef377a24df9be0a1a8495077083558ffb7ad53e4815d6",
+          "bytes": 48343,
+          "firstTimestampSeconds": 90.0,
+          "intervalSeconds": 10.0,
+          "tileDimensions": [
+            320,
+            180
+          ],
+          "tileCount": 9,
+          "versionedInThisDossier": false
+        }
+      ],
+      "observationSeconds": [
+        80,
+        90,
+        100,
+        110,
+        130
+      ],
+      "observations": [
+        "80 s : tête de lit en bois ocre avec extrémités pointues et draperie rouge.",
+        "90 s : murs rouges, bandes bleues, porte bois/bouton doré, cubes alphabet et tapis rouge à filets or.",
+        "100–110 s : embrasure vers le couloir ; 130 s : couloir distinct."
+      ],
+      "limits": [
+        "Source limitée à des vignettes officielles de 320 × 180 pixels, espacées de dix secondes.",
+        "La caméra latérale, la continuité des murs et le recul du mobilier sont adaptés pour le duel.",
+        "Le couloir extérieur et ses tableaux ne constituent pas une preuve du mobilier intérieur."
+      ]
+    },
+    {
+      "id": "glitch-therapyroom-episode3-20261214",
+      "title": "GLITCH — épisode 3, The Mystery Of Mildenhall Manor — espace de thérapie",
+      "author": "GLITCH Productions",
+      "kind": "official-youtube-storyboard-reference",
+      "url": "https://www.youtube.com/watch?v=bKjfw77cxeQ&t=630s",
+      "storyboardIndex": "references/storyboard-sources.json",
+      "storyboards": [
+        {
+          "episode": 3,
+          "page": 7,
+          "url": "https://i.ytimg.com/sb/bKjfw77cxeQ/storyboard3_L3/M7.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKGE0LcG&sigh=rs$AOn4CLDKqdYBTzcHTJWO0pPCtlrwfxl6hQ",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/episode3-L3-M7.jpg",
+          "sha256": "43f892138c8f41c71fb8e7bcdeadf43ec307a833a550ca4960459fd92b5e7995",
+          "bytes": 49307,
+          "firstTimestampSeconds": 630,
+          "intervalSeconds": 10,
+          "tileDimensions": [
+            320,
+            180
+          ],
+          "tileCount": 9,
+          "versionedInThisDossier": false
+        },
+        {
+          "episode": 3,
+          "page": 8,
+          "url": "https://i.ytimg.com/sb/bKjfw77cxeQ/storyboard3_L3/M8.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKGE0LcG&sigh=rs$AOn4CLDKqdYBTzcHTJWO0pPCtlrwfxl6hQ",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/episode3-L3-M8.jpg",
+          "sha256": "2230cffa515c82056e1746ba7ccd1a67c6262d2f8cf690b949bb9eaca2ed5304",
+          "bytes": 25788,
+          "firstTimestampSeconds": 720,
+          "intervalSeconds": 10,
+          "tileDimensions": [
+            320,
+            180
+          ],
+          "tileCount": 9,
+          "versionedInThisDossier": false
+        }
+      ],
+      "observationSeconds": [
+        630,
+        640,
+        650,
+        660,
+        670,
+        680,
+        690,
+        700,
+        710,
+        720,
+        730
+      ],
+      "observations": [
+        "630–710 s : murs bruns, canapé rouge capitonné, cadres de paysages surréalistes.",
+        "690 s : table ronde, lampe à abat-jour blanc et plante ; 700–710 s : draperie orange à bord festonné.",
+        "720–730 s : tableau bleu/cadre vert, rideau rouge et portion de damier noir-crème.",
+        "La caisse Zooble’s vers 660 s est un insert distinct, exclu de la reconstitution de la pièce."
+      ],
+      "limits": [
+        "Source limitée à des vignettes officielles de 320 × 180 pixels, espacées de dix secondes.",
+        "La disposition complète du mobilier, la longueur de mur et le sol hors champ sont adaptés pour la caméra de combat.",
+        "La caisse Zooble’s issue d’un insert n’est pas attribuée à cette pièce."
+      ]
+    },
+    {
+      "id": "glitch-caoffice-episode8-20261214",
+      "title": "GLITCH — épisode 8, hjsakldfhl — plateau de bureaux aux CRT",
+      "author": "GLITCH Productions",
+      "kind": "official-youtube-storyboard-reference",
+      "url": "https://www.youtube.com/watch?v=DMNlzf8PiEM&t=1460s",
+      "storyboardIndex": "references/storyboard-sources.json",
+      "storyboards": [
+        {
+          "episode": 8,
+          "page": 16,
+          "url": "https://i.ytimg.com/sb/DMNlzf8PiEM/storyboard3_L3/M16.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJK27c0G&sigh=rs$AOn4CLDjlm8VVxs4gR25NLXq0v9viTntww",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M16.jpg",
+          "sha256": "b9d435fc565a55e5a9efd1827cf6cb0d974bd5ddf3f48f2a4ea43589bcccf372",
+          "bytes": 45205,
+          "firstTimestampSeconds": 1440.0,
+          "intervalSeconds": 10.0,
+          "tileDimensions": [
+            320,
+            180
+          ],
+          "tileCount": 9,
+          "versionedInThisDossier": false
+        },
+        {
+          "episode": 8,
+          "page": 17,
+          "url": "https://i.ytimg.com/sb/DMNlzf8PiEM/storyboard3_L3/M17.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJK27c0G&sigh=rs$AOn4CLDjlm8VVxs4gR25NLXq0v9viTntww",
+          "workingLocalPath": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M17.jpg",
+          "sha256": "88362c48efdd8ea4ec3546d0613393f0805a463b5d033944ad5673085595865c",
+          "bytes": 57250,
+          "firstTimestampSeconds": 1530.0,
+          "intervalSeconds": 10.0,
+          "tileDimensions": [
+            320,
+            180
+          ],
+          "tileCount": 9,
+          "versionedInThisDossier": false
+        }
+      ],
+      "observationSeconds": [
+        1460,
+        1470,
+        1480,
+        1520,
+        1530,
+        1540,
+        1550
+      ],
+      "observations": [
+        "1460 s : espace gris, plafond à dalles et fluorescents, colonnes/cloisons basses et stores vénitiens.",
+        "1470–1480 s : CRT beige, clavier et souris beiges, surface sombre mouchetée et rangées de postes.",
+        "1520 s : logo C&A dans le montage ; 1530–1550 s : CRT vu avec Kinger dans son fort de coussins, lieu distinct."
+      ],
+      "limits": [
+        "Source limitée à des vignettes officielles de 320 × 180 pixels, espacées de dix secondes.",
+        "Le plateau complet, certains objets secondaires et le passage du premier plan sont adaptés ; aucun plan architectural intégral n’est établi.",
+        "Le logo C&A aperçu plus tard dans le montage ne prouve pas sa présence sur les postes du bureau gris ; le fort de coussins de Kinger est un autre lieu."
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "promptId": "eviljax-selection-clean",
+      "id": "sideshow-eviljax",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-e6e73c0b-90da-4ecb-b49c-d1ef28672c64.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-eviljax/selection.png",
+      "sha256": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "bytes": 1420669,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        222,
+        37,
+        726,
+        1515
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        223,
+        38,
+        725,
+        1515
+      ],
+      "sourceIds": [
+        "glitch-sideshow-eviljax-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Rose, salopette lavande, gants et yeux jaunes, pupilles rectangulaires, sourire inquiet ; silhouette longue et portrait complet.",
+      "limits": [
+        "La figurine officielle documente les signes distinctifs et les couleurs, pas les mesures exactes du modèle animé.",
+        "Les poses et le cadrage de jeu sont des compositions Encore ; les vues masquées ne sont pas certifiées."
+      ]
+    },
+    {
+      "promptId": "eviljax-stance",
+      "id": "sideshow-eviljax",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-71dc837c-dd19-4aef-b80c-490e2a3cf7d6.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-eviljax/stance.png",
+      "sha256": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "bytes": 1478540,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        78,
+        63,
+        930,
+        1462
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        79,
+        63,
+        929,
+        1461
+      ],
+      "sourceIds": [
+        "glitch-sideshow-eviljax-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Même palette et identité que le portrait ; pose défensive vers la droite, mains levées et pieds séparés ; oreilles et pieds visibles.",
+      "limits": [
+        "La figurine officielle documente les signes distinctifs et les couleurs, pas les mesures exactes du modèle animé.",
+        "Les poses et le cadrage de jeu sont des compositions Encore ; les vues masquées ne sont pas certifiées."
+      ]
+    },
+    {
+      "promptId": "evilragatha-selection",
+      "id": "sideshow-evilragatha",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-f50d78f5-ccb6-426b-939d-4317a3303678.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+      "sha256": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "bytes": 1325260,
+      "dimensions": [
+        1095,
+        1437
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        191,
+        31,
+        897,
+        1406
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        192,
+        32,
+        896,
+        1405
+      ],
+      "sourceIds": [
+        "glitch-sideshow-evilragatha-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Cheveux en mèches bleu-violet, nœud rose, bouton rouge à droite anatomique, œil blanc/paupière violette, dents triangulaires ; robe rose à pièces rouges.",
+      "limits": [
+        "Les proportions de la figurine Animiniz ne sont pas assimilées à celles du personnage animé.",
+        "Les poses sans accessoire, la répartition précise des plis et les vues hors champ restent adaptées."
+      ]
+    },
+    {
+      "promptId": "evilragatha-stance",
+      "id": "sideshow-evilragatha",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-546387ae-33e6-47ef-8c1f-c8e2449de9df.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+      "sha256": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "bytes": 1504590,
+      "dimensions": [
+        1094,
+        1437
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        141,
+        33,
+        962,
+        1404
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        142,
+        33,
+        961,
+        1404
+      ],
+      "sourceIds": [
+        "glitch-sideshow-evilragatha-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Même visage, cheveux, nœud, robe et souliers que le portrait ; garde originale sans accessoire, silhouette complète.",
+      "limits": [
+        "Les proportions de la figurine Animiniz ne sont pas assimilées à celles du personnage animé.",
+        "Les poses sans accessoire, la répartition précise des plis et les vues hors champ restent adaptées."
+      ]
+    },
+    {
+      "promptId": "kinger-selection",
+      "id": "sideshow-kingerhammerrope",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-735c0046-cc9c-4c0f-a12e-e2b6dd051972.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+      "sha256": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "bytes": 1220039,
+      "dimensions": [
+        1039,
+        1514
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        73,
+        43,
+        945,
+        1479
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        74,
+        44,
+        944,
+        1478
+      ],
+      "sourceIds": [
+        "glitch-sideshow-kingerhammerrope-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Casque-seau à anneaux et anse avec grip brun, yeux saillants, robe violette bordée de fourrure tachetée ; marteau et corde dans deux gants flottants.",
+      "limits": [
+        "Le plan officiel est une contre-plongée rapprochée ; la vue complète, le bas de robe et l’orientation de combat sont reconstruits.",
+        "Le nom de tenue décrit seulement les objets observés ; il ne crée ni métier ni nouvelle identité."
+      ]
+    },
+    {
+      "promptId": "kinger-stance",
+      "id": "sideshow-kingerhammerrope",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-4191551f-52dd-4c0b-af80-b3c4d6522a7a.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png",
+      "sha256": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "bytes": 1162766,
+      "dimensions": [
+        1039,
+        1514
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        60,
+        77,
+        1008,
+        1466
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        61,
+        78,
+        1008,
+        1465
+      ],
+      "sourceIds": [
+        "glitch-sideshow-kingerhammerrope-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Même tenue et accessoires ; corps d’échecs incliné et orienté vers la droite, marteau présenté devant, corde conservée derrière ; pas de jambes humaines.",
+      "limits": [
+        "Le plan officiel est une contre-plongée rapprochée ; la vue complète, le bas de robe et l’orientation de combat sont reconstruits.",
+        "Le nom de tenue décrit seulement les objets observés ; il ne crée ni métier ni nouvelle identité."
+      ]
+    },
+    {
+      "promptId": "pomniroom-scene",
+      "id": "pomniroom",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-5b18ab62-a815-47f2-b4a5-bdcae8ef3b71.png",
+      "projectPath": "assets/encore/stages/pomniroom/scene-20261214-b.png",
+      "sha256": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "bytes": 1937029,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sourceIds": [
+        "glitch-pomniroom-episode2-20261214"
+      ],
+      "reviewStatus": "documented-stage-adaptation-retained",
+      "observedCriteria": "Parois rouges à larges bandes bleues, lit bois ocre à pointes et drapé rouge, porte à panneaux/bouton doré, blocs alphabet, tapis rouge à deux filets or.",
+      "limits": [
+        "Source limitée à des vignettes officielles de 320 × 180 pixels, espacées de dix secondes.",
+        "La caméra latérale, la continuité des murs et le recul du mobilier sont adaptés pour le duel.",
+        "Le couloir extérieur et ses tableaux ne constituent pas une preuve du mobilier intérieur."
+      ]
+    },
+    {
+      "promptId": "therapyroom-scene",
+      "id": "therapyroom",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-dd2230e1-4754-40d9-9173-8543fb7e2234.png",
+      "projectPath": "assets/encore/stages/therapyroom/scene-20261214-b.png",
+      "sha256": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "bytes": 1615890,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sourceIds": [
+        "glitch-therapyroom-episode3-20261214"
+      ],
+      "reviewStatus": "documented-stage-adaptation-retained",
+      "observedCriteria": "Sofa rouge capitonné aux accoudoirs courbes, murs bruns, table ronde/lampe blanche/plante, tableaux surréalistes, rideaux rouge et feston orange, sol noir-crème en damier.",
+      "limits": [
+        "Source limitée à des vignettes officielles de 320 × 180 pixels, espacées de dix secondes.",
+        "La disposition complète du mobilier, la longueur de mur et le sol hors champ sont adaptés pour la caméra de combat.",
+        "La caisse Zooble’s issue d’un insert n’est pas attribuée à cette pièce."
+      ]
+    },
+    {
+      "promptId": "caoffice-scene",
+      "id": "caoffice",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-c723ea98-d3e0-4a6f-8dd5-b81eb6a1403d.png",
+      "projectPath": "assets/encore/stages/caoffice/scene-20261214-b.png",
+      "sha256": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8",
+      "bytes": 2227493,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sourceIds": [
+        "glitch-caoffice-episode8-20261214"
+      ],
+      "reviewStatus": "documented-stage-adaptation-retained",
+      "observedCriteria": "Bureau gris, plafond à dalles et fluorescents, stores vénitiens, colonnes/cloisons basses, postes à CRT beige, clavier/souris et surface sombre ; pas de logo C&A ajouté.",
+      "limits": [
+        "Source limitée à des vignettes officielles de 320 × 180 pixels, espacées de dix secondes.",
+        "Le plateau complet, certains objets secondaires et le passage du premier plan sont adaptés ; aucun plan architectural intégral n’est établi.",
+        "Le logo C&A aperçu plus tard dans le montage ne prouve pas sa présence sur les postes du bureau gris ; le fort de coussins de Kinger est un autre lieu."
+      ]
+    },
+    {
+      "promptId": "evilragatharifle-selection-corrected",
+      "id": "sideshow-evilragatharifle",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-f0de56b8-0951-4a38-a889-27ed84712c04.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+      "sha256": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "bytes": 1798892,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        127,
+        6,
+        1495,
+        1018
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        128,
+        7,
+        1494,
+        1017
+      ],
+      "sourceIds": [
+        "glitch-sideshow-evilragatharifle-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Identité Evil Ragatha maintenue ; long tube noir avec manchon terminal cylindrique à épaulement net et bouche annulaire plate, bipied, absence de lunette.",
+      "limits": [
+        "Le plan officiel dirige le canon vers la caméra ; aucun profil complet ne permet de certifier la longueur ni le diamètre exacts du manchon.",
+        "La forme retenue est un tube fin et un manchon épais aux bords droits ; aucun modèle réel d’arme n’est attribué.",
+        "Le slot stance utilise une posture statique de repos, accessoire abaissé ; ce n’est ni une frame de tir ni un cycle animé."
+      ]
+    },
+    {
+      "promptId": "evilragatharifle-stance-clean",
+      "id": "sideshow-evilragatharifle",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-7961a2e7-fffa-45ab-907c-ed940f231215.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+      "sha256": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "bytes": 1834747,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        125,
+        0,
+        1432,
+        1016
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        126,
+        5,
+        1431,
+        1015
+      ],
+      "alphaNote": "Low-opacity fringe reaches top edge (maximum alpha 21 on row 0); opaque body including bow remains inset at y5. Cleaned under-hem haze reviewed on dark and cream composites.",
+      "sourceIds": [
+        "glitch-sideshow-evilragatharifle-20261214-b"
+      ],
+      "reviewStatus": "observed-design-retained",
+      "observedCriteria": "Pose de repos avec accessoire abaissé ; même manchon droit, bouche annulaire, bipied et absence de lunette ; identité maintenue et brume sous ourlet éliminée visuellement par nouvelle génération.",
+      "limits": [
+        "Le plan officiel dirige le canon vers la caméra ; aucun profil complet ne permet de certifier la longueur ni le diamètre exacts du manchon.",
+        "La forme retenue est un tube fin et un manchon épais aux bords droits ; aucun modèle réel d’arme n’est attribué.",
+        "Le slot stance utilise une posture statique de repos, accessoire abaissé ; ce n’est ni une frame de tir ni un cycle animé."
+      ]
+    }
+  ],
+  "revisionNotes": [
+    {
+      "asset": "sideshow-evilragatharifle/selection",
+      "selectedNative": "exec-f0de56b8-0951-4a38-a889-27ed84712c04.png",
+      "result": "Removed added scope and replaced bell-shaped muzzle with straight cylindrical terminal sleeve."
+    },
+    {
+      "asset": "sideshow-evilragatharifle/stance",
+      "replacedNative": "exec-e0a6c864-2937-4a63-adb5-ff41a835a901.png",
+      "replacedSha256": "f26190934f84ba31e6a51f8c38010c37aa7a55fc77f16164b5cc1222f6f843c4",
+      "selectedNative": "exec-7961a2e7-fffa-45ab-907c-ed940f231215.png",
+      "selectedSha256": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "result": "Generator revision removes the visible pale alpha haze beneath the screen-left hem while preserving lowered accessory, silhouette and identity. Slight cloth texture changes remain; no material design regression observed.",
+      "alphaPrecision": "No visible haze in the reviewed dark/cream composites; this is not a claim that every off-silhouette pixel has exactly zero alpha.",
+      "renderingBoundsObservation": {
+        "alpha12Bounds": [
+          125,
+          0,
+          1432,
+          1016
+        ],
+        "alpha128Bounds": [
+          126,
+          5,
+          1431,
+          1015
+        ],
+        "topRowAlphaExtrema": [
+          0,
+          21
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "No global or pixel-exact canonical certification is asserted.",
+    "Poses, camera orientation, composition, off-camera continuity and hidden surfaces remain adapted where references do not establish them.",
+    "Merchandise proves official design cues and naming, not exact animated proportions or episode-specific occurrence.",
+    "The rifle sleeve length and diameter cannot be measured reliably from the foreshortened reference.",
+    "The final rifle stance is a static resting pose with lowered accessory, not a firing animation.",
+    "No complete animation, new combat mechanic, future episode content or finisher is validated by these eleven files."
+  ]
+}
