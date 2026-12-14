@@ -19,8 +19,11 @@ La bible peut suivre les sorties futures ; elle ne leur attribue pas par avance 
 | `sideshow-evilragatha` | Evil Ragatha — Good vs Evil | Correction de l’invitée existante : cheveux bleus, robe/nœud roses et bouton rouge. Ses archives et son apparence par défaut utilisent la même paire revue. |
 | `sideshow-kingerhammerrope` | Kinger — marteau et corde, nom descriptif Encore | Tenue de Kinger d’après le plan de bande-annonce vers 79 s : casque-seau, anse, marteau, corde et gants flottants. Aucun métier ou épisode inédit attribué. |
 | `sideshow-evilragatharifle` | Evil Ragatha — fusil du train, nom descriptif Encore | Seconde tenue de `evilragatha`, d’après le plan vers 43–44 s. Le fusil à bipied reste un accessoire statique ; les techniques du rival sont conservées. |
+| `series-20261214-coachdictatorer` | Evil Kinger, nom officiel de produit ; Coach Dictatorer, présentation Encore | Correction de `evilkinger` et `rivalbaseballkinger` d'après la photo officielle Animiniz : corps lavande, robe/casquette violettes, bordures or, gants pétrole et mains détachées. Aucun nouveau combattant. |
+| `series-20261214-evilorbsman` | Evil Orbsman | Correction de `evilorbsman` et `rivalbaseballpinkgiant` : silhouette rose entièrement composée d'orbes, d'après l'épisode 5. Sa présence dans Sideshow n'est pas revendiquée. |
+| `sideshow-ganglebroom` | Gangle — balai du train, nom descriptif Encore | Nouvelle tenue de `gangle` : masque tragique, rubans et balai rectangulaire gris. Le dessin ne crée pas de mécanique de vol. |
 
-Chacune dispose d’un contrat de **deux dessins statiques indépendants** : portrait de sélection et pose en pied. Les deux lots retiennent cinq apparences de campagne et quatre apparences d’invités, sans nouveau combattant. Les états sans dessin spécifique reprennent la pose statique. Une composition comprenant Gangle ou un cheval ne constitue pas un personnage de simulation supplémentaire, un système tag ou une mécanique de monture. Le fusil, le marteau et la corde ne créent pas de nouvelles règles de combat. Les propriétés de combat et les collisions gardent leur source dans le moteur.
+Chacune dispose d’un contrat de **deux dessins statiques indépendants** : portrait de sélection et pose en pied. Les trois lots retiennent six apparences de campagne et six apparences d’invités, sans nouveau combattant. Les états sans dessin spécifique reprennent la pose statique. Une composition comprenant Gangle ou un cheval ne constitue pas un personnage de simulation supplémentaire, un système tag ou une mécanique de monture. Le fusil, le marteau, la corde et le balai ne créent pas de nouvelles règles de combat. Les propriétés de combat et les collisions gardent leur source dans le moteur.
 
 Les cinq désignations du premier lot ainsi qu’Evil Jax et Evil Ragatha sont publiées par la boutique GLITCH dans la collection [Good vs Evil](https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox) ou dans les produits liés. Les deux noms d’apparences équipées décrivent les accessoires observés dans la bande-annonce. Cette attribution garantit leur provenance documentaire. Elle ne suffit pas à transformer les proportions d’une figurine ou d’une peluche en modèle canonique mesuré de la série.
 
@@ -38,6 +41,7 @@ Le catalogue historique comporte déjà des doubles adverses et des apparences d
 | --- | --- | --- |
 | `sideshowtrain` | [Teaser GLITCH du 9 décembre](https://bsky.app/profile/glitchprod.com/post/3n4b5ogs3fg26) et bande-annonce vers 42 s et 81,25 s | Boiseries, sièges bruns capitonnés, fenêtres et appliques ; une peinture complète adaptée à la caméra de duel. |
 | `sideshowroof` | [Bande-annonce officielle](https://www.youtube.com/watch?v=9LxtGUJ-M2o), vers 46–47 s | Toiture du convoi et paysage de canyons ; une peinture complète dont la largeur jouable et les portions hors champ sont recomposées. |
+| `traincanyon` | [The Train One](https://www.youtube.com/watch?v=HiV4mL3h-eg), autour de 5:45–6:40 | Sol sous le pont métallique, grande arche, diagonales, mesas, ciel chaud et ombres ; la perspective de duel est adaptée. |
 
 La piste de combat utilise les coordonnées du moteur, largeur logique 1280 et sol à y568. Ce choix ne représente pas une mesure du train de la série. L’image complète reste mise à l’échelle de façon uniforme ; les données de cadrage et d’ancrage doivent correspondre à la peinture finalement retenue. Aucun décor existant ne vaut référence du train par simple changement de nom.
 
@@ -51,8 +55,17 @@ La piste de combat utilise les coordonnées du moteur, largeur logique 1280 et s
 
 Les trois nouveaux fichiers sont des peintures complètes de 1 672 × 941 pixels et non des plans de parallaxe séparés. Les planches officielles consultées montrent des vignettes de 320 × 180 pixels : elles permettent de comparer le mobilier et la palette visibles, pas de reconstituer les dimensions ni la géométrie complète. Le cadrage latéral et l’espace dégagé au sol restent des adaptations Encore. Les [sources de la continuation](../art-generation/continuation-20261214-b/sources.json) portent les repères et les empreintes des références effectivement consultées.
 
+## Lieux complémentaires de la continuation C
+
+| Identifiant | Source | Repères et adaptation |
+| --- | --- | --- |
+| `presidentoffice` | Épisode 5, autour de 5:30–6:00 | Bureau brun, murs crème moulurés, fenêtre/rideaux dorés, drapeau à droite, bibliothèque et porte à fronton. Les tableaux ne reçoivent pas de personnages inventés détaillés. |
+| `pillowfort` | Épisode 8, autour de 25:30–25:50 et vue extérieure vers 26:30 | Coussins pastel, ouverture sombre, CRT vert et damier. La voûte et l'ouverture large sont recomposées à partir de vues partielles. |
+
+Ces deux peintures et le canyon sont des scènes complètes, sans couches de parallaxe séparées. La [revue C](../art-generation/continuation-20261214-c/visual-review.md) attribue précisément les traits visibles et les limites de la reconstitution.
+
 ## État et suivi
 
-Le [premier dossier du 14 décembre](../art-generation/sideshow-20261214/README.md) conserve ses douze fichiers natifs et ses résultats datés. La [continuation](../art-generation/continuation-20261214-b/README.md) ajoute onze PNG : quatre paires et trois lieux. Le total courant est de **580 tenues de campagne**, **596 en modes libres** et **32 arènes**, sans nouveau combattant. Les preuves de tests restent séparées de la revue des images. Le [travail restant actualisé](../art-generation/continuation-20261214-b/remaining-work.md) conserve les comparaisons historiques, les peintures narratives encore absentes et les sorties futures de la mini-série.
+Le [premier dossier du 14 décembre](../art-generation/sideshow-20261214/README.md) conserve ses douze fichiers natifs et ses résultats datés. La [continuation](../art-generation/continuation-20261214-b/README.md) ajoute onze PNG : quatre paires et trois lieux. La [continuation C](../art-generation/continuation-20261214-c/README.md) ajoute neuf PNG, soit trois paires et trois décors. Le total courant est de **581 tenues de campagne**, **599 en modes libres** et **35 arènes**, sans nouveau combattant. Les preuves de tests restent séparées de la revue des images. Le [travail restant actualisé](../art-generation/continuation-20261214-c/remaining-work.md) conserve les comparaisons historiques, les peintures narratives encore absentes et les sorties futures de la mini-série.
 
 Le classeur doit ajouter les nouvelles lignes sans déplacer les anciennes, préserver les colonnes de notes et distinguer production, intégration et QA. Une présence dans les sources, une empreinte de fichier et un test moteur sont trois constats différents. La fidélité 1:1 reste un objectif de comparaison explicite ; elle n’est pas déclarée globale à partir de la seule présence des fichiers ou de tests techniques.

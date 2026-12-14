@@ -218,7 +218,9 @@ export function frameGeometry(fighter, frame, idle, pose, facing = 1, heightRati
   const scale = Number.isFinite(maxWidth) && maxWidth > 0
     ? Math.min(heightScale, maxWidth / Math.max(1, frame.bounds.width)) : heightScale;
   // Preserve measured atlas roots; asymmetric intact art can anchor its body.
-  const anchorX = Number.isFinite(fighter.visual?.anchorX) ? limit(fighter.visual.anchorX, 0, 1) : 0.5;
+  const authoredAnchorX = Number.isFinite(frame.visual?.anchorX)
+    ? frame.visual.anchorX : fighter.visual?.anchorX;
+  const anchorX = Number.isFinite(authoredAnchorX) ? limit(authoredAnchorX, 0, 1) : 0.5;
   const anchor = frame.registration?.anchor || { x: frame.bounds.x + frame.bounds.width * anchorX, y: frame.bounds.y + frame.bounds.height };
   const flip = (facing < 0 ? -1 : 1) * (frame.nativeFacing ?? fighter.sprite?.nativeFacing ?? 1);
   // Large static bosses get a smaller rigid tilt, with no shape compression.

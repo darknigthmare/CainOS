@@ -2,12 +2,14 @@
 import { CROSSOVER_STAGES } from './crossover-stages.mjs';
 import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
 import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from './continuation-stages-20261214-c.mjs';
 import { SCENERY_ANCHORS } from './render-stage-scenery.mjs';
 export const AMBIENT_FLOOR = 568;
 export const STAGE_AMBIENCES = Object.freeze({
   ...Object.fromEntries(CROSSOVER_STAGES.map(stage => [stage.id, stage.ambience])),
   ...Object.fromEntries(SIDESHOW_STAGES.map(stage => [stage.id, stage.ambience])),
   ...Object.fromEntries(CONTINUATION_20261214_STAGES.map(stage => [stage.id, stage.ambience])),
+  ...Object.fromEntries(CONTINUATION_20261214_C_STAGES.map(stage => [stage.id, stage.ambience])),
   falseexit: 'Poussière sous les tubes fluorescents',
   undermap: 'Pulsations bleues sous la carte',
   barnoir: 'Lueurs discrètes des enseignes',
@@ -55,10 +57,11 @@ export function stageMotion(stage, frame = 0, reducedMotion = false, painted = f
       const y = 470 - (i * 39 + t * (3 + i % 3)) % 310;
       shapes.push(circle(x, y, 1 + i % 2, 1.4, color, 0.18));
     }
-  } else if (['pomniroom', 'therapyroom', 'caoffice'].includes(id)) {
+  } else if (['pomniroom', 'therapyroom', 'caoffice', 'pillowfort', 'presidentoffice', 'traincanyon'].includes(id)) {
     // As with the train, full paintings suppress these unanchored fallback
     // motes. They do not invent moving architecture or a new parallax layer.
-    const color = { pomniroom: '#f0d7be', therapyroom: '#e3ceb5', caoffice: '#d6e5d7' }[id];
+    const color = { pomniroom: '#f0d7be', therapyroom: '#e3ceb5', caoffice: '#d6e5d7',
+      pillowfort: '#d9c9e6', presidentoffice: '#eee0bd', traincanyon: '#f4d6a5' }[id];
     for (let i = 0; i < 7; i++) shapes.push(circle(100 + i * 177 + wave(.22, i) * 3,
       120 + i * 49 % 320, 1, 1.2, color, .06 + .015 * wave(.28, i)));
   } else if (id === 'sideshowtrain') {

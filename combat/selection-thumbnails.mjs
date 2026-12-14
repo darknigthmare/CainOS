@@ -2,6 +2,7 @@
 // Stable IDs preserve each cell when a later catalogue inserts another fighter.
 import { ART_FILES } from './offline-manifest.mjs';
 import { continuationArchiveIllustrationOverride } from './continuation-base-content-20261214-b.mjs';
+import { continuationCArchiveIllustrationOverride } from './continuation-base-content-20261214-c.mjs';
 const published = new Set(ART_FILES);
 const tileIds = [
   'pomni', 'jax', 'ragatha', 'gangle', 'zooble', 'kinger', 'caine', 'bubble', 'gummigoo', 'loolilalu', 'gloinkqueen',
@@ -21,7 +22,8 @@ let atlas;
 export async function paintRosterThumbnail(canvas, fighterId) {
   // The atlas predates these corrected rivals. Let the ordinary portrait path
   // draw their reviewed native selection instead of the historical atlas cell.
-  if (continuationArchiveIllustrationOverride(fighterId, 'selection', published)) return false;
+  if (continuationCArchiveIllustrationOverride(fighterId, 'selection', published)
+    || continuationArchiveIllustrationOverride(fighterId, 'selection', published)) return false;
   const index = tiles.get(fighterId);
   if (index === undefined) return false;
   if (!atlas) {

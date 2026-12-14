@@ -2,6 +2,7 @@ import { ART_FILES } from './offline-manifest.mjs';
 import { getCostumeNativeFacing } from './costume-resumption-20261120.mjs';
 import { focusArchivePortraitOverride } from './base-sprite-focus-20261127.mjs';
 import { continuationArchiveIllustrationOverride, continuationIllustrationVisual } from './continuation-base-content-20261214-b.mjs';
+import { continuationCArchiveIllustrationOverride, continuationCIllustrationVisual } from './continuation-base-content-20261214-c.mjs';
 
 const published = new Set(ART_FILES);
 const frames = { selection: new Map(), stance: new Map(), poses: new Map() };
@@ -89,7 +90,8 @@ export function loadFighterIllustration(kind, fighter, pose) {
   if (kind === 'poses' && fighter?.sprite?.baseOnly === true) return null;
   // Archive entries use the appearance ID directly. Match actors keep the
   // fighter's simulation ID and carry their chosen appearance in costume.
-  const archiveOverride = continuationArchiveIllustrationOverride(fighter?.costume || fighter?.id, kind, published)
+  const archiveOverride = continuationCArchiveIllustrationOverride(fighter?.costume || fighter?.id, kind, published)
+    || continuationArchiveIllustrationOverride(fighter?.costume || fighter?.id, kind, published)
     || (kind === 'selection' && !fighter?.costume ? focusArchivePortraitOverride(fighter?.id, published) : null);
   const appearanceId = archiveOverride?.appearanceId || fighter?.sprite?.illustrationId || fighter?.costume || fighter?.id;
   if (!appearanceId || typeof Image === 'undefined') return null;
@@ -116,7 +118,8 @@ export function loadFighterIllustration(kind, fighter, pose) {
     const nativeFacing = archiveOverride?.nativeFacing || (fighter.sprite?.baseOnly === true
       ? (fighter.sprite.nativeFacing === -1 ? -1 : 1)
       : getCostumeNativeFacing(appearanceId, kind === 'poses' ? pose : kind));
-    const visual = continuationIllustrationVisual(appearanceId, published);
+    const visual = continuationCIllustrationVisual(appearanceId, published)
+      || continuationIllustrationVisual(appearanceId, published);
     const task = decoders[nextDecoder].then(() => readFrame(path, kind, nativeFacing, visual)).then(frame => {
       if (frame) {
         if (cache.size >= limits[kind].count) cache.delete(cache.keys().next().value);

@@ -9,6 +9,7 @@ import { GAME_VERSION, validateReplay } from '../combat/session.mjs';
 import { ART_FILES } from '../combat/offline-manifest.mjs';
 import { SIDESHOW_BASE_REVIEWS } from '../combat/sideshow-art-reviews-20261214.mjs';
 import { CONTINUATION_20261214_BASE_REVIEWS } from '../combat/continuation-art-reviews-20261214-b.mjs';
+import { CONTINUATION_20261214_C_BASE_REVIEWS } from '../combat/continuation-art-reviews-20261214-c.mjs';
 
 const guests = COMBAT_FIGHTERS.filter(fighter => fighter.guest);
 const published = new Set(ART_FILES);
@@ -114,6 +115,7 @@ test('every published action drawing resolves from a selectable appearance and i
   assert.deepEqual(requested, new Set(actionFiles.map(file => new URL(file, source).href)));
   const reviewedSideshow = Object.values(SIDESHOW_BASE_REVIEWS).filter(review => review.status === 'verified-base-files').length;
   const reviewedContinuation = Object.values(CONTINUATION_20261214_BASE_REVIEWS).filter(review => review.status === 'verified-base-files').length;
-  assert.equal(staticCount, 149 + reviewedSideshow + reviewedContinuation, 'Every reviewed static pair must be selectable without inventing action drawings');
+  const reviewedContinuationC = Object.values(CONTINUATION_20261214_C_BASE_REVIEWS).filter(review => review.status === 'verified-base-files').length;
+  assert.equal(staticCount, 149 + reviewedSideshow + reviewedContinuation + reviewedContinuationC, 'Every reviewed static pair must be selectable without inventing action drawings');
   assert.equal(requested.size, 4555);
 });

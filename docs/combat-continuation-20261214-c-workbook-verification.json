@@ -1,0 +1,2232 @@
+{
+  "schema": "encore-continuation-20261214-c-workbook-export/v1",
+  "asOf": "2026-12-14",
+  "verified": true,
+  "inputWorkbookSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+  "inputTrackerSHA256": "cab0e7b6411893ef8c025c665d175b24cb04286b1594ec0bfedadb65a5b6ed20",
+  "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+  "trackerDataSHA256": "9dccab0f628b4a32bd15632d4dcf1f94bd84a03c8d89f3ac30033e08625aa63e",
+  "packetSHA256": "9d5c704c8cef59c8506ec11ac0957a31d38dea8ddb299ae67977fa2591f9141c",
+  "authoringScriptSHA256": "9f826a431d7ead4ff2f83b74737d80106d97048092b92b329ae5bae870659668",
+  "summaryFormulas": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Combattants'!A6:A69)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Techniques'!A6:A645)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Arènes'!A6:A40)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Atlas'!A6:A189)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4142,\"Costume crossover\")+COUNTIFS('Production'!B6:B4142,\"Tenue Circus\")",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Arrangement d’arène\")",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,B$14)",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,C$14)",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,D$14)",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,E$14)",
+      "=COUNTA('Fonctionnalités'!A6:A112)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Production'!E$6:E$4142,B$14)",
+      "=COUNTIFS('Production'!E$6:E$4142,C$14)",
+      "=COUNTIFS('Production'!E$6:E$4142,D$14)",
+      "=COUNTIFS('Production'!E$6:E$4142,E$14)",
+      "=COUNTA('Production'!A6:A4142)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Scénarios'!H$6:H$413,B$14)",
+      "=COUNTIFS('Scénarios'!H$6:H$413,C$14)",
+      "=COUNTIFS('Scénarios'!H$6:H$413,D$14)",
+      "=COUNTIFS('Scénarios'!H$6:H$413,E$14)",
+      "=COUNTA('Scénarios'!A6:A413)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Atlas'!E$6:E$189,B$14)",
+      "=COUNTIFS('Atlas'!E$6:E$189,C$14)",
+      "=COUNTIFS('Atlas'!E$6:E$189,D$14)",
+      "=COUNTIFS('Atlas'!E$6:E$189,E$14)",
+      "=COUNTA('Atlas'!A6:A189)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4142,\"Tableau d’histoire\")&\" tableaux\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Briefing illustré\")&\" briefings de rencontre\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Arène\",'Production'!D6:D4142,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\""
+    ],
+    [
+      "",
+      "=COUNTIFS('QA'!D6:D2577,B21)",
+      "=COUNTIFS('QA'!D6:D2577,C21)",
+      "=COUNTIFS('QA'!D6:D2577,D21)",
+      "=COUNTIFS('QA'!D6:D2577,E21)",
+      "=COUNTA('QA'!A6:A2577)",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Motif sonore\")&\" motifs sonores synthétiques\""
+    ],
+    [
+      "",
+      "=COUNTIFS('QA'!D6:D2577,\"Partiel\")",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Présentation individuelle\")&\" séquences de présentation\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Animation d’arène\",'Production'!E6:E4142,\"Implémenté\")&\" ambiances visuelles procédurales actives\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Costume\")&\" costumes historiques redessinés\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4142,\"Tenue Circus\")&\" fiches, hors tenues crossover\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Finition visuelle\")&\" présentations de KO\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4142,\"Arène\",'Production'!D6:D4142,\"Ambiance sonore\",'Production'!E6:E4142,\"Implémenté\")&\" ambiances sonores originales\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "allowedChanges": [
+    {
+      "sheet": "Synthèse",
+      "row": 11,
+      "column": 2,
+      "before": 580,
+      "beforeFormula": "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Costume crossover\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")",
+      "after": 581,
+      "afterFormula": "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4142,\"Costume crossover\")+COUNTIFS('Production'!B6:B4142,\"Tenue Circus\")"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 12,
+      "column": 2,
+      "before": 64,
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Arrangement d’arène\")",
+      "after": 64,
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Arrangement d’arène\")"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 2,
+      "before": 2878,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4119,B$14)",
+      "after": 2901,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4142,B$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 3,
+      "before": 1013,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4119,C$14)",
+      "after": 1013,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4142,C$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 4,
+      "before": 54,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4119,D$14)",
+      "after": 54,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4142,D$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 5,
+      "before": 169,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4119,E$14)",
+      "after": 169,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4142,E$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 6,
+      "before": 4114,
+      "beforeFormula": "=COUNTA('Production'!A6:A4119)",
+      "after": 4137,
+      "afterFormula": "=COUNTA('Production'!A6:A4142)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 19,
+      "column": 8,
+      "before": "64 routes et 384 tableaux",
+      "beforeFormula": "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4119,\"Tableau d’histoire\")&\" tableaux\"",
+      "after": "64 routes et 384 tableaux",
+      "afterFormula": "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4142,\"Tableau d’histoire\")&\" tableaux\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 20,
+      "column": 8,
+      "before": "256 briefings de rencontre",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Briefing illustré\")&\" briefings de rencontre\"",
+      "after": "256 briefings de rencontre",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Briefing illustré\")&\" briefings de rencontre\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 21,
+      "column": 8,
+      "before": "32 thèmes musicaux d’arènes",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\"",
+      "after": "35 thèmes musicaux d’arènes",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Arène\",'Production'!D6:D4142,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 8,
+      "before": "26 motifs sonores synthétiques",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Motif sonore\")&\" motifs sonores synthétiques\"",
+      "after": "26 motifs sonores synthétiques",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Motif sonore\")&\" motifs sonores synthétiques\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 23,
+      "column": 8,
+      "before": "320 séquences de présentation",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Présentation individuelle\")&\" séquences de présentation\"",
+      "after": "320 séquences de présentation",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Présentation individuelle\")&\" séquences de présentation\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 24,
+      "column": 8,
+      "before": "14 ambiances visuelles procédurales actives",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Animation d’arène\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances visuelles procédurales actives\"",
+      "after": "14 ambiances visuelles procédurales actives",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Animation d’arène\",'Production'!E6:E4142,\"Implémenté\")&\" ambiances visuelles procédurales actives\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 25,
+      "column": 8,
+      "before": "20 costumes historiques redessinés",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Costume\")&\" costumes historiques redessinés\"",
+      "after": "20 costumes historiques redessinés",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Costume\")&\" costumes historiques redessinés\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 27,
+      "column": 8,
+      "before": "851 fiches, hors tenues crossover",
+      "beforeFormula": "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")&\" fiches, hors tenues crossover\"",
+      "after": "855 fiches, hors tenues crossover",
+      "afterFormula": "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4142,\"Tenue Circus\")&\" fiches, hors tenues crossover\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 31,
+      "column": 8,
+      "before": "192 présentations de KO",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Finition visuelle\")&\" présentations de KO\"",
+      "after": "192 présentations de KO",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Finition visuelle\")&\" présentations de KO\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 32,
+      "column": 8,
+      "before": "32 ambiances sonores originales",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Ambiance sonore\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances sonores originales\"",
+      "after": "35 ambiances sonores originales",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4142,\"Arène\",'Production'!D6:D4142,\"Ambiance sonore\",'Production'!E6:E4142,\"Implémenté\")&\" ambiances sonores originales\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 9,
+      "column": 2,
+      "before": 32,
+      "beforeFormula": "=COUNTA('Arènes'!A6:A37)",
+      "after": 35,
+      "afterFormula": "=COUNTA('Arènes'!A6:A40)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 2,
+      "before": 2528,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2567,B21)",
+      "after": 2536,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2577,B21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 3,
+      "before": 1,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2567,C21)",
+      "after": 2,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2577,C21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 4,
+      "before": 24,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2567,D21)",
+      "after": 24,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2577,D21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 5,
+      "before": 2,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2567,E21)",
+      "after": 2,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2577,E21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 6,
+      "before": 2562,
+      "beforeFormula": "=COUNTA('QA'!A6:A2567)",
+      "after": 2572,
+      "afterFormula": "=COUNTA('QA'!A6:A2577)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 23,
+      "column": 2,
+      "before": 7,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2567,\"Partiel\")",
+      "after": 8,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2577,\"Partiel\")"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 2,
+      "column": 8,
+      "before": "Version 0.7.0 · continuation B · 14 décembre 2026",
+      "beforeFormula": null,
+      "after": "Version 0.7.0 · continuation C · 14 décembre 2026",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 9,
+      "column": 8,
+      "before": "32 arènes : 23 partagées et 9 crossovers",
+      "beforeFormula": null,
+      "after": "35 arènes : 26 hors crossover · 9 crossovers",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 13,
+      "column": 8,
+      "before": "503 tests Node · 2 builds vérifiés, images liées",
+      "beforeFormula": null,
+      "after": "511 tests Node · 2 builds vérifiés, images liées",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 14,
+      "column": 8,
+      "before": "Chromium : 11 contrôles art · 5 contrôles builds",
+      "beforeFormula": null,
+      "after": "Chromium : 11 contrôles art · 6 contrôles builds",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 8,
+      "before": "8 dessins de personnage · 3 nouveaux lieux",
+      "beforeFormula": null,
+      "after": "6 dessins de personnage · 3 nouveaux lieux",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 17,
+      "column": 8,
+      "before": "1 tenue de campagne + 3 tenues pour invités existants",
+      "beforeFormula": null,
+      "after": "1 tenue de campagne + 2 tenues pour invités existants",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 30,
+      "column": 8,
+      "before": "96 familles campagne + 4 invités · bases statiques",
+      "beforeFormula": null,
+      "after": "97 familles campagne + 6 invités · bases statiques",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 34,
+      "column": 8,
+      "before": "32 arènes : 18 peintures complètes · 64 arrangements",
+      "beforeFormula": null,
+      "after": "35 arènes : 21 peintures complètes · 64 arrangements",
+      "afterFormula": null
+    }
+  ],
+  "appended": {
+    "Production": {
+      "key": "production",
+      "before": 4114,
+      "after": 4137,
+      "rows": 23
+    },
+    "Arènes": {
+      "key": "stages",
+      "before": 32,
+      "after": 35,
+      "rows": 3
+    },
+    "QA": {
+      "key": "qa",
+      "before": 2562,
+      "after": 2572,
+      "rows": 10
+    },
+    "Références": {
+      "key": "sources",
+      "before": 233,
+      "after": 241,
+      "rows": 8,
+      "firstRow": 256,
+      "headerRow": 255,
+      "newTable": true,
+      "tableName": "EncoreContinuationSources20261214C",
+      "tableAddress": "A255:E263",
+      "columns": [
+        "ID",
+        "Référence",
+        "Type",
+        "URL ou fichier",
+        "Périmètre"
+      ]
+    }
+  },
+  "appendedControls": {
+    "Production": {
+      "validations": [
+        {
+          "range": "E4120:E4142",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "range": "E4120:E4142",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "E4120:E4142",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "E4120:E4142",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "E4120:E4142",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "E4120:E4142",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "E4120:E4142",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "E4120:E4142",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        }
+      ]
+    },
+    "Arènes": {
+      "validations": [
+        {
+          "range": "C38:C40",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        },
+        {
+          "range": "D38:D40",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        },
+        {
+          "range": "K38:K40",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "range": "C38:C40",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "C38:C40",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "C38:C40",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "C38:C40",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "C38:C40",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "C38:C40",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "C38:C40",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "D38:D40",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "K38:K40",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        }
+      ]
+    },
+    "QA": {
+      "validations": [
+        {
+          "range": "D2568:D2577",
+          "values": [
+            "Réussi",
+            "Échec",
+            "Non exécuté",
+            "À vérifier",
+            "Partiel"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "range": "D2568:D2577",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D2568:D2577",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "D2568:D2577",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "D2568:D2577",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "D2568:D2577",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D2568:D2577",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "D2568:D2577",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        }
+      ]
+    }
+  },
+  "renderRequests": [
+    {
+      "name": "continuation-summary.png",
+      "sheetName": "Synthèse",
+      "range": "A1:H18",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-added.png",
+      "sheetName": "Production",
+      "range": "A4120:F4122",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-detail.png",
+      "sheetName": "Production",
+      "range": "G4120:J4122",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-added.png",
+      "sheetName": "Arènes",
+      "range": "A38:F40",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-geometry.png",
+      "sheetName": "Arènes",
+      "range": "G38:L40",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-sources.png",
+      "sheetName": "Arènes",
+      "range": "M38:P40",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-review.png",
+      "sheetName": "Arènes",
+      "range": "Q38:T40",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-added.png",
+      "sheetName": "QA",
+      "range": "A2568:F2570",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-detail.png",
+      "sheetName": "QA",
+      "range": "G2568:I2570",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "sources-added.png",
+      "sheetName": "Références",
+      "range": "A256:E258",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-guest-fixes.png",
+      "sheetName": "Production",
+      "range": "A4129:F4130",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-guest-fixes-detail.png",
+      "sheetName": "Production",
+      "range": "G4129:J4130",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-orbsman.png",
+      "sheetName": "Production",
+      "range": "A4123:F4125",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-orbsman-detail.png",
+      "sheetName": "Production",
+      "range": "G4123:J4125",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-gangle.png",
+      "sheetName": "Production",
+      "range": "A4126:F4128",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-aliases-sources.png",
+      "sheetName": "QA",
+      "range": "A2571:F2572",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-aliases-sources-detail.png",
+      "sheetName": "QA",
+      "range": "G2571:I2572",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-current.png",
+      "sheetName": "QA",
+      "range": "A2573:F2577",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-current-detail.png",
+      "sheetName": "QA",
+      "range": "G2573:I2577",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "continuation-summary-detail.png",
+      "sheetName": "Synthèse",
+      "range": "A19:H34",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-gangle-detail.png",
+      "sheetName": "Production",
+      "range": "G4126:J4128",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "sources-added-next.png",
+      "sheetName": "Références",
+      "range": "A259:E261",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "sources-added-last.png",
+      "sheetName": "Références",
+      "range": "A262:E263",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-pillowfort.png",
+      "sheetName": "Production",
+      "range": "A4131:F4134",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-pillowfort-detail.png",
+      "sheetName": "Production",
+      "range": "G4131:J4134",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-presidentoffice.png",
+      "sheetName": "Production",
+      "range": "A4135:F4138",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-presidentoffice-detail.png",
+      "sheetName": "Production",
+      "range": "G4135:J4138",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-traincanyon.png",
+      "sheetName": "Production",
+      "range": "A4139:F4142",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-traincanyon-detail.png",
+      "sheetName": "Production",
+      "range": "G4139:J4142",
+      "scale": 1,
+      "format": "png"
+    }
+  ],
+  "authoringMode": "artifact-authored-projection-and-bounded-native-transport",
+  "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+  "nativeTransportScriptSHA256": "5ea64e53e908d9ba0bf5c753e397ba47060440ca2fec07a615f042e8821816ff",
+  "priorAttempt": {
+    "mode": "full-workbook-import",
+    "exitCode": 137,
+    "stage": "before-baseline-imported",
+    "exported": false,
+    "canonicalFilesChanged": false,
+    "log": "full-import-attempt.log",
+    "cause": "Process killed during complete XLSX import under memory pressure; separate from game QA."
+  },
+  "boundedRecovery": {
+    "reason": "Source used range began at row 5; its height was initially treated as the last absolute row. The native guard refused overlap before any final XLSX write.",
+    "repair": "Only saved Artifact projection source block moved from A251:E259 to A255:E263 with Artifact Tool; all 42 formulas recalculated and independently rechecked.",
+    "noHistoricalRowsOverwritten": true
+  },
+  "renderCoverage": "All 23 Production rows, 3 complete 20-column Arènes rows, 10 QA rows, 8 source rows and the entire changed summary, using bounded projection ranges.",
+  "nativePreservation": {
+    "status": "passed",
+    "cellsChecked": 99003,
+    "sheetsChecked": 14,
+    "approvedSummaryChanges": 32,
+    "differences": [],
+    "checked": [
+      "Historical values, IDs, order and user notes",
+      "Existing formulas and effective cell styles",
+      "Dimensions, panes, table columns, filters, validations, conditional formats, margins and theme"
+    ],
+    "calculationSettings": "Automatic except tables; iteration enabled, 100 iterations, 0.001 tolerance. Final workbook.xml preserved byte-for-byte from verified B; Artifact Tool donor receives the skill calculation-only helper."
+  },
+  "existingSheets": [
+    "Synthèse",
+    "Fonctionnalités",
+    "Combattants",
+    "Techniques",
+    "Arènes",
+    "Atlas",
+    "Production",
+    "Scénarios",
+    "Extension PNJ",
+    "QA",
+    "Références",
+    "Guide combat",
+    "Extensions combat",
+    "Fiches extensions"
+  ],
+  "addedSheets": [],
+  "formulas": {
+    "before": 42,
+    "after": 42,
+    "recalculated": true,
+    "errorMatches": 0,
+    "exportReimportChecked": false,
+    "artifactProjectionExportReimportChecked": true,
+    "finalFullWorkbookReimportPerformed": false,
+    "allResultsIndependentlyCheckedFromCompleteTables": true,
+    "desktopExcelOpened": false
+  },
+  "renderRecords": {
+    "continuation-summary.png": {
+      "sha256": "abd754380d0b184567fb9a64cb8e10d1ae4bf3cbae708bc9f1cf1b07676b357a",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Synthèse",
+      "range": "A1:H18",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-added.png": {
+      "sha256": "a862a69d27b3a9172e07e703c0076205c6698c23981330b367dd27b56a74edb4",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4120:F4122",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-detail.png": {
+      "sha256": "c222ac6dbfab035cfe1742e9c20c81e2ce8a95c91e74ee2129d9f714849b893f",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4120:J4122",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "stages-added.png": {
+      "sha256": "93633f90f690e7c649eff10d7c928116a644ce367148c5808b7eefbd6d12bfae",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Arènes",
+      "range": "A38:F40",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "stages-geometry.png": {
+      "sha256": "ded909295486f827013e164d337c30dbfd8c544460af023ed023a7423c6dba66",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Arènes",
+      "range": "G38:L40",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "stages-sources.png": {
+      "sha256": "f48e080d30ddada11b3353fafd8b0bed307676a5ba05b53032a04b417efea03e",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Arènes",
+      "range": "M38:P40",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "stages-review.png": {
+      "sha256": "41c804427f0cf4324add02cdcc0a51d0f3e2eadde852053a0678f98196c4325d",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Arènes",
+      "range": "Q38:T40",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "qa-added.png": {
+      "sha256": "a4619796860f46725795c388b2183a5a4c37f7e0f17b27f6a2c82f8b7e55c0cc",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "QA",
+      "range": "A2568:F2570",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "qa-detail.png": {
+      "sha256": "cb43015b707bfaa529ee2bac6ba34547f5667400c8e4f9e75c088efdef66badf",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "QA",
+      "range": "G2568:I2570",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "sources-added.png": {
+      "sha256": "715ffe0a3f9e7652fbc1ea73d5bcbebabba33ecb18e52afa7d4cce72a5014de5",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Références",
+      "range": "A256:E258",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-guest-fixes.png": {
+      "sha256": "99c3f34ea408ade6b9b60ab5952a3d885a0f1b05f8b6dce05c9026eccbcda41f",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4129:F4130",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-guest-fixes-detail.png": {
+      "sha256": "64d8e5be503d296f4c22bb905ce60f1eaa40c91fb055bec799de8d17b109fae0",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4129:J4130",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-orbsman.png": {
+      "sha256": "882b8967b387e4707a5ad5c4141357c048487384e8291b111fb41faf74882272",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4123:F4125",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-orbsman-detail.png": {
+      "sha256": "bd8d34099ab39bc768a61e542a69371aed5f76efc2d742d6c8ce9b0a1688d130",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4123:J4125",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-gangle.png": {
+      "sha256": "f5543f388e33d3dd9417b039633bf571d442276b0ddb1a1ecc12d9a2f55972da",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4126:F4128",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "qa-aliases-sources.png": {
+      "sha256": "454741d6148c4b6239dde5a7163a9df8abcdf640ed6645c0b6a2af1d3698ff13",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "QA",
+      "range": "A2571:F2572",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "qa-aliases-sources-detail.png": {
+      "sha256": "472243603cff604ac20a5e4c62ea19d63678fb8277632f4bc7443fcded43891f",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "QA",
+      "range": "G2571:I2572",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "qa-current.png": {
+      "sha256": "9098774a4b916b11d2e6cc93f49603238b40869e489e788aab59c26069886ddb",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "QA",
+      "range": "A2573:F2577",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "qa-current-detail.png": {
+      "sha256": "48f18d25ea4be3df2b1e88effac07089a41d168864ba8c171af29a601b71a08a",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "QA",
+      "range": "G2573:I2577",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "continuation-summary-detail.png": {
+      "sha256": "cc1dfda9a9486b7f8a4e3f4088ef20da29cfb7da34cd2101e71b5ca92a440a31",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Synthèse",
+      "range": "A19:H34",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-gangle-detail.png": {
+      "sha256": "5b4e23b4a3b0318f1008ac521ccf556db5578da0bcdb0df1d87ae71ba8ad7426",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4126:J4128",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "sources-added-next.png": {
+      "sha256": "af6c982d0941243c57f7915d966497d6a313e8a8dee22a9ab57113f70a84b8ee",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Références",
+      "range": "A259:E261",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "sources-added-last.png": {
+      "sha256": "2ed67d9722d4ab7c4a4989d38c2019aa5f4efbb04c98f855b73fb45acbc0d825",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Références",
+      "range": "A262:E263",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-pillowfort.png": {
+      "sha256": "33b6b13b9c59ee3963ffb352f3d208b825e8c92d6916fd017475e9e54bf5796a",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4131:F4134",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-pillowfort-detail.png": {
+      "sha256": "77199bea7b8b7f1316fa92639ef0b5d8958d8175bd4a891c202745f05055e9d1",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4131:J4134",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-presidentoffice.png": {
+      "sha256": "d01c99c66c90b510c17ffac41cb5753124a049a8064f8a5d23e252bc51ca85f2",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4135:F4138",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-presidentoffice-detail.png": {
+      "sha256": "a9280986691d3e58c496756d80f0b6af48e203f52cf2a45d9e32f96a3e975609",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4135:J4138",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-traincanyon.png": {
+      "sha256": "28823ada44f24145125e35c609ac70df3d2336b6715f70890289d84dc15d2fca",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "A4139:F4142",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    },
+    "production-traincanyon-detail.png": {
+      "sha256": "347bc660cfaeb3f781f67a743c487208178f17dadcdb4f3069695fe329c2874a",
+      "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+      "sheetName": "Production",
+      "range": "G4139:J4142",
+      "mode": "reimported-artifact-projection",
+      "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+      "scope": "Authored cells, effective styles and all 42 formula values matched to the final native XLSX; this is a bounded projection render, not a full-file reimport render."
+    }
+  },
+  "visualReview": {
+    "status": "passed",
+    "reviewedBy": "asset_gap_audit",
+    "primaryRanges": [
+      "Synthèse A1:H34",
+      "Arènes A38:T40",
+      "QA A2568:I2577"
+    ],
+    "primaryResult": "No clipping, overlap, broken values or formula errors observed. H9 and H14 use final agreed wording. QA statuses distinguish historical visual rejection from current511 Node passes.",
+    "projectionProvenance": "Rendered from reimported Artifact Tool projection; all shown changed cells and effective styles compared to final native XLSX.",
+    "reviewedRenderCount": 29,
+    "allAuthoredRowsCovered": true,
+    "peerReview": {
+      "reviewer": "asset_gap_audit/workbook_visual",
+      "productionImages": 14,
+      "sourceImages": 3,
+      "result": "All 17 requested captures covered; no clipping or overlap; correct identity/source distinctions and stage adaptations.",
+      "minorObservation": "Long identifiers may wrap inside their suffix in column A; no characters lost, retained table widths."
+    },
+    "combinedResult": "All 29 changed-range projections reviewed: 2 summary, 4 stage, 6 QA, 14 Production and 3 sources. No blocking visual issue.",
+    "rootSpotReview": {
+      "views": [
+        "continuation-summary.png",
+        "continuation-summary-detail.png",
+        "qa-current.png",
+        "production-gangle-detail.png"
+      ],
+      "result": "Root independently confirmed correct figures, distinct badge history and readable unclipped text."
+    }
+  },
+  "gameTestsExecutedByWorkbookUpdate": false,
+  "releaseReviewed": false,
+  "limitations": [
+    "Les contrôles du classeur ne remplacent pas les preuves de rendu du jeu.",
+    "Les notes, valeurs et résultats historiques restent datés à leur campagne.",
+    "La fidélité canonique 1:1 et les vues hors champ ne sont pas certifiées par les empreintes des fichiers.",
+    "La tentative initiale d’importation complète a été interrompue (code 137) avant écriture. Aucun contrôle de QA jeu n’en découle.",
+    "La relecture et les rendus Artifact Tool portent sur une projection bornée contenant tous les ajouts et toutes les dépendances des 42 formules. Le fichier final a subi une comparaison native exhaustive, mais aucune réimportation intégrale finale ni ouverture Excel de bureau."
+  ],
+  "nativeTransport": {
+    "schema": "encore-continuation-c-native-transport/v1",
+    "status": "passed",
+    "baselineSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+    "artifactProjectionSHA256": "8433fb29dd2ddbd5558d7b7b4795fff19e86c858ee0e859f16f6a05182a96267",
+    "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af",
+    "artifactToFinalCellsCompared": 475,
+    "formulaDependencyCellsCompared": 24306,
+    "formulasTransported": 42,
+    "sheetCount": 14,
+    "byteIdenticalMembers": [
+      "xl/workbook.xml",
+      "xl/styles.xml",
+      "xl/theme/theme1.xml",
+      "xl/sharedStrings.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/tables/table1.xml",
+      "xl/worksheets/sheet3.xml",
+      "xl/tables/table2.xml",
+      "xl/worksheets/sheet4.xml",
+      "xl/tables/table3.xml",
+      "xl/worksheets/sheet6.xml",
+      "xl/tables/table5.xml",
+      "xl/worksheets/sheet8.xml",
+      "xl/tables/table7.xml",
+      "xl/worksheets/sheet9.xml",
+      "xl/tables/table8.xml",
+      "xl/tables/table10.xml",
+      "xl/tables/table11.xml",
+      "xl/tables/table12.xml",
+      "xl/worksheets/sheet12.xml",
+      "xl/tables/table13.xml",
+      "xl/worksheets/sheet13.xml",
+      "xl/tables/table14.xml",
+      "xl/worksheets/sheet14.xml",
+      "xl/tables/table15.xml",
+      "_rels/.rels",
+      "xl/_rels/workbook.xml.rels",
+      "xl/worksheets/_rels/sheet10.xml.rels",
+      "xl/worksheets/_rels/sheet12.xml.rels",
+      "xl/worksheets/_rels/sheet13.xml.rels",
+      "xl/worksheets/_rels/sheet14.xml.rels",
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet3.xml.rels",
+      "xl/worksheets/_rels/sheet4.xml.rels",
+      "xl/worksheets/_rels/sheet5.xml.rels",
+      "xl/worksheets/_rels/sheet6.xml.rels",
+      "xl/worksheets/_rels/sheet7.xml.rels",
+      "xl/worksheets/_rels/sheet8.xml.rels",
+      "xl/worksheets/_rels/sheet9.xml.rels"
+    ],
+    "changedExistingMembers": [
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet5.xml",
+      "xl/tables/table4.xml",
+      "xl/worksheets/sheet7.xml",
+      "xl/tables/table6.xml",
+      "xl/worksheets/sheet10.xml",
+      "xl/tables/table9.xml",
+      "xl/worksheets/sheet11.xml",
+      "xl/worksheets/_rels/sheet11.xml.rels",
+      "[Content_Types].xml"
+    ],
+    "addedMembers": [
+      "xl/tables/table16.xml"
+    ],
+    "transportedAddresses": {
+      "Synthèse": [
+        "B10",
+        "B11",
+        "B12",
+        "B15",
+        "B16",
+        "B17",
+        "B18",
+        "B22",
+        "B23",
+        "B7",
+        "B8",
+        "B9",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C22",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D22",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E22",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F22",
+        "H13",
+        "H14",
+        "H16",
+        "H17",
+        "H19",
+        "H2",
+        "H20",
+        "H21",
+        "H22",
+        "H23",
+        "H24",
+        "H25",
+        "H27",
+        "H30",
+        "H31",
+        "H32",
+        "H34",
+        "H9"
+      ],
+      "Production": [
+        "A4120",
+        "B4120",
+        "C4120",
+        "D4120",
+        "E4120",
+        "F4120",
+        "G4120",
+        "H4120",
+        "I4120",
+        "J4120",
+        "A4121",
+        "B4121",
+        "C4121",
+        "D4121",
+        "E4121",
+        "F4121",
+        "G4121",
+        "H4121",
+        "I4121",
+        "J4121",
+        "A4122",
+        "B4122",
+        "C4122",
+        "D4122",
+        "E4122",
+        "F4122",
+        "G4122",
+        "H4122",
+        "I4122",
+        "J4122",
+        "A4123",
+        "B4123",
+        "C4123",
+        "D4123",
+        "E4123",
+        "F4123",
+        "G4123",
+        "H4123",
+        "I4123",
+        "J4123",
+        "A4124",
+        "B4124",
+        "C4124",
+        "D4124",
+        "E4124",
+        "F4124",
+        "G4124",
+        "H4124",
+        "I4124",
+        "J4124",
+        "A4125",
+        "B4125",
+        "C4125",
+        "D4125",
+        "E4125",
+        "F4125",
+        "G4125",
+        "H4125",
+        "I4125",
+        "J4125",
+        "A4126",
+        "B4126",
+        "C4126",
+        "D4126",
+        "E4126",
+        "F4126",
+        "G4126",
+        "H4126",
+        "I4126",
+        "J4126",
+        "A4127",
+        "B4127",
+        "C4127",
+        "D4127",
+        "E4127",
+        "F4127",
+        "G4127",
+        "H4127",
+        "I4127",
+        "J4127",
+        "A4128",
+        "B4128",
+        "C4128",
+        "D4128",
+        "E4128",
+        "F4128",
+        "G4128",
+        "H4128",
+        "I4128",
+        "J4128",
+        "A4129",
+        "B4129",
+        "C4129",
+        "D4129",
+        "E4129",
+        "F4129",
+        "G4129",
+        "H4129",
+        "I4129",
+        "J4129",
+        "A4130",
+        "B4130",
+        "C4130",
+        "D4130",
+        "E4130",
+        "F4130",
+        "G4130",
+        "H4130",
+        "I4130",
+        "J4130",
+        "A4131",
+        "B4131",
+        "C4131",
+        "D4131",
+        "E4131",
+        "F4131",
+        "G4131",
+        "H4131",
+        "I4131",
+        "J4131",
+        "A4132",
+        "B4132",
+        "C4132",
+        "D4132",
+        "E4132",
+        "F4132",
+        "G4132",
+        "H4132",
+        "I4132",
+        "J4132",
+        "A4133",
+        "B4133",
+        "C4133",
+        "D4133",
+        "E4133",
+        "F4133",
+        "G4133",
+        "H4133",
+        "I4133",
+        "J4133",
+        "A4134",
+        "B4134",
+        "C4134",
+        "D4134",
+        "E4134",
+        "F4134",
+        "G4134",
+        "H4134",
+        "I4134",
+        "J4134",
+        "A4135",
+        "B4135",
+        "C4135",
+        "D4135",
+        "E4135",
+        "F4135",
+        "G4135",
+        "H4135",
+        "I4135",
+        "J4135",
+        "A4136",
+        "B4136",
+        "C4136",
+        "D4136",
+        "E4136",
+        "F4136",
+        "G4136",
+        "H4136",
+        "I4136",
+        "J4136",
+        "A4137",
+        "B4137",
+        "C4137",
+        "D4137",
+        "E4137",
+        "F4137",
+        "G4137",
+        "H4137",
+        "I4137",
+        "J4137",
+        "A4138",
+        "B4138",
+        "C4138",
+        "D4138",
+        "E4138",
+        "F4138",
+        "G4138",
+        "H4138",
+        "I4138",
+        "J4138",
+        "A4139",
+        "B4139",
+        "C4139",
+        "D4139",
+        "E4139",
+        "F4139",
+        "G4139",
+        "H4139",
+        "I4139",
+        "J4139",
+        "A4140",
+        "B4140",
+        "C4140",
+        "D4140",
+        "E4140",
+        "F4140",
+        "G4140",
+        "H4140",
+        "I4140",
+        "J4140",
+        "A4141",
+        "B4141",
+        "C4141",
+        "D4141",
+        "E4141",
+        "F4141",
+        "G4141",
+        "H4141",
+        "I4141",
+        "J4141",
+        "A4142",
+        "B4142",
+        "C4142",
+        "D4142",
+        "E4142",
+        "F4142",
+        "G4142",
+        "H4142",
+        "I4142",
+        "J4142"
+      ],
+      "Arènes": [
+        "A38",
+        "B38",
+        "C38",
+        "D38",
+        "E38",
+        "F38",
+        "G38",
+        "H38",
+        "I38",
+        "J38",
+        "K38",
+        "L38",
+        "M38",
+        "N38",
+        "O38",
+        "P38",
+        "Q38",
+        "R38",
+        "S38",
+        "T38",
+        "A39",
+        "B39",
+        "C39",
+        "D39",
+        "E39",
+        "F39",
+        "G39",
+        "H39",
+        "I39",
+        "J39",
+        "K39",
+        "L39",
+        "M39",
+        "N39",
+        "O39",
+        "P39",
+        "Q39",
+        "R39",
+        "S39",
+        "T39",
+        "A40",
+        "B40",
+        "C40",
+        "D40",
+        "E40",
+        "F40",
+        "G40",
+        "H40",
+        "I40",
+        "J40",
+        "K40",
+        "L40",
+        "M40",
+        "N40",
+        "O40",
+        "P40",
+        "Q40",
+        "R40",
+        "S40",
+        "T40"
+      ],
+      "QA": [
+        "A2568",
+        "B2568",
+        "C2568",
+        "D2568",
+        "E2568",
+        "F2568",
+        "G2568",
+        "H2568",
+        "I2568",
+        "A2569",
+        "B2569",
+        "C2569",
+        "D2569",
+        "E2569",
+        "F2569",
+        "G2569",
+        "H2569",
+        "I2569",
+        "A2570",
+        "B2570",
+        "C2570",
+        "D2570",
+        "E2570",
+        "F2570",
+        "G2570",
+        "H2570",
+        "I2570",
+        "A2571",
+        "B2571",
+        "C2571",
+        "D2571",
+        "E2571",
+        "F2571",
+        "G2571",
+        "H2571",
+        "I2571",
+        "A2572",
+        "B2572",
+        "C2572",
+        "D2572",
+        "E2572",
+        "F2572",
+        "G2572",
+        "H2572",
+        "I2572",
+        "A2573",
+        "B2573",
+        "C2573",
+        "D2573",
+        "E2573",
+        "F2573",
+        "G2573",
+        "H2573",
+        "I2573",
+        "A2574",
+        "B2574",
+        "C2574",
+        "D2574",
+        "E2574",
+        "F2574",
+        "G2574",
+        "H2574",
+        "I2574",
+        "A2575",
+        "B2575",
+        "C2575",
+        "D2575",
+        "E2575",
+        "F2575",
+        "G2575",
+        "H2575",
+        "I2575",
+        "A2576",
+        "B2576",
+        "C2576",
+        "D2576",
+        "E2576",
+        "F2576",
+        "G2576",
+        "H2576",
+        "I2576",
+        "A2577",
+        "B2577",
+        "C2577",
+        "D2577",
+        "E2577",
+        "F2577",
+        "G2577",
+        "H2577",
+        "I2577"
+      ],
+      "Références": [
+        "A255",
+        "B255",
+        "C255",
+        "D255",
+        "E255",
+        "A256",
+        "B256",
+        "C256",
+        "D256",
+        "E256",
+        "A257",
+        "B257",
+        "C257",
+        "D257",
+        "E257",
+        "A258",
+        "B258",
+        "C258",
+        "D258",
+        "E258",
+        "A259",
+        "B259",
+        "C259",
+        "D259",
+        "E259",
+        "A260",
+        "B260",
+        "C260",
+        "D260",
+        "E260",
+        "A261",
+        "B261",
+        "C261",
+        "D261",
+        "E261",
+        "A262",
+        "B262",
+        "C262",
+        "D262",
+        "E262",
+        "A263",
+        "B263",
+        "C263",
+        "D263",
+        "E263"
+      ]
+    },
+    "authoring": "All cell values, formulas, styles, new controls and new source table authored/exported by Artifact Tool. Standard-library XML only transports those exports and extends native structures; no historical sheets rebuilt.",
+    "finalFullReimportPerformed": false
+  },
+  "worksheetSchemaChecks": {
+    "status": "passed",
+    "worksheetPartsChecked": 14,
+    "worksheetOrderAndErrorCacheChecksPassed": true,
+    "command": "CODEX_PRIMARY_RUNTIME_PYTHON /home/agent/.codex/skills/builtins/spreadsheets/container_tools/check_worksheet_order.py DIGITAL_CIRCUS_COMBAT_TRACKER.xlsx",
+    "output": "Worksheet order and error-cache checks passed (14 worksheet parts checked).",
+    "workbookSHA256": "64317803d08859098054a8405fd521268f9de846dc484b510649b9fb0b7e08af"
+  },
+  "publicationMechanism": "Existing workbook-publication.mjs: all files staged and originals backed up before replacement; atomic rename per file, rollback on caught replacement failure. The group is not a power-loss transaction."
+}

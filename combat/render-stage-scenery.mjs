@@ -318,6 +318,9 @@ const painters = Object.freeze({
   pomniroom: ctx => unavailableSideshowScene(ctx, 'La chambre de Pomni', '#38253a'),
   therapyroom: ctx => unavailableSideshowScene(ctx, 'L’espace de thérapie', '#382d25'),
   caoffice: ctx => unavailableSideshowScene(ctx, 'Le bureau C&A', '#343a38'),
+  pillowfort: ctx => unavailableSideshowScene(ctx, 'Le fort de coussins', '#272636'),
+  presidentoffice: ctx => unavailableSideshowScene(ctx, 'Le bureau présidentiel', '#493e31'),
+  traincanyon: ctx => unavailableSideshowScene(ctx, 'Le canyon du train', '#614738'),
 });
 
 /** Return false for scenes still rendered by their existing, scoped drawing. */

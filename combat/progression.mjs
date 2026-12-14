@@ -2,7 +2,8 @@ import { FIGHTERS, STAGES, DEDICATED_STAGES, COSTUMES } from './data.mjs';
 import { getStoryRoute } from './stories.mjs';
 import { getTournamentRival } from './tournament-lore.mjs';
 import { PRE_ABSTRACTION_FIGHTER_IDS, PRE_ABSTRACTION_STAGE_IDS,
-  PRE_SIDESHOW_FIGHTER_IDS, PRE_SIDESHOW_STAGE_IDS, INITIAL_SIDESHOW_STAGE_IDS } from './catalog-history.mjs';
+  PRE_SIDESHOW_FIGHTER_IDS, PRE_SIDESHOW_STAGE_IDS, INITIAL_SIDESHOW_STAGE_IDS,
+  CONTINUATION_20261214_B_STAGE_IDS } from './catalog-history.mjs';
 
 /**
  * JSON checkpoints for Encore's multi-encounter programmes. A checkpoint is
@@ -330,6 +331,13 @@ export function validateProgram(value, roster = FIGHTERS, stages = STAGES, varia
       || !Array.isArray(value.results) || value.results.length > 10) fail('Le point de reprise est corrompu.');
   const contexts = [{ roster, stages, legacyTournament: false }];
   if (roster === FIGHTERS && stages === STAGES) {
+    // The 32-stage release includes the rooms from continuation B. Keep its
+    // seeded programmes and retry context after the next scene additions.
+    contexts.push({
+      roster: PRE_SIDESHOW_FIGHTER_IDS.map(id => FIGHTERS.find(fighter => fighter.id === id)),
+      stages: CONTINUATION_20261214_B_STAGE_IDS.map(id => STAGES.find(stage => stage.id === id)),
+      legacyTournament: false,
+    });
     // The first train lot published 29 stages. Keep those seeded programmes
     // valid after the room continuation, including an initial train arena.
     contexts.push({

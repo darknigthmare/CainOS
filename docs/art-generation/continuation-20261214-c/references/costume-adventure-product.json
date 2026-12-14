@@ -1,0 +1,375 @@
+{
+  "id": 14693105762669,
+  "title": "Digital Circus Animiniz: Costume Adventure Series Blindbox",
+  "handle": "digital-circus-animiniz-costume-adventure-series",
+  "description": "<p>Introducing the Costume Adventure Series! Because nothing says \u201cplot development\u201d like emotional collapse in themed outfits.</p>\n<p>Wow, stocks are <span style=\"text-decoration: underline;\">almost sold out!</span> Don't miss your chance to get a Maid Jax, President Pomni, Anime Gangle, or any other one of these adorable appetizers* before they're gone FOREVER!</p>\n<p><strong>How it works:</strong><br>Each <span style=\"text-decoration: underline;\">single box</span> contains a figure of a random character, with a chance of finding the rare character.<br>The <span style=\"text-decoration: underline;\">set pack</span> contains 8 boxes with no double-ups and a guaranteed rare figure if bought online (it randomly replaces one of the others).</p>\n<p>Find them all and build your very own scenes with them!</p>\n<p><strong>Featuring:<br></strong></p>\n<ul>\n<li>President Pomni</li>\n<li>Maid Jax</li>\n<li>Intermission Caine</li>\n<li>Spudsy Ragatha</li>\n<li>Evil Kinger</li>\n<li>Anime Gangle</li>\n<li>Noir Zooble</li>\n<li>Kaufmo</li>\n<li>Rare Character \u00a0<img src=\"https://a.slack-edge.com/production-standard-emoji-assets/14.0/google-large/1f440.png\" aria-label=\"eyes emoji\" alt=\":eyes:\" class=\"c-emoji c-emoji__large\" data-qa=\"emoji\" data-stringify-type=\"emoji\" data-stringify-emoji=\":eyes:\" data-sk=\"tooltip_parent\">\n</li>\n</ul>\n<p>Designed by:<br><span>Gijs Van Kooten @revvels</span><br>Tom Keijer<br>Jurre de Groot<br><br>Character designs by:<br>Bellamy Luna Brooks and Kevin Temmer</p>\n<h6>*do not eat the animiniz. Or if you do, don't blame us.</h6>",
+  "published_at": "2025-11-04T13:12:52+11:00",
+  "created_at": "2025-06-11T16:49:29+10:00",
+  "vendor": "Digital Circus",
+  "type": "Animiniz",
+  "tags": [
+    "Animiniz",
+    "Caine",
+    "DC Episode 5",
+    "Digital Circus",
+    "Gangle",
+    "Jax",
+    "Jeffery",
+    "kaufmo",
+    "Kinger",
+    "Pomni",
+    "Ragatha",
+    "Zooble"
+  ],
+  "price": 1500,
+  "price_min": 1500,
+  "price_max": 12000,
+  "available": false,
+  "price_varies": true,
+  "compare_at_price": null,
+  "compare_at_price_min": 0,
+  "compare_at_price_max": 0,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 52000287752557,
+      "title": "Single Box",
+      "option1": "Single Box",
+      "option2": null,
+      "option3": null,
+      "sku": "AZ-MINI-0030-00",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 53844314620269,
+        "product_id": 14693105762669,
+        "position": 3,
+        "created_at": "2025-06-16T20:06:26+10:00",
+        "updated_at": "2025-11-06T11:01:12+11:00",
+        "alt": null,
+        "width": 2000,
+        "height": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/77.png?v=1762387272",
+        "variant_ids": [
+          52000287752557
+        ]
+      },
+      "available": false,
+      "name": "Digital Circus Animiniz: Costume Adventure Series Blindbox - Single Box",
+      "public_title": "Single Box",
+      "options": [
+        "Single Box"
+      ],
+      "price": 1500,
+      "weight": 150,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": null,
+        "id": 51924632338797,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/77.png?v=1762387272"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 52000287785325,
+      "title": "Set Box",
+      "option1": "Set Box",
+      "option2": null,
+      "option3": null,
+      "sku": "AZ-SERS-0003-00",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": false,
+      "name": "Digital Circus Animiniz: Costume Adventure Series Blindbox - Set Box",
+      "public_title": "Set Box",
+      "options": [
+        "Set Box"
+      ],
+      "price": 12000,
+      "weight": 750,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_aeb1dcaf-f650-4f3d-b1b5-47c9d180324e.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_4b4203ca-b59d-488f-b94b-31beffa49825.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/77.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/78.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/83.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/82.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/81.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/85.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/80.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/87.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/86.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/79.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/84.png?v=1762387272",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/product-image-animiniz.png?v=1762387272"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_aeb1dcaf-f650-4f3d-b1b5-47c9d180324e.png?v=1762387272",
+  "options": [
+    {
+      "name": "Pack Size",
+      "position": 1,
+      "values": [
+        "Single Box",
+        "Set Box"
+      ]
+    }
+  ],
+  "url": "/products/digital-circus-animiniz-costume-adventure-series",
+  "media": [
+    {
+      "alt": null,
+      "id": 52510929715565,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_aeb1dcaf-f650-4f3d-b1b5-47c9d180324e.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_aeb1dcaf-f650-4f3d-b1b5-47c9d180324e.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 52485551685997,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1200,
+        "width": 1200,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_4b4203ca-b59d-488f-b94b-31beffa49825.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1200,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_4b4203ca-b59d-488f-b94b-31beffa49825.png?v=1762387272",
+      "width": 1200
+    },
+    {
+      "alt": null,
+      "id": 51924632338797,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/77.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/77.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632371565,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/78.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/78.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632535405,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/83.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/83.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632502637,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/82.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/82.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632469869,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/81.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/81.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632600941,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/85.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/85.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632437101,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/80.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/80.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632666477,
+      "position": 10,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/87.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/87.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632633709,
+      "position": 11,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/86.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/86.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632404333,
+      "position": 12,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/79.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/79.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 51924632568173,
+      "position": 13,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/84.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/84.png?v=1762387272",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 52450694267245,
+      "position": 14,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1200,
+        "width": 1200,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/product-image-animiniz.png?v=1762387272"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1200,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/product-image-animiniz.png?v=1762387272",
+      "width": 1200
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

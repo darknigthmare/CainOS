@@ -27,3 +27,8 @@ export const INITIAL_SIDESHOW_STAGE_IDS = Object.freeze([
   ...PRE_SIDESHOW_STAGE_IDS, 'sideshowtrain', 'sideshowroof',
 ]);
 
+/** The complete 32-stage release before the next three scene additions. */
+export const CONTINUATION_20261214_B_STAGE_IDS = Object.freeze([
+  ...INITIAL_SIDESHOW_STAGE_IDS, 'pomniroom', 'therapyroom', 'caoffice',
+]);
+

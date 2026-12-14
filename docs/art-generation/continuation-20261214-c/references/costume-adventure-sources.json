@@ -1,0 +1,44 @@
+[
+  {
+    "index": 0,
+    "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-0.png",
+    "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_aeb1dcaf-f650-4f3d-b1b5-47c9d180324e.png?v=1762387272",
+    "bytes": 4104719,
+    "sha256": "d1175a40a2a231f73f24207c2c8d78e61750b76b93d7aa24d5d1ad3f434287ac"
+  },
+  {
+    "index": 1,
+    "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-1.png",
+    "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/digital-circus-animiniz-costume-adventure-series-2_4b4203ca-b59d-488f-b94b-31beffa49825.png?v=1762387272",
+    "bytes": 350589,
+    "sha256": "ae442ca6f9737c3910ed763ac32216aebc88a53207f309b8fb1fb0bea7dbef9c"
+  },
+  {
+    "index": 4,
+    "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-4.png",
+    "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/83.png?v=1762387272",
+    "bytes": 232118,
+    "sha256": "16d23fe773d0f9456a217f3564e82d6ff05f7ccab0cc610c710ae7e54808e185"
+  },
+  {
+    "index": 5,
+    "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-5.png",
+    "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/82.png?v=1762387272",
+    "bytes": 217795,
+    "sha256": "e7e338a6f6251699678388349e13c640ed588ebb0f250ff7fc07a541e6264707"
+  },
+  {
+    "index": 6,
+    "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-6.png",
+    "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/81.png?v=1762387272",
+    "bytes": 221531,
+    "sha256": "6c3a4635c8bf651f9554c916f56672f2948bea41fffff621c3e0ce6d8c5607be"
+  },
+  {
+    "index": 8,
+    "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-8.png",
+    "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/80.png?v=1762387272",
+    "bytes": 211051,
+    "sha256": "6733da8f98097a8a8dafc26642f0fc129d62548fc5452e4b4f8310704c95eb09"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "workbookSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+  "views": [
+    "baseline-summary.png",
+    "baseline-production.png",
+    "baseline-stages.png"
+  ],
+  "mode": "verified-prior-views-bound-to-current-workbook-with-explicit-render-provenance",
+  "canonicalReviewSHA256": "5a1450053f5c73bfc3c132e57fe33662d8ca900a207cfbbef929eb022fe85b03",
+  "sourceReview": "docs/combat-continuation-20261214-b-workbook-verification.json",
+  "sourceReviewSHA256": "0514c0bfdff06d18c88cb986eef60d01eb37892c90abe1896c5e98d51a7c3d3b",
+  "records": [
+    {
+      "name": "baseline-summary.png",
+      "source": "docs/verification/continuation-workbook-20261214-b/continuation-summary.png",
+      "sha256": "f1e43cd86e2d8eacdfd1a98647d3bb175ee36e6afb3f5d0dd3afeb85b123d504",
+      "workbookSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+      "sheetName": "Synthèse",
+      "range": "A1:H18",
+      "method": "Artifact Tool rendering of a small native cached-value/style projection; not a full-workbook reimport."
+    },
+    {
+      "name": "baseline-production.png",
+      "source": "docs/verification/continuation-workbook-20261214-b/production-guest-fixes.png",
+      "sha256": "d79e034d86eea64dcb45093d08d10914911d3debb9463fff284ca842ac592757",
+      "workbookSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+      "sheetName": "Production",
+      "range": "A4105:F4107",
+      "reusedFromWorkbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "reuseProof": "docs/verification/continuation-workbook-20261214-b/summary-label-revision.json",
+      "renderedAgain": false
+    },
+    {
+      "name": "baseline-stages.png",
+      "source": "docs/verification/continuation-workbook-20261214-b/stages-added.png",
+      "sha256": "00847cb12f05b9d6e8307f6f20e280c4619c9a98058d4d334add0efb472facc4",
+      "workbookSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+      "sheetName": "Arènes",
+      "range": "A35:F37",
+      "reusedFromWorkbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "reuseProof": "docs/verification/continuation-workbook-20261214-b/summary-label-revision.json",
+      "renderedAgain": false
+    }
+  ]
+}

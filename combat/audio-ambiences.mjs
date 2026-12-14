@@ -5,6 +5,7 @@
  */
 import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
 import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from './continuation-stages-20261214-c.mjs';
 const freeze = value => {
   if (value && typeof value === 'object') {
     Object.values(value).forEach(freeze);
@@ -41,6 +42,18 @@ const continuationAmbiences = {
   ]),
   caoffice: ambience('caoffice', 'Ventilateurs des terminaux', 'Ronflement électrique faible et ventilation des postes ; création sonore Encore.', 9.9, [
     tone(120, 121, 2.0, 0, 'sine', .008), air(510, 420, 2.6, 2.4, 'lowpass', .011), tone(182, 180, .8, 6.7, 'sine', .005),
+  ]),
+};
+const continuationCAmbiences = {
+  pillowfort: ambience('pillowfort', 'Un refuge de tissu', 'Souffle amorti par les coussins et faible ronflement synthétique du terminal ; création sonore Encore.', 11.9, [
+    air(240, 190, 2.8, 0, 'lowpass', .007), tone(120, 122, 1.8, 5.3, 'sine', .005),
+  ]),
+  presidentoffice: ambience('presidentoffice', 'Parquet et rideaux', 'Air feutré et léger craquement du bois ; création sonore Encore, sans voix ni enregistrement de l’épisode.', 10.9, [
+    air(350, 290, 2.4, 0, 'lowpass', .008), tone(168, 93, .26, 4.9, 'triangle', .006),
+  ]),
+  traincanyon: ambience('traincanyon', 'Brise sous la charpente', 'Deux passages de vent sec et une résonance métallique lointaine ; création sonore Encore.', 9.6, [
+    air(780, 1350, 2.0, 0, 'bandpass', .014, .5), tone(143, 101, .32, 3.2, 'triangle', .006),
+    air(1210, 690, 1.8, 5.9, 'bandpass', .011, .5),
   ]),
 };
 export const AUDIO_AMBIENCES = freeze({
@@ -127,5 +140,6 @@ export const AUDIO_AMBIENCES = freeze({
   ]),
   ...Object.fromEntries(SIDESHOW_STAGES.map(({ id }) => [id, sideshowAmbiences[id]])),
   ...Object.fromEntries(CONTINUATION_20261214_STAGES.map(({ id }) => [id, continuationAmbiences[id]])),
+  ...Object.fromEntries(CONTINUATION_20261214_C_STAGES.map(({ id }) => [id, continuationCAmbiences[id]])),
 });
 export const AMBIENCE_STAGE_IDS = Object.freeze(Object.keys(AUDIO_AMBIENCES));
