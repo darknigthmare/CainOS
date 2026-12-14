@@ -1,57 +1,61 @@
 {
   "version": "0.7.0",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-14",
   "counts": {
     "fighters": 64,
     "moves": 640,
-    "stages": 27,
+    "stages": 29,
     "modes": 9,
     "atlas": 184,
-    "variants": 575,
+    "variants": 579,
     "archiveOnly": 68,
     "storyRoutes": 64,
     "storyChapters": 256,
     "storyPanels": 384,
     "storyBriefings": 256,
-    "musicThemes": 27,
+    "musicThemes": 29,
     "soundEffects": 26,
-    "offlineImages": 6315,
-    "offlineBytes": 3658844724,
+    "offlineImages": 6327,
+    "offlineBytes": 3678241666,
     "features": 107,
-    "production": 4064,
+    "production": 4087,
     "scenarios": 408,
-    "qa": 2544,
+    "qa": 2552,
     "presentationSequences": 320,
     "animatedStages": 14,
-    "rebuiltStages": 13,
+    "rebuiltStages": 15,
     "refinedCostumes": 20,
     "costumeReplacementSheets": 5,
     "finishers": 192,
-    "audioAmbiences": 27,
+    "audioAmbiences": 29,
     "archiveVariants": 52,
     "dedicatedStages": 64,
     "friendships": 64,
-    "costumeAdditions": 58,
+    "costumeAdditions": 62,
     "pendingCostumeAdditions": 0,
     "pendingCostumeArtFiles": 0,
     "crossovers": 465,
-    "baseOnlyCostumes": 91,
-    "baseOnlyOfficialCostumes": 13,
+    "baseOnlyCostumes": 95,
+    "baseOnlyOfficialCostumes": 17,
     "baseOnlyCrossoverCostumes": 78,
-    "sharedStages": 18,
+    "sharedStages": 20,
     "crossoverStages": 9,
-    "totalStages": 27,
+    "totalStages": 29,
     "projectileMotifs": 33,
     "campaignIllustrationFiles": 160,
     "illustratedStoryPanels": 104,
-    "composedStoryPanels": 280
+    "composedStoryPanels": 280,
+    "baseOnlyGuestCostumes": 1,
+    "baseOnlyFamiliesAcrossModes": 96,
+    "combatFighters": 110,
+    "combatVariants": 592
   },
   "qaSummary": {
-    "Réussi": 2514,
+    "Réussi": 2520,
     "Échec": 0,
     "Non exécuté": 24,
     "À vérifier": 2,
-    "Partiel": 4
+    "Partiel": 6
   },
   "features": [
     [
@@ -19621,6 +19625,50 @@
       "Composition originale pour les abstractions : parallaxe, piste à y568, pulsations discrètes et ambiance sonore créées pour Encore.",
       "Création originale Encore",
       "Ce seuil est un lieu de fan-game inventé. Aucun plan officiel, aucune géographie canonique ni dimension mesurée n’est revendiqué.",
+      ""
+    ],
+    [
+      "sideshowtrain",
+      "Sideshow · Le wagon des passagers",
+      "Implémenté",
+      "Implémenté",
+      "sideshowtrain",
+      1280,
+      568,
+      65,
+      1215,
+      "Aucune collision de décor",
+      "Prévu",
+      "sideshow-ep1",
+      "Les boiseries, banquettes capitonnées et fenêtres du train de The Train One.\nMusique : Billets pour le prochain duel · 112 BPM.",
+      "PNG natif 1672 × 941 ; 2129700 octets ; SHA-256 f7984671332406f98ac2211b2de67939656f0079aedd62cce729c17eb0d477f2.\nassets/encore/stages/sideshowtrain/scene-20261214.png",
+      "GLITCH — Digital Circus: Sideshow, The Train One : https://www.youtube.com/watch?v=HiV4mL3h-eg\nGLITCH — Sideshow, intérieur du train, visuel promotionnel du 9 décembre 2026 : https://bsky.app/profile/glitchprod.com/post/3n4b5ogs3fg26",
+      "Boiseries miel, cuir cognac capitonné, fenêtres rectangulaires et lanternes chaudes.\nPlafond sombre voûté, porte-bagages en bois, rideaux verts et sol en planches dégagé.",
+      "Peinture complète adaptée à la caméra de duel 1280 × 720, avec sol horizontal à y568. Le cadrage, la largeur jouable et les surfaces masquées restent une recomposition Encore. Aucun plan de théâtre ni faux découpage en parallaxe.",
+      "Référence visuelle consultée — comparaison partielle",
+      "Le plan officiel et la peinture native sont comparés séparément. La géographie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie ni les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "sideshowroof",
+      "Sideshow · Le toit du train",
+      "Implémenté",
+      "Implémenté",
+      "sideshowroof",
+      1280,
+      568,
+      65,
+      1215,
+      "Aucune collision de décor",
+      "Prévu",
+      "sideshow-ep1",
+      "Le toit du convoi de The Train One, adapté en piste de duel.\nMusique : En tête du convoi · 138 BPM.",
+      "PNG natif 1672 × 941 ; 1731632 octets ; SHA-256 325202239ffef6df45f434f65483db030671331785fc5d36007891acc4a8388f.\nassets/encore/stages/sideshowroof/scene-20261214.png",
+      "GLITCH — Digital Circus: Sideshow, The Train One : https://www.youtube.com/watch?v=HiV4mL3h-eg\nGLITCH — Sideshow, toit du train dans la bande-annonce : https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=46s",
+      "Toit brun-noir arrondi, joints transversaux et cabine rivetée.\nMesas terracotta, sable clair et ciel bleu pâle à nuages effilés ; aucun personnage intégré.",
+      "Peinture complète adaptée à la caméra de duel 1280 × 720, avec sol horizontal à y568. Le cadrage, la largeur jouable et les surfaces masquées restent une recomposition Encore. Aucun plan de théâtre ni faux découpage en parallaxe.",
+      "Référence visuelle consultée — comparaison partielle",
+      "Le plan officiel et la peinture native sont comparés séparément. La géographie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie ni les collisions ni les règles de combat.",
       ""
     ]
   ],
@@ -74834,6 +74882,282 @@
       "PNG natif 1536 × 1024 ; 1078682 octets ; SHA-256 f81a92cbeaadcbd74dd515e274f1a6cf8c110c80f51654c597e504b328b773ea. Affichage 43 × 36 ; special, super.",
       "Accessoire original Encore du kit déjà simulé. Motif statique conservé après réflexion ; aucune mécanique, collision, puissance ni capacité canonique ajoutée.",
       ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-magicaljax-selection",
+      "Dessin de base",
+      "Jax",
+      "Sideshow · Jax — Duo magique · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-magicaljax/selection.png",
+      "PNG natif 1312 × 1199 ; 1684509 octets ; SHA-256 392f41cc0e6652c12c4beb52fff20ecf072da7b9b19c2a29e8d4813ed5031884.",
+      "Produit dérivé officiel associé à Sideshow ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-magicaljax-stance",
+      "Dessin de base",
+      "Jax",
+      "Sideshow · Jax — Duo magique · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-magicaljax/stance.png",
+      "PNG natif 1024 × 1536 ; 1905379 octets ; SHA-256 2ee9f041ef97d65e3053dddd4ec1d27e7640bcf0d1aa4dd994519698be1e75c7.",
+      "Produit dérivé officiel associé à Sideshow ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "COST-sideshow-magicaljax",
+      "Tenue Circus",
+      "Jax",
+      "Sideshow · Jax — Duo magique",
+      "Implémenté",
+      "P1",
+      "combat/sideshow-base-content-20261214.mjs · assets/encore/base-costumes/sideshow-magicaljax",
+      "Portrait et garde séparés, paire active dans le catalogue. États sans dessin dédié : garde de la même famille.",
+      "La collection officielle Good vs Evil identifie cette apparence. Les visuels du produit servent à la comparaison du dessin ; le lien de The Train One situe la mini-série et ne valide pas à lui seul chaque détail, vue ou proportion de l’épisode.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-carpomni-selection",
+      "Dessin de base",
+      "Pomni",
+      "Sideshow · Pomni — Voiture · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-carpomni/selection.png",
+      "PNG natif 1402 × 1122 ; 1622618 octets ; SHA-256 c032b3e556b56dbac22a91843d3fd992415a1111b47cf22ba212b20f621f8313.",
+      "Produit dérivé officiel associé à Sideshow ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-carpomni-stance",
+      "Dessin de base",
+      "Pomni",
+      "Sideshow · Pomni — Voiture · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-carpomni/stance.png",
+      "PNG natif 1254 × 1254 ; 1535055 octets ; SHA-256 f1220a9e18afb96d1429cc2a7e95576227663105078bc565d1f5dbd5ccd53e50.",
+      "Produit dérivé officiel associé à Sideshow ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "COST-sideshow-carpomni",
+      "Tenue Circus",
+      "Pomni",
+      "Sideshow · Pomni — Voiture",
+      "Implémenté",
+      "P1",
+      "combat/sideshow-base-content-20261214.mjs · assets/encore/base-costumes/sideshow-carpomni",
+      "Portrait et garde séparés, paire active dans le catalogue. États sans dessin dédié : garde de la même famille.",
+      "La collection officielle Good vs Evil identifie cette apparence. Les visuels du produit servent à la comparaison du dessin ; le lien de The Train One situe la mini-série et ne valide pas à lui seul chaque détail, vue ou proportion de l’épisode.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-balloongangle-selection",
+      "Dessin de base",
+      "Gangle",
+      "Gangle — Ballon · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-balloongangle/selection.png",
+      "PNG natif 1122 × 1402 ; 1362785 octets ; SHA-256 443692c67e87348dfb21bdffb986cccbbc6f14b59718ad21f60ff70145dafbc5.",
+      "Produit dérivé officiel ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-balloongangle-stance",
+      "Dessin de base",
+      "Gangle",
+      "Gangle — Ballon · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-balloongangle/stance.png",
+      "PNG natif 1024 × 1536 ; 1747944 octets ; SHA-256 6466ef0801bf870c1bd9617776bd3e03fc7e23450f0443db3202f4bf07c180ef.",
+      "Produit dérivé officiel ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "COST-sideshow-balloongangle",
+      "Tenue Circus",
+      "Gangle",
+      "Gangle — Ballon",
+      "Implémenté",
+      "P1",
+      "combat/sideshow-base-content-20261214.mjs · assets/encore/base-costumes/sideshow-balloongangle",
+      "Portrait et garde séparés, paire active dans le catalogue. États sans dessin dédié : garde de la même famille.",
+      "La collection officielle Good vs Evil identifie Balloon Gangle. Cette forme existe avant Sideshow dans la série principale ; son ajout au lot du 14 décembre ne constitue pas une première apparition dans la mini-série.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-bazooble-selection",
+      "Dessin de base",
+      "Evil Zooble",
+      "Bazooble — Good vs Evil · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-bazooble/selection.png",
+      "PNG natif 1312 × 1199 ; 1271623 octets ; SHA-256 a7ecf599fbcb18c41136bcf8312c688b0b89a4ee8cb5942df5b8d46160b9fbcc.",
+      "Produit dérivé officiel ; apparence d’un invité Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-bazooble-stance",
+      "Dessin de base",
+      "Evil Zooble",
+      "Bazooble — Good vs Evil · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-bazooble/stance.png",
+      "PNG natif 1199 × 1312 ; 1167138 octets ; SHA-256 a4192d6d2a6338d7760eb08f36e564c147939ba988c0aabed27c8806499f0cd2.",
+      "Produit dérivé officiel ; apparence d’un invité Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "COST-sideshow-bazooble",
+      "Tenue invité",
+      "Evil Zooble",
+      "Bazooble — Good vs Evil",
+      "Implémenté",
+      "P1",
+      "combat/sideshow-base-content-20261214.mjs · assets/encore/base-costumes/sideshow-bazooble",
+      "Portrait et garde séparés, paire active dans le catalogue. États sans dessin dédié : garde de la même famille.",
+      "Apparence du PNJ evilzooble existant ; aucune nouvelle identité. La figurine officielle nomme Bazooble et documente les deux mains-tronçonneuses. Le rattachement au double déjà enregistré comme evilzooble s’appuie sur les références secondaires d’identité consignées dans le dossier. Il conserve l’invité existant, sans ajouter un nouveau PNJ ni une transformation de Zooble.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-horsewhispererragatha-selection",
+      "Dessin de base",
+      "Ragatha",
+      "Sideshow · Ragatha — Dresseuse de chevaux · portrait",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-horsewhispererragatha/selection.png",
+      "PNG natif 1237 × 1272 ; 2005490 octets ; SHA-256 4fa06772a8d06fca7ec764460577ee65d0446439ed69ffe0b245fd8968dd2fe1.",
+      "Produit dérivé officiel associé à Sideshow ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "SIDESHOW14-asset-sideshow-horsewhispererragatha-stance",
+      "Dessin de base",
+      "Ragatha",
+      "Sideshow · Ragatha — Dresseuse de chevaux · garde",
+      "Implémenté",
+      "P1",
+      "assets/encore/base-costumes/sideshow-horsewhispererragatha/stance.png",
+      "PNG natif 1312 × 1199 ; 1233069 octets ; SHA-256 06aebd501198bce5fd66a9fa5e81b69fa394727a462e5a21736f9dbbdc827953.",
+      "Produit dérivé officiel associé à Sideshow ; illustration pour Encore. Deux dessins indépendants : portrait de sélection et garde statique. La garde conserve la forme documentée dans tous les états sans dessin dédié. Techniques, statistiques et collisions restent celles de son propriétaire. Les poses adaptées au duel sont des illustrations Encore, sans certification canonique 1:1 de toutes les vues.",
+      ""
+    ],
+    [
+      "COST-sideshow-horsewhispererragatha",
+      "Tenue Circus",
+      "Ragatha",
+      "Sideshow · Ragatha — Dresseuse de chevaux",
+      "Implémenté",
+      "P1",
+      "combat/sideshow-base-content-20261214.mjs · assets/encore/base-costumes/sideshow-horsewhispererragatha",
+      "Portrait et garde séparés, paire active dans le catalogue. États sans dessin dédié : garde de la même famille.",
+      "La collection officielle Good vs Evil identifie cette apparence. Les visuels du produit servent à la comparaison du dessin ; le lien de The Train One situe la mini-série et ne valide pas à lui seul chaque détail, vue ou proportion de l’épisode.",
+      ""
+    ],
+    [
+      "SIDESHOW14-stage-sideshowtrain",
+      "Arène",
+      "Sideshow · Le wagon des passagers",
+      "Peinture complète",
+      "Implémenté",
+      "P1",
+      "assets/encore/stages/sideshowtrain/scene-20261214.png",
+      "PNG natif 1672 × 941 ; 2129700 octets ; SHA-256 f7984671332406f98ac2211b2de67939656f0079aedd62cce729c17eb0d477f2.",
+      "Peinture complète adaptée à la caméra de duel 1280 × 720, avec sol horizontal à y568. Le cadrage, la largeur jouable et les surfaces masquées restent une recomposition Encore. Aucun plan de théâtre ni faux découpage en parallaxe. Le plan officiel et la peinture native sont comparés séparément. La géographie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie ni les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "SIDESHOW14-music-sideshowtrain",
+      "Arène",
+      "Sideshow · Le wagon des passagers",
+      "Musique de l’arène",
+      "Implémenté",
+      "P1",
+      "combat/audio.mjs",
+      "Billets pour le prochain duel · 112 BPM ; arrangement synthétique spécifique.",
+      "Composition originale Encore ; aucun extrait audio de la série.",
+      ""
+    ],
+    [
+      "SIDESHOW14-ambience-sideshowtrain",
+      "Arène",
+      "Sideshow · Le wagon des passagers",
+      "Ambiance sonore",
+      "Implémenté",
+      "P1",
+      "combat/audio-ambiences.mjs",
+      "Boiseries en mouvement. Un roulement sourd et deux petits chocs de rail dans le wagon ; création sonore Encore.",
+      "Ambiance originale du jeu, indépendante de la musique et réglable par le moteur.",
+      ""
+    ],
+    [
+      "SIDESHOW14-motion-sideshowtrain",
+      "Repli d’arène",
+      "Sideshow · Le wagon des passagers",
+      "Ambiance visuelle de repli",
+      "Implémenté",
+      "P1",
+      "combat/render-stage-motion.mjs",
+      "Vibrations discrètes du wagon",
+      "Motif de repli lorsque la peinture est indisponible. Masqué sous la scène complète ; aucune animation de personnage ni collision ajoutée.",
+      ""
+    ],
+    [
+      "SIDESHOW14-stage-sideshowroof",
+      "Arène",
+      "Sideshow · Le toit du train",
+      "Peinture complète",
+      "Implémenté",
+      "P1",
+      "assets/encore/stages/sideshowroof/scene-20261214.png",
+      "PNG natif 1672 × 941 ; 1731632 octets ; SHA-256 325202239ffef6df45f434f65483db030671331785fc5d36007891acc4a8388f.",
+      "Peinture complète adaptée à la caméra de duel 1280 × 720, avec sol horizontal à y568. Le cadrage, la largeur jouable et les surfaces masquées restent une recomposition Encore. Aucun plan de théâtre ni faux découpage en parallaxe. Le plan officiel et la peinture native sont comparés séparément. La géographie complète, les dimensions et la continuité hors champ ne sont pas certifiées. Le décor ne modifie ni les collisions ni les règles de combat.",
+      ""
+    ],
+    [
+      "SIDESHOW14-music-sideshowroof",
+      "Arène",
+      "Sideshow · Le toit du train",
+      "Musique de l’arène",
+      "Implémenté",
+      "P1",
+      "combat/audio.mjs",
+      "En tête du convoi · 138 BPM ; arrangement synthétique spécifique.",
+      "Composition originale Encore ; aucun extrait audio de la série.",
+      ""
+    ],
+    [
+      "SIDESHOW14-ambience-sideshowroof",
+      "Arène",
+      "Sideshow · Le toit du train",
+      "Ambiance sonore",
+      "Implémenté",
+      "P1",
+      "combat/audio-ambiences.mjs",
+      "Vent sur les wagons. Deux passages de vent et une vibration métallique espacée au-dessus du convoi ; création sonore Encore.",
+      "Ambiance originale du jeu, indépendante de la musique et réglable par le moteur.",
+      ""
+    ],
+    [
+      "SIDESHOW14-motion-sideshowroof",
+      "Repli d’arène",
+      "Sideshow · Le toit du train",
+      "Ambiance visuelle de repli",
+      "Implémenté",
+      "P1",
+      "combat/render-stage-motion.mjs",
+      "Vent au-dessus du convoi",
+      "Motif de repli lorsque la peinture est indisponible. Masqué sous la scène complète ; aucune animation de personnage ni collision ajoutée.",
+      ""
     ]
   ],
   "scenarios": [
@@ -108126,6 +108450,94 @@
       "docs/art-generation/focus-20261127/remaining-work.md",
       "Les éventuels tests Chromium sont des sessions automatisées distinctes",
       ""
+    ],
+    [
+      "SIDESHOW14-NATIVE",
+      "Fichiers natifs",
+      "Douze PNG conservés et mesurés",
+      "Réussi",
+      "Haute",
+      "Comparaison des copies natives, SHA-256, dimensions et alpha ; 19 396 942 octets ajoutés",
+      "docs/art-generation/sideshow-20261214/native-files.json",
+      "Dix sprites RGBA et deux scènes RGB ; aucune transformation des pixels après génération",
+      ""
+    ],
+    [
+      "SIDESHOW14-VISUAL",
+      "Revue visuelle",
+      "Identités, transparence, cadrage et correction du cheval",
+      "Réussi",
+      "Haute",
+      "Inspection des originaux sur fonds sombre et crème ; deux candidats Ragatha remplacés pour retirer les oreilles absentes de la référence",
+      "docs/art-generation/sideshow-20261214/visual-review.md",
+      "Aucun défaut bloquant relevé dans les douze sorties retenues ; comparaison limitée aux vues officielles consultées",
+      ""
+    ],
+    [
+      "SIDESHOW14-CATALOGUE",
+      "Catalogue",
+      "Activation des apparences et des scènes",
+      "Réussi",
+      "Haute",
+      "Import des registres, décompte et comparaison du manifeste historique",
+      "docs/art-generation/sideshow-20261214/catalogue-check.json",
+      "64/110 combattants, 579/592 tenues, 29 arènes, 6 327 images ; les 6 315 images historiques conservées",
+      ""
+    ],
+    [
+      "SIDESHOW14-SOURCES",
+      "Fidélité",
+      "Portée des produits et des plans officiels",
+      "Partiel",
+      "Haute",
+      "Dix-sept références primaires conservées ; mini-série, promotion et produits séparés ; épisode complet non visionné intégralement dans cette revue",
+      "docs/art-generation/sideshow-20261214/sources.json",
+      "Aucune identité Bazooble supplémentaire ; Balloon Gangle antérieur à Sideshow ; aucune géométrie hors champ ni fidélité globale 1:1 certifiée",
+      ""
+    ],
+    [
+      "SIDESHOW14-NODE",
+      "Tests Node",
+      "Campagne courante du runtime",
+      "Réussi",
+      "Haute",
+      "495 tests Node réussis, zéro échec et zéro test ignoré dans la campagne courante ; étape suivante de build séparée",
+      "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log",
+      "Conserver le résultat réel des tests sans qualifier toute la commande npm qa de réussie",
+      ""
+    ],
+    [
+      "SIDESHOW14-BROWSER",
+      "Navigateur",
+      "Chargement et rendu Sideshow",
+      "Réussi",
+      "Haute",
+      "Chromium 158 : 10 contrôles réussis, zéro erreur JavaScript ; cinq paires, modes, orientations, deux arènes et panne/reprise",
+      "docs/art-generation/sideshow-20261214/browser/browser-report.json",
+      "Rapport rattaché aux empreintes du runtime et à seize captures ; pas de session sur appareils physiques",
+      ""
+    ],
+    [
+      "SIDESHOW14-BUILD-ATTEMPT",
+      "Build",
+      "Historique : premier essai du build autonome",
+      "Partiel",
+      "Haute",
+      "Après les 495 tests réussis, le premier build:combat a été interrompu avec code 137 pendant une exécution concurrente. Essai conservé ; résultat final dans SIDESHOW14-QA-FINAL.",
+      "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log",
+      "Ne pas effacer l’interruption historique ; consulter la ligne finale pour le dernier résultat",
+      ""
+    ],
+    [
+      "SIDESHOW14-QA-FINAL",
+      "Validation finale",
+      "Relance complète de npm qa et intégrité des builds",
+      "Réussi",
+      "Haute",
+      "Relance isolée terminée avec code 0 : 495 tests Node, builds autonome et CainOS réussis ; 6 327 images construites rehachées et 102 fichiers core comparés",
+      "docs/art-generation/sideshow-20261214/qa-summary.json",
+      "3 678 241 666 octets d’images construits, artVersion 5aaa6429843d1bce ; résultat final distinct de l’essai historique 137",
+      ""
     ]
   ],
   "sources": [
@@ -109669,67 +110081,140 @@
       "kind": "Création originale pour Encore, repères d’univers documentés",
       "url": "https://www.youtube.com/watch?v=HZoOzz1CrAk",
       "scope": "Références d’univers documentées ; cette apparition de Queenie est une création originale pour Encore."
+    },
+    {
+      "id": "glitch-sideshow-magicaljax-20261214",
+      "title": "GLITCH — Magical Duo Jax & Gangle, collection Good vs Evil",
+      "kind": "Produit dérivé officiel associé à Sideshow ; illustration pour Encore",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "La collection officielle Good vs Evil identifie cette apparence. Les visuels du produit servent à la comparaison du dessin ; le lien de The Train One situe la mini-série et ne valide pas à lui seul chaque détail, vue ou proportion de l’épisode."
+    },
+    {
+      "id": "glitch-sideshow-carpomni-20261214",
+      "title": "GLITCH — Car Pomni, collection Good vs Evil",
+      "kind": "Produit dérivé officiel associé à Sideshow ; illustration pour Encore",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "La collection officielle Good vs Evil identifie cette apparence. Les visuels du produit servent à la comparaison du dessin ; le lien de The Train One situe la mini-série et ne valide pas à lui seul chaque détail, vue ou proportion de l’épisode."
+    },
+    {
+      "id": "glitch-sideshow-balloongangle-20261214",
+      "title": "GLITCH — Balloon Gangle, collection Good vs Evil",
+      "kind": "Produit dérivé officiel ; illustration pour Encore",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "La collection officielle Good vs Evil identifie Balloon Gangle. Cette forme existe avant Sideshow dans la série principale ; son ajout au lot du 14 décembre ne constitue pas une première apparition dans la mini-série."
+    },
+    {
+      "id": "glitch-sideshow-bazooble-20261214",
+      "title": "GLITCH — Bazooble, collection Good vs Evil",
+      "kind": "Produit dérivé officiel ; apparence d’un invité Encore",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "La figurine officielle nomme Bazooble et documente les deux mains-tronçonneuses. Le rattachement au double déjà enregistré comme evilzooble s’appuie sur les références secondaires d’identité consignées dans le dossier. Il conserve l’invité existant, sans ajouter un nouveau PNJ ni une transformation de Zooble."
+    },
+    {
+      "id": "glitch-sideshow-horsewhispererragatha-20261214",
+      "title": "GLITCH — Horse Whisperer Ragatha, collection Good vs Evil",
+      "kind": "Produit dérivé officiel associé à Sideshow ; illustration pour Encore",
+      "url": "https://glitchproductions.store/products/digital-circus-animiniz-good-vs-evil-series-blindbox",
+      "scope": "La collection officielle Good vs Evil identifie cette apparence. Les visuels du produit servent à la comparaison du dessin ; le lien de The Train One situe la mini-série et ne valide pas à lui seul chaque détail, vue ou proportion de l’épisode."
+    },
+    {
+      "id": "sideshow-ep1",
+      "title": "GLITCH — Digital Circus: Sideshow, The Train One",
+      "url": "https://www.youtube.com/watch?v=HiV4mL3h-eg",
+      "kind": "Épisode officiel",
+      "scope": "Premier épisode de la mini-série Digital Circus: Sideshow. Les vues de référence sont attribuées séparément ; le lien de l’épisode ne certifie pas une géographie complète ni les dimensions d’un terrain de combat."
+    },
+    {
+      "id": "glitch-sideshow-train-teaser-20261209",
+      "title": "GLITCH — Sideshow, intérieur du train, visuel promotionnel du 9 décembre 2026",
+      "url": "https://bsky.app/profile/glitchprod.com/post/3n4b5ogs3fg26",
+      "kind": "Visuel promotionnel officiel",
+      "scope": "Publication du compte officiel GLITCH. Le plan montre les banquettes capitonnées brunes, les boiseries, les fenêtres et les appliques du wagon. Les personnages masquent une partie des sièges et du sol ; la largeur de duel et les zones occultées sont des adaptations Encore."
+    },
+    {
+      "id": "glitch-sideshow-roof-trailer-20261204",
+      "title": "GLITCH — Sideshow, toit du train dans la bande-annonce",
+      "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=46s",
+      "kind": "Photogrammes de la bande-annonce officielle",
+      "scope": "Plans à 46 et 47 secondes : toit métallique sombre à rivets devant des reliefs ocres et une étendue sableuse. Les personnages, le cadrage rapproché et le flou masquent une partie du convoi. L’élargissement pour le duel reste une adaptation Encore."
+    },
+    {
+      "id": "glitch-sideshow-announcement-20261205",
+      "title": "GLITCH — annonce des sept épisodes Sideshow",
+      "kind": "Annonce officielle",
+      "url": "https://bsky.app/profile/glitchprod.com/post/3n3x3sk27wn2g",
+      "scope": "Sept épisodes annoncés, environ dix minutes ou plus ; seul The Train One sorti dans le périmètre constaté au 14 décembre 2026."
+    },
+    {
+      "id": "sideshow-reference-index-20261214",
+      "title": "Sideshow — références officielles originales et empreintes",
+      "kind": "Index de provenance du lot",
+      "url": "docs/art-generation/sideshow-20261214/sources.json",
+      "scope": "Dix-sept fichiers, 16 312 653 octets ; vues promotionnelles et produits dérivés distingués. Copie conforme des fichiers consultés ; aucune certification globale 1:1."
     }
   ],
-  "qaSummaryScope": "Historique et portée des campagnes conservés ; le focus garde ses preuves distinctes du jalon précédent.",
+  "qaSummaryScope": "Historique intégral conservé ; nouvelles lignes Sideshow datées du 14 décembre 2026, sans transfert des anciens résultats à cette passe.",
   "currentQa": {
-    "gameVersion": "0.7.0",
-    "asOf": "2026-11-27",
-    "rowIds": [
-      "FOCUS27-native-assets",
-      "FOCUS27-runtime-links",
-      "FOCUS-20261127-NODE",
-      "FOCUS-20261127-AUDITS",
-      "FOCUS-20261127-PRESERVATION",
-      "FOCUS-20261127-BASE-CANVAS",
-      "FOCUS-20261127-PROJECTILE-CANVAS",
-      "FOCUS-20261127-LOCAL-BUILDS",
-      "FOCUS-20261127-BROWSER",
-      "FOCUS-20261127-SOURCE-CONTRACTS",
-      "FOCUS-20261127-PHYSICAL"
-    ],
-    "id": "focus-20261127-local",
-    "complete": false,
-    "releaseReviewed": false,
-    "status": "tests-and-audits-passed-build-interrupted",
-    "evidence": "docs/art-generation/focus-20261127/qa/full-qa.json",
-    "evidenceSHA256": "25f8aefab832f5d5cd96274bf825d6de23db57d38cbdb9964a2839a60c506d08",
-    "scope": "Dernière campagne locale du focus Pomni/Caine/abstractions, avant publication et CI du commit. Les essais historiques restent séparés.",
+    "campaign": "sideshow-2026-12-14",
+    "asOf": "2026-12-14",
+    "complete": true,
+    "scope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
     "node": {
-      "tests": 486,
-      "suites": 0,
-      "pass": 486,
-      "fail": 0,
-      "cancelled": 0,
+      "tests": 495,
+      "passed": 495,
+      "failed": 0,
       "skipped": 0,
-      "todo": 0
-    },
-    "nodeSuites": 44,
-    "syntaxAndAuditsPassed": true,
-    "localBuilds": {
-      "standalone": "interrupted",
-      "exitCode": 137,
-      "standaloneDistributionVerified": false,
-      "cainos": "not-executed",
-      "cainosDistributionVerified": false
+      "evidence": "docs/art-generation/sideshow-20261214/qa.log"
     },
     "browser": {
-      "executedLocally": false,
-      "reason": "Chromium absent ; téléchargement officiel HTTP403",
-      "expectedCISuites": 22,
-      "publishedCommitCI": "pending"
+      "checks": 10,
+      "passed": 10,
+      "javascriptErrors": 0,
+      "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
     },
-    "physicalDevices": "not-executed",
-    "nativeCanvas": {
-      "stateAndFacingChecks": 40,
-      "baseDraws": 120,
-      "projectileShots": 20,
-      "reflections": 20
+    "build": {
+      "status": "passed",
+      "standalone": {
+        "pass": true,
+        "artFiles": 6327
+      },
+      "cainos": {
+        "pass": true,
+        "artFiles": 6327,
+        "artBytes": 3678241666,
+        "artVersion": "5aaa6429843d1bce",
+        "allBuiltArtHashed": true,
+        "coreFilesCompared": 102
+      },
+      "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json"
     },
-    "priorAttempts": "docs/art-generation/focus-20261127/qa/attempts",
-    "sourceBeforeDigest": "3802f9bf19066f3fb3ec623ea6012867b587a2bb83e133e13c8bef7b55be2796"
+    "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json",
+    "previousAttempt": {
+      "campaign": "sideshow-2026-12-14",
+      "asOf": "2026-12-14",
+      "complete": false,
+      "scope": "Essai antérieur conservé : tests Node réussis, build interrompu avec code 137 avant la relance finale.",
+      "node": {
+        "tests": 495,
+        "passed": 495,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+      },
+      "browser": {
+        "checks": 10,
+        "passed": 10,
+        "javascriptErrors": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+      },
+      "build": {
+        "status": "pending-isolated-retry",
+        "previousExitCode": 137,
+        "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+      }
+    }
   },
-  "historicalQaRows": 2533,
+  "historicalQaRows": 2544,
   "qaCampaigns": [
     {
       "gameVersion": "0.7.0",
@@ -111995,6 +112480,66 @@
       },
       "priorAttempts": "docs/art-generation/focus-20261127/qa/attempts",
       "sourceBeforeDigest": "3802f9bf19066f3fb3ec623ea6012867b587a2bb83e133e13c8bef7b55be2796"
+    },
+    {
+      "campaign": "sideshow-2026-12-14",
+      "asOf": "2026-12-14",
+      "complete": true,
+      "scope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
+      "node": {
+        "tests": 495,
+        "passed": 495,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/qa.log"
+      },
+      "browser": {
+        "checks": 10,
+        "passed": 10,
+        "javascriptErrors": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+      },
+      "build": {
+        "status": "passed",
+        "standalone": {
+          "pass": true,
+          "artFiles": 6327
+        },
+        "cainos": {
+          "pass": true,
+          "artFiles": 6327,
+          "artBytes": 3678241666,
+          "artVersion": "5aaa6429843d1bce",
+          "allBuiltArtHashed": true,
+          "coreFilesCompared": 102
+        },
+        "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json"
+      },
+      "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json",
+      "previousAttempt": {
+        "campaign": "sideshow-2026-12-14",
+        "asOf": "2026-12-14",
+        "complete": false,
+        "scope": "Essai antérieur conservé : tests Node réussis, build interrompu avec code 137 avant la relance finale.",
+        "node": {
+          "tests": 495,
+          "passed": 495,
+          "failed": 0,
+          "skipped": 0,
+          "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+        },
+        "browser": {
+          "checks": 10,
+          "passed": 10,
+          "javascriptErrors": 0,
+          "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+        },
+        "build": {
+          "status": "pending-isolated-retry",
+          "previousExitCode": 137,
+          "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+        }
+      }
     }
   ],
   "gamedevPass": {
@@ -112012,7 +112557,7 @@
     "targetedChecks": 4,
     "currentCiEvidence": "docs/combat-qa-evidence-gamedev-2026-10-29.json"
   },
-  "contentAsOf": "2026-11-27",
+  "contentAsOf": "2026-12-14",
   "gamedevFollowup": {
     "date": "2026-10-29",
     "baseCommit": "f9f5356207317d2b0a861dd9142d023e2ee306f0",
@@ -113522,6 +114067,63 @@
       "buildsExecuted": false,
       "publicationPerformed": false,
       "scope": "Jalon local 573 costumes / 6 281 images, avant activation des nouvelles familles focus. Ce contrôle ciblé ne vaut pas QA complète du jeu."
+    },
+    {
+      "gameVersion": "0.7.0",
+      "asOf": "2026-11-27",
+      "rowIds": [
+        "FOCUS27-native-assets",
+        "FOCUS27-runtime-links",
+        "FOCUS-20261127-NODE",
+        "FOCUS-20261127-AUDITS",
+        "FOCUS-20261127-PRESERVATION",
+        "FOCUS-20261127-BASE-CANVAS",
+        "FOCUS-20261127-PROJECTILE-CANVAS",
+        "FOCUS-20261127-LOCAL-BUILDS",
+        "FOCUS-20261127-BROWSER",
+        "FOCUS-20261127-SOURCE-CONTRACTS",
+        "FOCUS-20261127-PHYSICAL"
+      ],
+      "id": "focus-20261127-local",
+      "complete": false,
+      "releaseReviewed": false,
+      "status": "tests-and-audits-passed-build-interrupted",
+      "evidence": "docs/art-generation/focus-20261127/qa/full-qa.json",
+      "evidenceSHA256": "25f8aefab832f5d5cd96274bf825d6de23db57d38cbdb9964a2839a60c506d08",
+      "scope": "Dernière campagne locale du focus Pomni/Caine/abstractions, avant publication et CI du commit. Les essais historiques restent séparés.",
+      "node": {
+        "tests": 486,
+        "suites": 0,
+        "pass": 486,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "nodeSuites": 44,
+      "syntaxAndAuditsPassed": true,
+      "localBuilds": {
+        "standalone": "interrupted",
+        "exitCode": 137,
+        "standaloneDistributionVerified": false,
+        "cainos": "not-executed",
+        "cainosDistributionVerified": false
+      },
+      "browser": {
+        "executedLocally": false,
+        "reason": "Chromium absent ; téléchargement officiel HTTP403",
+        "expectedCISuites": 22,
+        "publishedCommitCI": "pending"
+      },
+      "physicalDevices": "not-executed",
+      "nativeCanvas": {
+        "stateAndFacingChecks": 40,
+        "baseDraws": 120,
+        "projectileShots": 20,
+        "reflections": 20
+      },
+      "priorAttempts": "docs/art-generation/focus-20261127/qa/attempts",
+      "sourceBeforeDigest": "3802f9bf19066f3fb3ec623ea6012867b587a2bb83e133e13c8bef7b55be2796"
     }
   ],
   "characterCoverage": {
@@ -181973,5 +182575,145 @@
       "scripts/build-combat-tracker-focus-20261127.mjs": "f6443ef546b19ee9bc8530fedd1c8245595d0168a53d859aef79b0732652f7bc"
     },
     "baselineCommit": "cc972c8412bddb5278ef7c609dd82897325a2922"
+  },
+  "sideshowIntegration": {
+    "campaignAppearanceFamilies": 4,
+    "guestAppearanceFamilies": 1,
+    "newFighters": 0,
+    "staticCharacterFiles": 10,
+    "stageSceneFiles": 2,
+    "newStages": 2,
+    "addedBytes": 19396942,
+    "identity": "Bazooble is an appearance of existing guest evilzooble; Balloon Gangle is a main-series form, not a first Sideshow appearance.",
+    "assets": [
+      {
+        "file": "assets/encore/base-costumes/sideshow-magicaljax/selection.png",
+        "bytes": 1684509,
+        "sha256": "392f41cc0e6652c12c4beb52fff20ecf072da7b9b19c2a29e8d4813ed5031884",
+        "width": 1312,
+        "height": 1199
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-magicaljax/stance.png",
+        "bytes": 1905379,
+        "sha256": "2ee9f041ef97d65e3053dddd4ec1d27e7640bcf0d1aa4dd994519698be1e75c7",
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-carpomni/selection.png",
+        "bytes": 1622618,
+        "sha256": "c032b3e556b56dbac22a91843d3fd992415a1111b47cf22ba212b20f621f8313",
+        "width": 1402,
+        "height": 1122
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-carpomni/stance.png",
+        "bytes": 1535055,
+        "sha256": "f1220a9e18afb96d1429cc2a7e95576227663105078bc565d1f5dbd5ccd53e50",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-balloongangle/selection.png",
+        "bytes": 1362785,
+        "sha256": "443692c67e87348dfb21bdffb986cccbbc6f14b59718ad21f60ff70145dafbc5",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-balloongangle/stance.png",
+        "bytes": 1747944,
+        "sha256": "6466ef0801bf870c1bd9617776bd3e03fc7e23450f0443db3202f4bf07c180ef",
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-bazooble/selection.png",
+        "bytes": 1271623,
+        "sha256": "a7ecf599fbcb18c41136bcf8312c688b0b89a4ee8cb5942df5b8d46160b9fbcc",
+        "width": 1312,
+        "height": 1199
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-bazooble/stance.png",
+        "bytes": 1167138,
+        "sha256": "a4192d6d2a6338d7760eb08f36e564c147939ba988c0aabed27c8806499f0cd2",
+        "width": 1199,
+        "height": 1312
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-horsewhispererragatha/selection.png",
+        "bytes": 2005490,
+        "sha256": "4fa06772a8d06fca7ec764460577ee65d0446439ed69ffe0b245fd8968dd2fe1",
+        "width": 1237,
+        "height": 1272
+      },
+      {
+        "file": "assets/encore/base-costumes/sideshow-horsewhispererragatha/stance.png",
+        "bytes": 1233069,
+        "sha256": "06aebd501198bce5fd66a9fa5e81b69fa394727a462e5a21736f9dbbdc827953",
+        "width": 1312,
+        "height": 1199
+      },
+      {
+        "file": "assets/encore/stages/sideshowtrain/scene-20261214.png",
+        "bytes": 2129700,
+        "sha256": "f7984671332406f98ac2211b2de67939656f0079aedd62cce729c17eb0d477f2",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "file": "assets/encore/stages/sideshowroof/scene-20261214.png",
+        "bytes": 1731632,
+        "sha256": "325202239ffef6df45f434f65483db030671331785fc5d36007891acc4a8388f",
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "productionRowCount": 23,
+    "qaScope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
+    "evidenceFiles": [
+      "docs/art-generation/sideshow-20261214/native-files.json",
+      "docs/art-generation/sideshow-20261214/visual-review.md",
+      "docs/art-generation/sideshow-20261214/visual-review-measurements.json",
+      "docs/art-generation/sideshow-20261214/catalogue-check.json",
+      "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log",
+      "docs/art-generation/sideshow-20261214/browser/browser-report.json",
+      "docs/art-generation/sideshow-20261214/browser/visual-review.json",
+      "docs/art-generation/sideshow-20261214/qa-summary.json",
+      "docs/art-generation/sideshow-20261214/qa.log"
+    ],
+    "packet": "docs/art-generation/sideshow-20261214/tracker-sideshow.json",
+    "packetSHA256": "295e9b63494da8c9b53f42e1351ad0b7d2988f852954ad11e9df4f53d822cc27",
+    "sourceDigests": {
+      "assets/encore/base-costumes/sideshow-magicaljax/selection.png": "392f41cc0e6652c12c4beb52fff20ecf072da7b9b19c2a29e8d4813ed5031884",
+      "assets/encore/base-costumes/sideshow-magicaljax/stance.png": "2ee9f041ef97d65e3053dddd4ec1d27e7640bcf0d1aa4dd994519698be1e75c7",
+      "assets/encore/base-costumes/sideshow-carpomni/selection.png": "c032b3e556b56dbac22a91843d3fd992415a1111b47cf22ba212b20f621f8313",
+      "assets/encore/base-costumes/sideshow-carpomni/stance.png": "f1220a9e18afb96d1429cc2a7e95576227663105078bc565d1f5dbd5ccd53e50",
+      "assets/encore/base-costumes/sideshow-balloongangle/selection.png": "443692c67e87348dfb21bdffb986cccbbc6f14b59718ad21f60ff70145dafbc5",
+      "assets/encore/base-costumes/sideshow-balloongangle/stance.png": "6466ef0801bf870c1bd9617776bd3e03fc7e23450f0443db3202f4bf07c180ef",
+      "assets/encore/base-costumes/sideshow-bazooble/selection.png": "a7ecf599fbcb18c41136bcf8312c688b0b89a4ee8cb5942df5b8d46160b9fbcc",
+      "assets/encore/base-costumes/sideshow-bazooble/stance.png": "a4192d6d2a6338d7760eb08f36e564c147939ba988c0aabed27c8806499f0cd2",
+      "assets/encore/base-costumes/sideshow-horsewhispererragatha/selection.png": "4fa06772a8d06fca7ec764460577ee65d0446439ed69ffe0b245fd8968dd2fe1",
+      "assets/encore/base-costumes/sideshow-horsewhispererragatha/stance.png": "06aebd501198bce5fd66a9fa5e81b69fa394727a462e5a21736f9dbbdc827953",
+      "assets/encore/stages/sideshowtrain/scene-20261214.png": "f7984671332406f98ac2211b2de67939656f0079aedd62cce729c17eb0d477f2",
+      "assets/encore/stages/sideshowroof/scene-20261214.png": "325202239ffef6df45f434f65483db030671331785fc5d36007891acc4a8388f",
+      "docs/art-generation/sideshow-20261214/sources.json": "9aeb331cc1b843a1808b930fe9c1eb511a7bdc7f6f34aa63779fb7b123399a6c",
+      "combat/sideshow-base-content-20261214.mjs": "2d5e72a720edd5733c5f5ee0a5aaa04bc80a5418a8a4362e3bf523c650c58780",
+      "combat/sideshow-art-reviews-20261214.mjs": "532b9c16b2070d8e6d8b71232ea27a727bbd5a8a8d74ac4126b15423536cdd81",
+      "combat/sideshow-stages-20261214.mjs": "64c7fef0b5fc21836a31d55e0ad1cefb2b4446f5807da8a80a662ffc6ebab444",
+      "combat/offline-manifest.mjs": "155f9e82b0e3e7055f9a5572ab282d0b0a064b2fa89b4a240665dca558d41170",
+      "docs/art-generation/sideshow-20261214/native-files.json": "3b3253c17451b675360bd4501161cdc0a84a9ff0c103a72c8d5479d72b60a55c",
+      "docs/art-generation/sideshow-20261214/visual-review.md": "33ff325026a701568f92c41971a9140bcb501222ab20b0a6b1a512c2b3910387",
+      "docs/art-generation/sideshow-20261214/visual-review-measurements.json": "00c716aa8f40c91a8a10976e015045f0aeb028b5e4ea35aaee2089599f6e9e6d",
+      "docs/art-generation/sideshow-20261214/catalogue-check.json": "82567752e8a6d11931afafd71b6a8f7af2a0fc665e5a1c24b392dd41bab39a63",
+      "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log": "ac7bf4adc3d04cd19cdef4e76968265624257321c4a133234006329cdb5e3292",
+      "docs/art-generation/sideshow-20261214/browser/browser-report.json": "6fc37e257490f1db49d5c6958706d99b8eeed7a8b0c2699adb48e47fa1138518",
+      "docs/art-generation/sideshow-20261214/browser/visual-review.json": "a4d5b0a7b903f5ff7cdf73752f727886421330d3dd747d350a3844c8078d2c22",
+      "docs/art-generation/sideshow-20261214/qa-summary.json": "6c9344afc696a14378f87541c878851731370c4480074d4985efc8d771c44cd9",
+      "docs/art-generation/sideshow-20261214/qa.log": "99265c47c566b69d638c451a3b684592126441546bb6e863be38850612f27443"
+    },
+    "baselineCommit": "abdd607b0261ed7dc3ab65c94d3ca7f3dbd24ab3"
   }
 }

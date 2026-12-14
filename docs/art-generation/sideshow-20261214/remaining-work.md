@@ -38,8 +38,8 @@ Les 168 fiches de « revue des formes de série » à vérifier dans le suivi hi
 
 Les autres crossovers possibles, les gestes de sélection, les systèmes tag, les supers d’équipe, les bonus et le hub possèdent leurs propres exigences dans la bible. Leur conception ne constitue pas une tenue officielle manquante de la mini-série.
 
-## Contrôles à rattacher aux nouveaux fichiers
+## Contrôles exécutés et portée
 
-La traçabilité native, les dimensions, les SHA-256 et la revue visuelle des douze sorties sont consignés. Les [495 tests Node](qa-node-495-and-build-attempt.log) et les [10 contrôles Chromium](browser/browser-report.json) sont réussis. Le navigateur a vérifié le chargement des paires, les états statiques, les orientations, les garde-robes, les miniatures, les scènes et les duels, puis une panne de chargement et sa reprise. Ces contrôles ne constituent pas une session sur appareils physiques.
+La traçabilité native, les dimensions, les SHA-256 et la revue visuelle des douze sorties sont consignés. Les [495 tests Node](qa.log) et les [10 contrôles Chromium](browser/browser-report.json) sont réussis. Le navigateur a vérifié le chargement des paires, les états statiques, les orientations, les garde-robes, les miniatures, les scènes et les duels, puis une panne de chargement et sa reprise. Ces contrôles ne constituent pas une session sur appareils physiques.
 
-Le build autonome de la commande globale `npm qa` a été interrompu avec le code 137 après les tests réussis. Sa relance isolée et la preuve de livraison complète restent à rattacher. L’essai partiel est conservé dans son [journal daté](qa-node-495-and-build-attempt.log), sans transférer un résultat de build historique à cette passe.
+La [validation finale](qa-summary.json) atteste la réussite de `npm qa` et des builds autonome et CainOS. Les 6 327 images construites et 102 fichiers core ont été comparés aux sources. Le premier essai interrompu avec le code 137 reste conservé dans son [journal daté](qa-node-495-and-build-attempt.log) ; il ne décrit plus le dernier résultat de la passe.

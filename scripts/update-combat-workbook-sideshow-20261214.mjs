@@ -16,6 +16,7 @@ const args = process.argv.slice(2);
 const flag = (name, fallback) => args.includes(name) ? args[args.indexOf(name) + 1] : fallback;
 const root = path.resolve(flag('--repo-root', process.cwd()));
 const outputDir = path.resolve(flag('--output-dir', path.join(root, '../outputs/encore-sideshow-20261214')));
+const renderDir = path.resolve(flag('--render-dir', outputDir));
 const inputWorkbook = path.resolve(flag('--input-workbook', path.join(root, 'docs/DIGITAL_CIRCUS_COMBAT_TRACKER.xlsx')));
 const packetFile = flag('--packet', 'docs/art-generation/sideshow-20261214/tracker-sideshow.json');
 const evidenceDir = 'docs/verification/sideshow-workbook-20261214';
@@ -137,6 +138,9 @@ async function build() {
   for (const request of packet.renderRanges || []) { assert(initialSheets.includes(request.sheetName)); renderRequests.push({ ...request, scale: 1, format: 'png' }); }
   const outputWorkbook = path.join(outputDir, workbookName);
   await (await SpreadsheetFile.exportXlsx(wb)).save(outputWorkbook);
+  // The exporter emits a large diagnostic dump; compact verification reports
+  // below contain the reviewed evidence and do not depend on this sidecar.
+  await fs.rm(outputWorkbook + '.inspect.ndjson', { force: true });
   const skillRoot = flag('--spreadsheet-skill-root', '/home/agent/.codex/skills/builtins/spreadsheets');
   assert(process.env.CODEX_PRIMARY_RUNTIME_PYTHON, 'Primary runtime Python required');
   execFileSync(process.env.CODEX_PRIMARY_RUNTIME_PYTHON, [path.join(skillRoot, 'container_tools/set_default_font.py'), outputWorkbook, '--calculation-only'], { stdio: 'inherit' });
@@ -288,6 +292,7 @@ async function verifyStaged() {
   };
   await writeJson(path.join(outputDir, reportName), report);
   console.log(JSON.stringify({ status: 'staged-verified', cellsCompared: native.cellsChecked, appended: state.appended }));
+  if (args.includes('--render-after-verification')) await renderWithBook(book, report, report.renderRequests);
 }
 
 async function compareNative(state) {
@@ -357,11 +362,18 @@ async function renderStaged() {
   assert(Number.isInteger(first) && first >= 0 && Number.isInteger(limit) && limit > 0);
   const requests = report.renderRequests.slice(first, first + limit); assert(requests.length);
   const book = await SpreadsheetFile.importXlsx(await FileBlob.load(path.join(outputDir, workbookName)));
+  await renderWithBook(book, report, requests);
+}
+
+async function renderWithBook(book, report, requests) {
+  await fs.mkdir(renderDir, { recursive: true });
   for (const request of requests) {
     const { name, ...options } = request;
     const bytes = new Uint8Array(await (await book.render(options)).arrayBuffer());
-    await fs.writeFile(path.join(outputDir, name), bytes);
+    await fs.writeFile(path.join(renderDir, name), bytes);
     report.renderRecords[name] = { sha256: sha(bytes), workbookSHA256: report.workbookSHA256, sheetName: request.sheetName, range: request.range };
+    await writeJson(path.join(outputDir, reportName), report);
+    console.log(JSON.stringify({ status: 'rendered', name, bytes: bytes.length }));
   }
   report.visualReview = { status: 'awaiting-agent-review' };
   await writeJson(path.join(outputDir, reportName), report);
@@ -375,7 +387,7 @@ async function publish() {
   const tracker = await readJson(path.join(outputDir, companionName)); await checkEvidence(tracker.sideshowIntegration.sourceDigests);
   for (const request of report.renderRequests) {
     const record = report.renderRecords[request.name]; assert(record && record.workbookSHA256 === report.workbookSHA256);
-    assert.equal(sha(await fs.readFile(path.join(outputDir, request.name))), record.sha256);
+    assert.equal(sha(await fs.readFile(path.join(renderDir, request.name))), record.sha256);
   }
   assert.equal(sha(await fs.readFile(path.join(outputDir, workbookName))), report.workbookSHA256);
   assert.equal(sha(await fs.readFile(path.join(outputDir, companionName))), report.trackerDataSHA256);
@@ -386,8 +398,10 @@ async function publish() {
   const previous = await fs.readFile(path.join(outputDir, 'previous-workbook-verification.json'));
   assert.equal(sha(await fs.readFile(path.join(root, 'docs', canonicalName))), sha(previous));
   const proofNames = ['previous-workbook-verification.json', 'native-preservation.json', 'formula-scan.ndjson', 'reimport-formula-scan.ndjson', 'scoped-formula-check.log', 'baseline-views.json', 'baseline-inspection.ndjson', 'baseline-summary.png', 'baseline-production.png', 'baseline-stages.png', ...report.renderRequests.map(request => request.name)];
+  const renderNames = new Set(report.renderRequests.map(request => request.name));
+  const proofPath = name => path.join(renderNames.has(name) ? renderDir : outputDir, name);
   const sourceDigests = { [packetFile]: report.packetSHA256, [`docs/${reportName}`]: sha(await fs.readFile(path.join(outputDir, reportName))), 'scripts/update-combat-workbook-sideshow-20261214.mjs': report.authoringScriptSHA256, ...tracker.sideshowIntegration.sourceDigests };
-  for (const name of proofNames) sourceDigests[`${evidenceDir}/${name}`] = sha(await fs.readFile(path.join(outputDir, name)));
+  for (const name of proofNames) sourceDigests[`${evidenceDir}/${name}`] = sha(await fs.readFile(proofPath(name)));
   const canonical = { schema: 'encore-sideshow-workbook-canonical/v1', createdAt: new Date().toISOString(), gameVersion: tracker.version,
     scope: 'Append-only Sideshow rows in existing sheets; historical notes, IDs and data preserved. Scoped summary formulas and counters updated.',
     workbookSHA256: report.workbookSHA256, trackerDataSHA256: report.trackerDataSHA256, counts: tracker.counts, sourceDigests,
@@ -398,7 +412,7 @@ async function publish() {
   await writeJson(path.join(outputDir, canonicalName), canonical);
   const { publishWorkbookArtifacts } = await import(pathToFileURL(path.join(root, 'scripts/workbook-publication.mjs')));
   await fs.mkdir(path.join(root, evidenceDir), { recursive: true });
-  await publishWorkbookArtifacts({ outputDirectory: path.join(root, evidenceDir), files: proofNames.map(name => ({ name, source: path.join(outputDir, name) })) });
+  await publishWorkbookArtifacts({ outputDirectory: path.join(root, evidenceDir), files: proofNames.map(name => ({ name, source: proofPath(name) })) });
   await publishWorkbookArtifacts({ outputDirectory: path.join(root, 'docs'), files: [workbookName, companionName, canonicalName, reportName].map(name => ({ name, source: path.join(outputDir, name) })) });
   console.log(JSON.stringify({ status: 'installed', workbookSHA256: report.workbookSHA256, trackerDataSHA256: report.trackerDataSHA256, releaseReviewed: false }));
 }

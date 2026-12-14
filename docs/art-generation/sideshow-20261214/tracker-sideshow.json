@@ -28,7 +28,7 @@
     "offlineImages": 6327,
     "offlineBytes": 3678241666,
     "production": 4087,
-    "qa": 2551
+    "qa": 2552
   },
   "productionRows": [
     [
@@ -424,12 +424,23 @@
     [
       "SIDESHOW14-BUILD-ATTEMPT",
       "Build",
-      "Copie du build autonome et relance isolée",
+      "Historique : premier essai du build autonome",
       "Partiel",
       "Haute",
-      "Après les 495 tests réussis, build:combat a été interrompu avec code 137 pendant une exécution concurrente ; relance isolée attendue",
+      "Après les 495 tests réussis, le premier build:combat a été interrompu avec code 137 pendant une exécution concurrente. Essai conservé ; résultat final dans SIDESHOW14-QA-FINAL.",
       "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log",
-      "Lire la preuve finale de build séparément ; aucune livraison complète certifiée par cet essai",
+      "Ne pas effacer l’interruption historique ; consulter la ligne finale pour le dernier résultat",
+      ""
+    ],
+    [
+      "SIDESHOW14-QA-FINAL",
+      "Validation finale",
+      "Relance complète de npm qa et intégrité des builds",
+      "Réussi",
+      "Haute",
+      "Relance isolée terminée avec code 0 : 495 tests Node, builds autonome et CainOS réussis ; 6 327 images construites rehachées et 102 fichiers core comparés",
+      "docs/art-generation/sideshow-20261214/qa-summary.json",
+      "3 678 241 666 octets d’images construits, artVersion 5aaa6429843d1bce ; résultat final distinct de l’essai historique 137",
       ""
     ]
   ],
@@ -529,7 +540,9 @@
     "docs/art-generation/sideshow-20261214/catalogue-check.json": "82567752e8a6d11931afafd71b6a8f7af2a0fc665e5a1c24b392dd41bab39a63",
     "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log": "ac7bf4adc3d04cd19cdef4e76968265624257321c4a133234006329cdb5e3292",
     "docs/art-generation/sideshow-20261214/browser/browser-report.json": "6fc37e257490f1db49d5c6958706d99b8eeed7a8b0c2699adb48e47fa1138518",
-    "docs/art-generation/sideshow-20261214/browser/visual-review.json": "a4d5b0a7b903f5ff7cdf73752f727886421330d3dd747d350a3844c8078d2c22"
+    "docs/art-generation/sideshow-20261214/browser/visual-review.json": "a4d5b0a7b903f5ff7cdf73752f727886421330d3dd747d350a3844c8078d2c22",
+    "docs/art-generation/sideshow-20261214/qa-summary.json": "6c9344afc696a14378f87541c878851731370c4480074d4985efc8d771c44cd9",
+    "docs/art-generation/sideshow-20261214/qa.log": "99265c47c566b69d638c451a3b684592126441546bb6e863be38850612f27443"
   },
   "integration": {
     "campaignAppearanceFamilies": 4,
@@ -627,7 +640,7 @@
       }
     ],
     "productionRowCount": 23,
-    "qaScope": "Fichiers natifs, revue visuelle bornée, activation du catalogue, 495 tests Node et 10 contrôles Chromium réussis ; build interrompu, relance isolée attendue.",
+    "qaScope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
     "evidenceFiles": [
       "docs/art-generation/sideshow-20261214/native-files.json",
       "docs/art-generation/sideshow-20261214/visual-review.md",
@@ -635,20 +648,22 @@
       "docs/art-generation/sideshow-20261214/catalogue-check.json",
       "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log",
       "docs/art-generation/sideshow-20261214/browser/browser-report.json",
-      "docs/art-generation/sideshow-20261214/browser/visual-review.json"
+      "docs/art-generation/sideshow-20261214/browser/visual-review.json",
+      "docs/art-generation/sideshow-20261214/qa-summary.json",
+      "docs/art-generation/sideshow-20261214/qa.log"
     ]
   },
   "currentQa": {
     "campaign": "sideshow-2026-12-14",
     "asOf": "2026-12-14",
-    "complete": false,
-    "scope": "Fichiers natifs, revue visuelle bornée, activation du catalogue, 495 tests Node et 10 contrôles Chromium réussis ; build interrompu, relance isolée attendue.",
+    "complete": true,
+    "scope": "495 tests Node, 10 contrôles Chromium et les deux builds complets réussis ; 6 327 images construites rehachées et 102 fichiers core comparés. La revue canonique garde son périmètre propre.",
     "node": {
       "tests": 495,
       "passed": 495,
       "failed": 0,
       "skipped": 0,
-      "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+      "evidence": "docs/art-generation/sideshow-20261214/qa.log"
     },
     "browser": {
       "checks": 10,
@@ -657,15 +672,51 @@
       "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
     },
     "build": {
-      "status": "pending-isolated-retry",
-      "previousExitCode": 137,
-      "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+      "status": "passed",
+      "standalone": {
+        "pass": true,
+        "artFiles": 6327
+      },
+      "cainos": {
+        "pass": true,
+        "artFiles": 6327,
+        "artBytes": 3678241666,
+        "artVersion": "5aaa6429843d1bce",
+        "allBuiltArtHashed": true,
+        "coreFilesCompared": 102
+      },
+      "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json"
+    },
+    "evidence": "docs/art-generation/sideshow-20261214/qa-summary.json",
+    "previousAttempt": {
+      "campaign": "sideshow-2026-12-14",
+      "asOf": "2026-12-14",
+      "complete": false,
+      "scope": "Essai antérieur conservé : tests Node réussis, build interrompu avec code 137 avant la relance finale.",
+      "node": {
+        "tests": 495,
+        "passed": 495,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+      },
+      "browser": {
+        "checks": 10,
+        "passed": 10,
+        "javascriptErrors": 0,
+        "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+      },
+      "build": {
+        "status": "pending-isolated-retry",
+        "previousExitCode": 137,
+        "evidence": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+      }
     }
   },
   "summaryCells": {
     "H2": "Version 0.7.0 · suivi Sideshow · 14 décembre 2026",
     "H9": "29 arènes : 20 partagées et 9 crossovers",
-    "H13": "495 tests Node réussis",
+    "H13": "495 tests Node · 2 builds complets réussis",
     "H14": "Chromium : 10 contrôles · 0 erreur JavaScript",
     "H16": "10 dessins de personnage · 2 peintures du train",
     "H17": "4 tenues de campagne + 1 tenue pour invité existant",
@@ -677,6 +728,16 @@
       "name": "production-guest.png",
       "sheetName": "Production",
       "range": "A4079:F4084"
+    },
+    {
+      "name": "qa-final.png",
+      "sheetName": "QA",
+      "range": "A2554:F2557"
+    },
+    {
+      "name": "qa-final-detail.png",
+      "sheetName": "QA",
+      "range": "G2554:I2557"
     }
   ]
 }
