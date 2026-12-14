@@ -214,6 +214,8 @@
 .selection-show .stage-thumbnail[data-theme="softballfield"] { background-position: 0% 100%; }
 .selection-show .stage-thumbnail[data-theme="memoryfracture"] { background-position: 20% 100%; }
 .selection-show .stage-thumbnail[data-theme="abstractionthreshold"] { background-position: 40% 100%; }
+.selection-show .stage-thumbnail[data-theme="sideshowtrain"] { background-image: url("../assets/encore/stages/sideshowtrain/scene-20261214.png"); background-size: cover; background-position: center; }
+.selection-show .stage-thumbnail[data-theme="sideshowroof"] { background-image: url("../assets/encore/stages/sideshowroof/scene-20261214.png"); background-size: cover; background-position: center; }
 .selection-show .stage-frame { overflow: hidden; border-radius: 2px; }
 /* A new reel fades in with its entire original frame visible. */
 .selection-show .stage-projector[data-reel="left"] canvas { animation: show-reel-left .32s ease-out both; }

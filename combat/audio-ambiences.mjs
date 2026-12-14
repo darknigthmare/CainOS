@@ -3,6 +3,7 @@
  * These textures describe the game's spaces; they are not canonical sound cues.
  * Each cycle is finite and uses at most four voices. There is no engine RNG.
  */
+import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
 const freeze = value => {
   if (value && typeof value === 'object') {
     Object.values(value).forEach(freeze);
@@ -20,6 +21,16 @@ const ambience = (id, title, description, periodSeconds, layers) => ({
   id, title, description, periodSeconds, layers,
   provenance: 'Ambiance procédurale originale Encore ; aucun enregistrement de la série.',
 });
+const sideshowAmbiences = {
+  sideshowtrain: ambience('sideshowtrain', 'Boiseries en mouvement', 'Un roulement sourd et deux petits chocs de rail dans le wagon ; création sonore Encore.', 6.6, [
+    air(195, 175, 2.4, 0, 'lowpass', .016), tone(135, 75, .10, 2.7, 'triangle', .009),
+    tone(158, 89, .10, 3.02, 'triangle', .007), air(320, 260, 1.6, 4.2, 'lowpass', .011),
+  ]),
+  sideshowroof: ambience('sideshowroof', 'Vent sur les wagons', 'Deux passages de vent et une vibration métallique espacée au-dessus du convoi ; création sonore Encore.', 8.6, [
+    air(780, 1650, 2.2, 0, 'bandpass', .017, .5), tone(185, 97, .24, 2.8, 'triangle', .009),
+    air(1700, 920, 2.1, 4.5, 'bandpass', .014, .5),
+  ]),
+};
 export const AUDIO_AMBIENCES = freeze({
   bigtop: ambience('bigtop', 'Toile et charpente', 'Un souffle sous la toile et un léger grincement de charpente.', 7.4, [
     air(340, 570, 1.9, 0, 'lowpass', .020), tone(116, 83, .38, 2.2, 'triangle', .014), air(720, 390, 1.3, 4.5, 'bandpass', .016, .6),
@@ -102,5 +113,6 @@ export const AUDIO_AMBIENCES = freeze({
   abstractionthreshold: ambience('abstractionthreshold', 'Résonance de la faille', 'Deux oscillations graves espacées et un souffle faible ; création sonore originale Encore.', 11.9, [
     tone(64, 62, 2.6, 0, 'sine', .009), air(310, 190, 2.0, 4.3, 'lowpass', .009), tone(96, 94, 1.7, 8.0, 'triangle', .005),
   ]),
+  ...Object.fromEntries(SIDESHOW_STAGES.map(({ id }) => [id, sideshowAmbiences[id]])),
 });
 export const AMBIENCE_STAGE_IDS = Object.freeze(Object.keys(AUDIO_AMBIENCES));

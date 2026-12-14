@@ -1,4 +1,5 @@
 import { AUDIO_AMBIENCES } from './audio-ambiences.mjs';
+import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
 export { AUDIO_AMBIENCES } from './audio-ambiences.mjs';
 
 /** Original procedural arrangements for Encore. No recording or series score. */
@@ -6,6 +7,12 @@ const major = [0, 2, 4, 5, 7, 9, 11], minor = [0, 2, 3, 5, 7, 8, 10];
 const theme = (id, title, bpm, root, scale, melody, bass, waveform = 'triangle', swing = 0) => Object.freeze({
   id, title, bpm, root, scale: Object.freeze([...scale]), melody: Object.freeze(melody),
   bass: Object.freeze(bass), waveform, swing, provenance: 'Composition procédurale originale Encore',
+});
+const sideshowThemes = Object.freeze({
+  sideshowtrain: theme('sideshowtrain', 'Billets pour le prochain duel', 112, 55, major,
+    [0, 2, null, 4, 2, 1, null, 3, 5, 3, 4, null, 2, 1, 3, 0], [0, 4, 0, 3], 'triangle', .12),
+  sideshowroof: theme('sideshowroof', 'En tête du convoi', 138, 50, minor,
+    [0, 4, 1, 3, null, 5, 4, 2, 6, 4, 3, null, 1, 2, 4, 0], [0, 3, 5, 4], 'triangle', .04),
 });
 export const AUDIO_THEMES = Object.freeze({
   bigtop: theme('bigtop', 'Rideau de pixels', 124, 60, major, [0, 2, 4, 6, 4, null, 1, 3, 5, 4, 2, null, 1, 2, 4, 0], [0, 3, 4, 2], 'triangle', .08),
@@ -35,6 +42,7 @@ export const AUDIO_THEMES = Object.freeze({
   softballfield: theme('softballfield', 'Sous les projecteurs', 108, 55, major, [0, 2, 4, null, 3, 1, 2, null, 4, 5, 3, null, 2, 4, 1, 0], [0, 3, 4, 1], 'triangle', .035),
   memoryfracture: theme('memoryfracture', 'Éclats de mémoire', 84, 57, minor, [0, null, 4, 2, null, 1, null, 5, 3, null, 6, 4, null, 2, 1, null], [0, 5, 3, 1], 'sine', .02),
   abstractionthreshold: theme('abstractionthreshold', 'Au seuil du silence', 72, 43, [0, 1, 3, 5, 7, 8, 10], [0, null, null, 1, 4, null, 2, null, 5, null, 3, null, 1, null, 0, null], [0, 1, 4, 5], 'triangle'),
+  ...Object.fromEntries(SIDESHOW_STAGES.map(({ id }) => [id, sideshowThemes[id]])),
 });
 
 // [frequency, end frequency, seconds, delay, waveform, amplitude].

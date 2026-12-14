@@ -1,7 +1,8 @@
 import { FIGHTERS, STAGES, DEDICATED_STAGES, COSTUMES } from './data.mjs';
 import { getStoryRoute } from './stories.mjs';
 import { getTournamentRival } from './tournament-lore.mjs';
-import { PRE_ABSTRACTION_FIGHTER_IDS, PRE_ABSTRACTION_STAGE_IDS } from './catalog-history.mjs';
+import { PRE_ABSTRACTION_FIGHTER_IDS, PRE_ABSTRACTION_STAGE_IDS,
+  PRE_SIDESHOW_FIGHTER_IDS, PRE_SIDESHOW_STAGE_IDS } from './catalog-history.mjs';
 
 /**
  * JSON checkpoints for Encore's multi-encounter programmes. A checkpoint is
@@ -329,6 +330,13 @@ export function validateProgram(value, roster = FIGHTERS, stages = STAGES, varia
       || !Array.isArray(value.results) || value.results.length > 10) fail('Le point de reprise est corrompu.');
   const contexts = [{ roster, stages, legacyTournament: false }];
   if (roster === FIGHTERS && stages === STAGES) {
+    // The 27-stage release already had the ten abstraction fighters. Preserve
+    // its complete seeded draw, continuation and retry after adding Sideshow.
+    contexts.push({
+      roster: PRE_SIDESHOW_FIGHTER_IDS.map(id => FIGHTERS.find(fighter => fighter.id === id)),
+      stages: PRE_SIDESHOW_STAGE_IDS.map(id => STAGES.find(stage => stage.id === id)),
+      legacyTournament: false,
+    });
     const previousRoster = PRE_ABSTRACTION_FIGHTER_IDS.map(id => FIGHTERS.find(fighter => fighter.id === id));
     const previousFullStages = PRE_ABSTRACTION_STAGE_IDS.map(id => STAGES.find(stage => stage.id === id));
     const originalRoster = FIGHTERS.filter(fighter => ORIGINAL_FIGHTER_IDS.has(fighter.id));

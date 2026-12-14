@@ -304,7 +304,18 @@ function falseExit(ctx) {
 }
 
 export const REVIEWED_SCENERY_IDS = Object.freeze(['backstage', 'spudsy', 'kingdom']);
-const painters = Object.freeze({ backstage: hallway, spudsy, kingdom, falseexit: falseExit });
+// These arenas have no historical planes to recover. A failed native painting
+// keeps a neutral, identified surface instead of borrowing the circus set.
+function unavailableSideshowScene(ctx, name, background) {
+  rect(ctx, 0, 0, 1280, SCENERY_FLOOR, background);
+  text(ctx, name, 640, 205, 24, '#ede4d6');
+  text(ctx, 'Décor non chargé', 640, 241, 17, '#c6b8a5');
+}
+const painters = Object.freeze({
+  backstage: hallway, spudsy, kingdom, falseexit: falseExit,
+  sideshowtrain: ctx => unavailableSideshowScene(ctx, 'Sideshow · Le wagon des passagers', '#382619'),
+  sideshowroof: ctx => unavailableSideshowScene(ctx, 'Sideshow · Le toit du train', '#433738'),
+});
 
 /** Return false for scenes still rendered by their existing, scoped drawing. */
 export function drawStageScenery(ctx, stage) {

@@ -4,6 +4,7 @@
  * planes remain available as fallback when a new file is not in the art pack.
  */
 import { COMPLETED_STAGE_SCENES } from './stage-scenes-completion-20261127.mjs';
+import { SIDESHOW_STAGE_SCENES } from './sideshow-stages-20261214.mjs';
 export const REBUILT_STAGE_SCENES = Object.freeze({
   falseexit: Object.freeze({
     path: '../assets/encore/stages/falseexit/scene-20261127.png',
@@ -29,4 +30,5 @@ export const REBUILT_STAGE_SCENES = Object.freeze({
     sourceUrl: 'https://www.youtube.com/watch?v=Q9KWcWKo2T8',
   }),
   ...COMPLETED_STAGE_SCENES,
+  ...SIDESHOW_STAGE_SCENES,
 });

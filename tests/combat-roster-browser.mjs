@@ -13,6 +13,8 @@ import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { FIGHTERS, STAGES, getDedicatedStage, rosterForMode } from '../combat/data.mjs';
 import { GAME_VERSION, SAVE_KEY, REPLAY_KEY, replayRulesVersion, validateReplay } from '../combat/session.mjs';
+import { PRE_SIDESHOW_STAGE_IDS } from '../combat/catalog-history.mjs';
+import { SIDESHOW_STAGES } from '../combat/sideshow-stages-20261214.mjs';
 
 let playwright;
 try { playwright = await import('playwright'); }
@@ -131,7 +133,8 @@ async function completeWithKeyboard() {
 }
 
 try {
-  assert.equal(GAME_VERSION, '0.7.0'); assert.equal(FIGHTERS.length, 64); assert.equal(STAGES.length, 27);
+  assert.equal(GAME_VERSION, '0.7.0'); assert.equal(FIGHTERS.length, 64);
+  assert.deepEqual(STAGES.map(stage => stage.id), [...PRE_SIDESHOW_STAGE_IDS, ...SIDESHOW_STAGES.map(stage => stage.id)]);
   browser = await playwright.chromium.launch({ headless: true, executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined, args: ['--no-sandbox', '--disable-dev-shm-usage', '--single-process', '--no-zygote'] });
   report.browserVersion = browser.version();
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true, serviceWorkers: 'block' });

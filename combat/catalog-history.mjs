@@ -12,3 +12,13 @@ export const PRE_ABSTRACTION_STAGE_IDS = Object.freeze([
   'falseexit','undermap','barnoir','softballfield',
 ]);
 
+/** The complete 64-fighter / 27-stage release published before Sideshow. */
+export const PRE_SIDESHOW_FIGHTER_IDS = Object.freeze([
+  ...PRE_ABSTRACTION_FIGHTER_IDS,
+  'cellarabstraction', 'aquaticabstraction', 'abstractedjax', 'abstractedqueenie', 'abstractedribbit',
+  'originalabstractedpomni', 'originalabstractedragatha', 'originalabstractedgangle', 'originalabstractedkinger', 'originalabstractedzooble',
+]);
+export const PRE_SIDESHOW_STAGE_IDS = Object.freeze([
+  ...PRE_ABSTRACTION_STAGE_IDS, 'memoryfracture', 'abstractionthreshold',
+]);
+
