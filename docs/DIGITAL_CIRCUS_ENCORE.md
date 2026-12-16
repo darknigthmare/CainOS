@@ -1559,3 +1559,6 @@ File de production exploitable : [CSV des états de costumes absents](bible/COMB
 [Couverture crossover invités et abstractions](bible/COMBAT_CROSSOVER_GUEST_ABSTRACTION_COVERAGE_2026-12-16.csv) : 46 invités et 10 abstractions supplémentaires, aucun dossier crossover identifié. Ne pas traiter les 1512 combinaisons théoriques comme des manquants obligatoires ; projections et abstractions exigent une justification particulière.
 
 [Registre maître des lots](bible/COMBAT_PRODUCTION_MASTER_LOTS_2026-12-16.csv) : 2308 cibles de la file prioritaire provisoire, 380 demandes suspendues et 60 doublons confirmés ; les cinq candidats Sideshow, 21 familles Max et dix résidents Originals sont suivis séparément avec unités distinctes. Les matrices crossover facultatives ne gonflent pas les manquants obligatoires.
+
+### Correctif de présentation des invités
+Les 46 invités ont désormais un motif partagé entre projectile-art et render-presentation via guest-projectile-motifs.mjs. Les 11 motifs réutilisent des fichiers existants. Trois tests de contrat sont écrits (registre, couverture, parité du fallback et réflexion), non exécutés dans cette passe. Les pièges restent inchangés. Cette correction remplace le constat historique de registre limité à FIGHTERS pour les projectiles invités.
