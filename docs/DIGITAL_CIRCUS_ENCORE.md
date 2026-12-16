@@ -1541,3 +1541,5 @@ File de production exploitable : [CSV des états de costumes absents](bible/COMB
 [File archives et décors](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_STAGES_2026-12-16.csv) : 814 cibles candidates, dont 24 couches de décors. Les identités d'archives doivent être qualifiées avant génération (alias, projection, override, abstraction, costume ou combattant) ; ne pas additionner aveuglément aux autres files.
 
 [Qualification des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_TRIAGE_2026-12-16.csv) : classification préliminaire des 814 lignes par identité invitée, alias, override, projection ou décor. Les archives non reconnues restent à qualifier ; aucune suppression automatique.
+
+[Qualification détaillée des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_QUALIFIED_2026-12-16.csv) : les 28 identités restantes sont classées selon les annexes de réconciliation. Les abstractions ont des dossiers dédiés à comparer ; props, effets et projections ne nécessitent pas automatiquement dix poses. Classification de production, pas validation visuelle.
