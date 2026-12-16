@@ -1533,3 +1533,5 @@ Référence PR 18 : 110 combattants libres, 64 campagnes, 599 costumes libres, 3
 Ordre de production proposé : (1) vérifier les cinq candidats Sideshow et les références visuelles, (2) compléter les décors officiels et les accessoires attestés, (3) individualiser les kits des résidents et rivaux prioritaires, (4) compléter les illustrations et poses, (5) valider les dix avatars Originals comme résidents humains fictifs avant génération. Les Originals (10 résidents, 20 arènes, 20 ennemis, 20 boss, 30 costumes) restent des propositions non canoniques, non implémentées. Les abstractions proposées ne sont pas incluses automatiquement dans le roster.
 
 Critère de clôture : référence, fichier, identité stable, raccordement, contrôle visuel et test en jeu distincts. Le classeur historique reste à synchroniser. Aucun nouveau test exécuté dans cette passe documentaire.
+
+File de production exploitable : [CSV des états de costumes absents](bible/COMBAT_PRODUCTION_QUEUE_COSTUMES_2026-12-16.csv), 1304 lignes calculées sur 490 dossiers du manifeste. Absence de fichier dédié, pas nécessairement absence de rendu en jeu.
