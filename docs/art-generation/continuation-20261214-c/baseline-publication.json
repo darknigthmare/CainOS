@@ -1,0 +1,25 @@
+{
+  "schema": "encore-baseline-publication/1",
+  "asOf": "2026-12-14",
+  "repository": "darknigthmare/CainOS",
+  "pullRequest": 18,
+  "branch": "feat/sideshow-assets-20261214",
+  "userConfirmation": "User explicitly confirmed publication and continuation in this conversation.",
+  "transport": "GitHub connector Git data API; direct git push lacked configured credentials.",
+  "previousRemoteHead": "e7de9f0a8f20d3c80253e9d43cb7e5ed12166025",
+  "snapshots": [
+    {
+      "localCommit": "3fa88720e2fd6681dce9364fec3ef4af1f5aa376",
+      "publishedCommit": "a6be32b53dded0ff10a276d4ac085c61aab1c4a9",
+      "tree": "242ff14ac949f00738299e842baef4a1df0eb912"
+    },
+    {
+      "localCommit": "7b9a918d34b357774f414432cd92425deed6b33e",
+      "publishedCommit": "fcaadcc495bf4f698bfd1431c0817445954ad772",
+      "tree": "3f8081d3c83afeaf0f6b0d38ae0cf825fd5d4f1c"
+    }
+  ],
+  "evidence": "Every uploaded blob matched its local Git SHA; both API-created tree SHAs matched the original local snapshots. PR head was read back as fcaadcc495bf4f698bfd1431c0817445954ad772. No force update or main merge.",
+  "localReconciliation": "Exact remote commit objects reconstructed and SHA-verified from GitHub metadata; the working tree and index contents were preserved. Original local commits retained under backup/local-continuation-b-20261214.",
+  "draft": true
+}

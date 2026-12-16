@@ -1,0 +1,82 @@
+{
+  "schema": "encore-continuation-catalogue/1",
+  "createdAt": "2026-12-14T14:23:32.101Z",
+  "baselineCommit": "fcaadcc495bf4f698bfd1431c0817445954ad772",
+  "historicalArtworkPreserved": true,
+  "preservationMethod": "The current bytes of every historical image reproduce the exact previous ART_VERSION digest over sorted paths plus file bytes.",
+  "previousArtFiles": 6338,
+  "artFiles": 6347,
+  "previousArtBytes": 3695767581,
+  "artBytes": 3709712590,
+  "addedBytes": 13945009,
+  "previousArtVersion": "56330c38f8faf3f0",
+  "recomputedPreviousArtVersion": "56330c38f8faf3f0",
+  "artVersion": "81d2e022071ccc22",
+  "offlineVersion": "0.7.0-d912d3858eed",
+  "nativeReceiptSHA256": "cda5f1c4f5189e49b196fe2a1a575cfcb27fb28bcd4ac360fe92c77dc9635dd7",
+  "addedArt": [
+    "../assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+    "../assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png",
+    "../assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+    "../assets/encore/base-costumes/series-20261214-evilorbsman/stance.png",
+    "../assets/encore/base-costumes/sideshow-ganglebroom/selection.png",
+    "../assets/encore/base-costumes/sideshow-ganglebroom/stance.png",
+    "../assets/encore/stages/pillowfort/scene-20261214-c.png",
+    "../assets/encore/stages/presidentoffice/scene-20261214-c.png",
+    "../assets/encore/stages/traincanyon/scene-20261214-c.png"
+  ],
+  "counts": {
+    "ALL_STAGES": 99,
+    "ARCHIVE": 184,
+    "BASE_SPRITE_COSTUMES": 97,
+    "BASE_SPRITE_GUEST_COSTUMES": 6,
+    "COMBAT_COSTUMES": 599,
+    "COMBAT_FIGHTERS": 110,
+    "COSTUMES": 581,
+    "COSTUME_ADDITIONS": 45,
+    "CROSSOVER_COSTUMES": 465,
+    "DEDICATED_STAGES": 64,
+    "FIGHTERS": 64,
+    "MODES": 9,
+    "MOVES": 640,
+    "MOVE_SLOTS": 10,
+    "ROSTER_ARCHIVE": 184,
+    "SOURCES": 187,
+    "STAGES": 35,
+    "VARIANTS": 52
+  },
+  "historicalPrefixes": {
+    "campaignCostumes": 580,
+    "freeCostumes": 596,
+    "arenas": 32,
+    "fightersAndKitsUnchanged": true,
+    "exactObjectHashesMatched": true
+  },
+  "archiveCorrections": [
+    {
+      "id": "evilkinger",
+      "appearance": "series-20261214-coachdictatorer",
+      "selection": "../assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+      "stance": "../assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png"
+    },
+    {
+      "id": "rivalbaseballkinger",
+      "appearance": "series-20261214-coachdictatorer",
+      "selection": "../assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+      "stance": "../assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png"
+    },
+    {
+      "id": "evilorbsman",
+      "appearance": "series-20261214-evilorbsman",
+      "selection": "../assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+      "stance": "../assets/encore/base-costumes/series-20261214-evilorbsman/stance.png"
+    },
+    {
+      "id": "rivalbaseballpinkgiant",
+      "appearance": "series-20261214-evilorbsman",
+      "selection": "../assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+      "stance": "../assets/encore/base-costumes/series-20261214-evilorbsman/stance.png"
+    }
+  ],
+  "visualFidelityScope": "Technical presence and identity preservation only. Native visual review and reference limits are recorded separately."
+}

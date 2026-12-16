@@ -1,0 +1,295 @@
+{
+  "schema": "encore-continuation-20261214-c-tracker-preparation/v1",
+  "asOf": "2026-12-14",
+  "status": "preparation-only",
+  "authoringStatus": "No workbook imported, edited or exported for continuation C. Only verified B reference views have been reused in scratch.",
+  "baseline": {
+    "commit": "fcaadcc495bf4f698bfd1431c0817445954ad772",
+    "commitNote": "Exact published B commit supplied by parent; identical tree to original local 7b9a918d34b357774f414432cd92425deed6b33e.",
+    "workbookSHA256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477",
+    "trackerSHA256": "cab0e7b6411893ef8c025c665d175b24cb04286b1594ec0bfedadb65a5b6ed20",
+    "preservedSheets": 14,
+    "preservedFormulas": 42,
+    "productionRows": 4114,
+    "qaRows": 2562,
+    "stageRows": 32,
+    "sourceRows": 233,
+    "historicalPrefixes": {
+      "campaignCostumes": 580,
+      "combatCostumes": 596,
+      "stages": 32
+    },
+    "tree": "3f8081d3c83afeaf0f6b0d38ae0cf825fd5d4f1c",
+    "publicationReceipt": "docs/art-generation/continuation-20261214-c/baseline-publication.json"
+  },
+  "plannedCounts": {
+    "fighters": 64,
+    "combatFighters": 110,
+    "campaignCostumes": 581,
+    "combatCostumes": 599,
+    "stages": 35,
+    "offlineImages": 6347,
+    "baseOnlyFamiliesAcrossModes": 103,
+    "costumeAdditions": 64,
+    "circusStaticPngs": 533,
+    "archiveVariants": 52,
+    "crossovers": 465
+  },
+  "plannedAdditions": {
+    "appearanceFamilies": 3,
+    "campaignAppearanceFamilies": 1,
+    "guestAppearanceFamilies": 2,
+    "newFighters": 0,
+    "characterPngs": 6,
+    "stagePngs": 3,
+    "productionRows": 23,
+    "stageRows": 3,
+    "sourceRows": 8,
+    "coreQaRows": 9
+  },
+  "appearances": [
+    {
+      "id": "series-20261214-coachdictatorer",
+      "owner": "evilkinger",
+      "aliases": [
+        "evilkinger",
+        "rivalbaseballkinger"
+      ],
+      "sourceReviewOwner": "official_references_c",
+      "sourceUrl": "https://www.youtube.com/watch?v=L4p2gN2CzsA&t=1260s",
+      "status": "native-files-and-review-pending",
+      "plannedFiles": [
+        "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+        "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png"
+      ]
+    },
+    {
+      "id": "series-20261214-evilorbsman",
+      "owner": "evilorbsman",
+      "aliases": [
+        "evilorbsman",
+        "rivalbaseballpinkgiant"
+      ],
+      "sourceReviewOwner": "official_references_c",
+      "sourceUrl": "https://www.youtube.com/watch?v=L4p2gN2CzsA&t=1260s",
+      "status": "native-files-and-review-pending",
+      "plannedFiles": [
+        "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+        "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png"
+      ]
+    },
+    {
+      "id": "sideshow-ganglebroom",
+      "owner": "gangle",
+      "aliases": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=45s",
+      "additionalSourceUrl": "https://www.youtube.com/watch?v=9LxtGUJ-M2o&t=80s",
+      "status": "native-files-and-review-pending",
+      "observedTraits": [
+        "Masque blanc triste, ouvertures noires, rubans rouges.",
+        "Balai à manche brun clair droit et tête rectangulaire grise à fibres courtes, distinct d’un balai en paille."
+      ],
+      "scope": "Deux dessins statiques avec accessoire. Aucun nouveau personnage, costume de sorcière, vol ni mécanique de combat.",
+      "plannedFiles": [
+        "assets/encore/base-costumes/sideshow-ganglebroom/selection.png",
+        "assets/encore/base-costumes/sideshow-ganglebroom/stance.png"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "pillowfort",
+      "sourceUrl": "https://www.youtube.com/watch?v=DMNlzf8PiEM&t=1550s",
+      "sourceFile": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M17.jpg",
+      "timeRangeSeconds": [
+        1530,
+        1550
+      ],
+      "additionalExteriorTimeSeconds": 1590,
+      "observedTraits": [
+        "Ouverture formée de coussins colorés, intérieur sombre.",
+        "CRT visible au fond derrière Kinger."
+      ],
+      "scope": "Aire jouable et architecture hors ouverture adaptées ; ne pas inventer une grande salle technique.",
+      "status": "native-scene-and-review-pending",
+      "plannedFile": "assets/encore/stages/pillowfort/scene-20261214-c.png"
+    },
+    {
+      "id": "presidentoffice",
+      "sourceUrl": "https://www.youtube.com/watch?v=L4p2gN2CzsA&t=360s",
+      "sourceFiles": [
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M3.jpg",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M4.jpg"
+      ],
+      "observedTraits": [
+        "Murs crème moulurés, porte à fronton triangulaire, bibliothèque claire.",
+        "Bureau brun sculpté, chaise noire, fenêtres avec rideaux dorés, drapeau américain et parquet."
+      ],
+      "scope": "Bureau distinct de caoffice. Cadrage latéral et dégagement de la piste adaptés ; aucun plan architectural intégral revendiqué.",
+      "status": "native-scene-and-review-pending",
+      "plannedFile": "assets/encore/stages/presidentoffice/scene-20261214-c.png"
+    },
+    {
+      "id": "traincanyon",
+      "sourceUrl": "https://www.youtube.com/watch?v=HiV4mL3h-eg&t=345s",
+      "sourceFiles": [
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M7.jpg",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M8.jpg"
+      ],
+      "timeRangeSeconds": [
+        345,
+        400
+      ],
+      "observedTraits": [
+        "Sol sableux doré sous un pont ferroviaire métallique sombre à grandes arches et diagonales.",
+        "Mesas et falaises ocre à l’horizon, ombres obliques, ciel chaud orangé et violet."
+      ],
+      "scope": "Lieu absent du catalogue des 32 stages. Distinct du wagon, du toit et de la route de confiseries de Candy Canyon. Géométrie jouable recomposée ; aucun théâtre ajouté.",
+      "status": "native-scene-and-review-pending",
+      "plannedFile": "assets/encore/stages/traincanyon/scene-20261214-c.png"
+    }
+  ],
+  "inspectedReferenceFiles": [
+    {
+      "path": "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/train7-07.jpg",
+      "bytes": 23127,
+      "sha256": "22fce3179ea9a08afb200031f374fe699a703ced8ee1950324da9cc24783ab22",
+      "size": [
+        384,
+        216
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/train7-08.jpg",
+      "bytes": 23676,
+      "sha256": "966aa028b8dcb8b3552f5e1caaf24612a5b046d260f6434c72bc0d22d7e838b5",
+      "size": [
+        384,
+        216
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/train13-06.jpg",
+      "bytes": 12938,
+      "sha256": "c36ea67effe7e8b82214011010b9631b0309d831746ec42a332d84af8a9acef8",
+      "size": [
+        384,
+        216
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M17.jpg",
+      "bytes": 57250,
+      "sha256": "88362c48efdd8ea4ec3546d0613393f0805a463b5d033944ad5673085595865c",
+      "size": [
+        960,
+        540
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M3.jpg",
+      "bytes": 56463,
+      "sha256": "fa631a612140c210cf53d12aa4d3fb92e23a2c4ae9c66f84b9bef35f13324387",
+      "size": [
+        960,
+        540
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M4.jpg",
+      "bytes": 62641,
+      "sha256": "9afddcb3ff43d18cde545c17b022b8b0cc25d62c885386daa73b9287119ad97f",
+      "size": [
+        960,
+        540
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M7.jpg",
+      "bytes": 52064,
+      "sha256": "be0b6a9d93fcb93c0fc4a127be6ad7ad3b65af76e473d6428dbbabe0c0e6d785",
+      "size": [
+        960,
+        540
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    },
+    {
+      "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M8.jpg",
+      "bytes": 53957,
+      "sha256": "a6be55c237a58b1a0608d0e70d98daabd47ccf086262daa7fb3ad98e68f0cc95",
+      "size": [
+        960,
+        540
+      ],
+      "visuallyInspected": true,
+      "role": "Source only; not a new game asset"
+    }
+  ],
+  "sourceReceipts": [
+    "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-storyboard-sources.json",
+    "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-storyboard-sources.json",
+    "/workspace/scratch/c77397fbf738/stage_refs/storyboard-sources.json"
+  ],
+  "pendingEvidence": [
+    "native-files.json",
+    "sources.json",
+    "visual-review.md",
+    "catalogue-check.json",
+    "references/storyboard-sources.json",
+    "qa.log",
+    "qa-summary.json",
+    "browser/browser-report.json",
+    "build/build-verification.json"
+  ],
+  "qa": {
+    "status": "not-executed-by-this-preparation",
+    "coreIds": [
+      "CONT14C-NATIVE",
+      "CONT14C-VISUAL",
+      "CONT14C-CATALOGUE",
+      "CONT14C-ALIASES",
+      "CONT14C-SOURCES",
+      "CONT14C-NODE",
+      "CONT14C-BROWSER",
+      "CONT14C-BUILD",
+      "CONT14C-CANONICAL"
+    ],
+    "historicalAttemptRows": "Append only for actually executed attempts; do not require or fabricate a failed first attempt.",
+    "gameQaRerun": false
+  },
+  "workbookPlan": {
+    "script": "scripts/update-combat-workbook-continuation-20261214-c.mjs",
+    "packet": "docs/art-generation/continuation-20261214-c/tracker-continuation.json",
+    "outputDirectory": "/tmp/cainos-continuation-c-workbook",
+    "imports": {
+      "authoring": 1,
+      "finalVerificationAndAllRenders": 1,
+      "separateBaselineImport": 0
+    },
+    "summaryH14Template": "Chromium : {artChecks} contrôles art · {buildChecks} contrôles builds",
+    "renderReuse": "Only unchanged B baseline references; final C views will be rendered from the fully reimported C export.",
+    "publication": "No Git writes; publish staged files only after native comparison, formula checks and visual inspection.",
+    "summaryH9": "35 arènes : 26 hors crossover · 9 crossovers",
+    "aliasPresentationCriteria": "Largeur et ancrage identiques entre défaut, alias d’archives et tenue sélectionnée ; priorité de frame.visual.anchorX conservée."
+  },
+  "limitations": [
+    "Les références sont des vues publiées ; les parties masquées et les mesures complètes ne sont pas certifiées.",
+    "Une paire statique ne constitue pas un cycle d’animation.",
+    "Aucun résultat de la campagne B ne devient un test courant de C.",
+    "Tous les compteurs de C sont prévisionnels jusqu’au packet final lié au runtime et aux neuf PNG."
+  ]
+}

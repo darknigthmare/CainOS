@@ -1,0 +1,102 @@
+{
+  "schema": "encore-continuation-catalogue/1",
+  "createdAt": "2026-12-14T13:00:41.772Z",
+  "baselineCommit": "e7de9f0a8f20d3c80253e9d43cb7e5ed12166025",
+  "historicalArtworkPreserved": true,
+  "preservationMethod": "The current bytes of every historical image reproduce the exact previous ART_VERSION digest over sorted paths plus file bytes.",
+  "previousArtFiles": 6327,
+  "artFiles": 6338,
+  "previousArtBytes": 3678241666,
+  "artBytes": 3695767581,
+  "addedBytes": 17525915,
+  "previousArtVersion": "5aaa6429843d1bce",
+  "recomputedPreviousArtVersion": "5aaa6429843d1bce",
+  "artVersion": "56330c38f8faf3f0",
+  "offlineVersion": "0.7.0-1b58a38efb46",
+  "nativeReceiptSHA256": "a28fa8ab60e80481c642017e468709ccf25d5639eb060c552880694b70349d7d",
+  "addedArt": [
+    "../assets/encore/base-costumes/sideshow-eviljax/selection.png",
+    "../assets/encore/base-costumes/sideshow-eviljax/stance.png",
+    "../assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+    "../assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+    "../assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+    "../assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+    "../assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+    "../assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png",
+    "../assets/encore/stages/caoffice/scene-20261214-b.png",
+    "../assets/encore/stages/pomniroom/scene-20261214-b.png",
+    "../assets/encore/stages/therapyroom/scene-20261214-b.png"
+  ],
+  "counts": {
+    "ALL_STAGES": 96,
+    "ARCHIVE": 184,
+    "BASE_SPRITE_COSTUMES": 96,
+    "BASE_SPRITE_GUEST_COSTUMES": 4,
+    "COMBAT_COSTUMES": 596,
+    "COMBAT_FIGHTERS": 110,
+    "COSTUMES": 580,
+    "COSTUME_ADDITIONS": 45,
+    "CROSSOVER_COSTUMES": 465,
+    "DEDICATED_STAGES": 64,
+    "FIGHTERS": 64,
+    "MODES": 9,
+    "MOVES": 640,
+    "MOVE_SLOTS": 10,
+    "ROSTER_ARCHIVE": 184,
+    "SOURCES": 181,
+    "STAGES": 32,
+    "VARIANTS": 52
+  },
+  "historicalPrefixes": {
+    "campaignCostumes": 579,
+    "freeCostumes": 592,
+    "arenas": 29,
+    "fightersAndKitsUnchanged": true,
+    "exactObjectHashesMatched": true
+  },
+  "archiveCorrections": [
+    {
+      "id": "eviljax",
+      "appearance": "sideshow-eviljax",
+      "selection": "../assets/encore/base-costumes/sideshow-eviljax/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-eviljax/stance.png"
+    },
+    {
+      "id": "rivalbaseballjax",
+      "appearance": "sideshow-eviljax",
+      "selection": "../assets/encore/base-costumes/sideshow-eviljax/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-eviljax/stance.png"
+    },
+    {
+      "id": "evilragatha",
+      "appearance": "sideshow-evilragatha",
+      "selection": "../assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-evilragatha/stance.png"
+    },
+    {
+      "id": "rivalbaseballragatha",
+      "appearance": "sideshow-evilragatha",
+      "selection": "../assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-evilragatha/stance.png"
+    },
+    {
+      "id": "evilzooble",
+      "appearance": "sideshow-bazooble",
+      "selection": "../assets/encore/base-costumes/sideshow-bazooble/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-bazooble/stance.png"
+    },
+    {
+      "id": "rivalbaseballzooble",
+      "appearance": "sideshow-bazooble",
+      "selection": "../assets/encore/base-costumes/sideshow-bazooble/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-bazooble/stance.png"
+    },
+    {
+      "id": "bazooble",
+      "appearance": "sideshow-bazooble",
+      "selection": "../assets/encore/base-costumes/sideshow-bazooble/selection.png",
+      "stance": "../assets/encore/base-costumes/sideshow-bazooble/stance.png"
+    }
+  ],
+  "visualFidelityScope": "Technical presence and identity preservation only. Native visual review and reference limits are recorded separately."
+}

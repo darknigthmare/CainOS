@@ -1519,3 +1519,46 @@ Le réseau/rollback, tag/assists, coopération, campagnes par épisode, finisher
 cinématiques avec nouvelles animations dessinées, synchronisation cloud des combats, économie/déblocages et paquets
 natifs ne sont pas livrés. Reprendre le noyau CQC ne signifie pas reprendre toutes
 ses extensions. Le classeur conserve ces manquants et leurs critères de réception.
+
+
+## Audit consolidé du 15–16 décembre 2026
+
+[Consulter l'index consolidé des annexes de couverture](bible/COMBAT_COVERAGE_BOSS_EXTENSIONS_2026-12-16.md). Les inventaires récents de la PR 18 documentent 110 combattants libres, 64 de campagne, 599 costumes libres, 35 arènes et 6347 chemins graphiques. Les chiffres historiques ci-dessus restent des instantanés datés, notamment les anciens manquants de Ribbit et les archives sans kit. Les annexes distinguent présence manifeste, raccordement statique, conception et validation visuelle ; elles ne certifient pas la fidélité 1:1 ni des tests nouveaux.
+
+
+### Synthèse de production — 16 décembre 2026
+
+Référence PR 18 : 110 combattants libres, 64 campagnes, 599 costumes libres, 35 arènes, 6347 chemins graphiques. Les 86 kits partagés (40 secondaires et 46 invités) représentent 860 slots, pas une obligation de 860 nouveaux coups. 103 familles statiques, 24 couches de parallaxe cibles sur huit décors récents, 480 illustrations narratives cibles et 150 fonds de finales dédiés à examiner. Ces objectifs ne sont pas des assets livrés et peuvent se recouper.
+
+Ordre de production proposé : (1) vérifier les cinq candidats Sideshow et les références visuelles, (2) compléter les décors officiels et les accessoires attestés, (3) individualiser les kits des résidents et rivaux prioritaires, (4) compléter les illustrations et poses, (5) valider les dix avatars Originals comme résidents humains fictifs avant génération. Les Originals (10 résidents, 20 arènes, 20 ennemis, 20 boss, 30 costumes) restent des propositions non canoniques, non implémentées. Les abstractions proposées ne sont pas incluses automatiquement dans le roster.
+
+Critère de clôture : référence, fichier, identité stable, raccordement, contrôle visuel et test en jeu distincts. Le classeur historique reste à synchroniser. Aucun nouveau test exécuté dans cette passe documentaire.
+
+File de production exploitable : [CSV des états de costumes absents](bible/COMBAT_PRODUCTION_QUEUE_COSTUMES_2026-12-16.csv), 1304 lignes calculées sur 490 dossiers du manifeste. Absence de fichier dédié, pas nécessairement absence de rendu en jeu.
+
+[File narrative et finales](bible/COMBAT_PRODUCTION_QUEUE_NARRATIVE_2026-12-16.csv) : 630 cibles sans fichier dédié, calculées sur 64 identités (extensions et dossiers campagne existants). Les fallbacks restent possibles.
+
+[File archives et décors](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_STAGES_2026-12-16.csv) : 814 cibles candidates, dont 24 couches de décors. Les identités d'archives doivent être qualifiées avant génération (alias, projection, override, abstraction, costume ou combattant) ; ne pas additionner aveuglément aux autres files.
+
+[Qualification des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_TRIAGE_2026-12-16.csv) : classification préliminaire des 814 lignes par identité invitée, alias, override, projection ou décor. Les archives non reconnues restent à qualifier ; aucune suppression automatique.
+
+[Qualification détaillée des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_QUALIFIED_2026-12-16.csv) : les 28 identités restantes sont classées selon les annexes de réconciliation. Les abstractions ont des dossiers dédiés à comparer ; props, effets et projections ne nécessitent pas automatiquement dix poses. Classification de production, pas validation visuelle.
+
+[Réconciliation des dossiers abstractions](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_RECONCILED_2026-12-16.csv) : 60 cibles d'archives disposent déjà d'un fichier dédié de même état dans abstractions/. Total brut 2748, après exclusion de ces doublons de chemin 2688, encore provisoire. Ne pas régénérer ces fichiers sans motif de qualité.
+
+[Décisions de production des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_DECISIONS_2026-12-16.csv) : 60 fichiers alternatifs présents, 120 demandes de poses à remplacer par une revue d'accessoires/effets, 70 demandes de projections suspendues, 190 demandes d'identités à réconcilier, 350 poses d'invités à examiner, 24 couches à référencer. Aucun fichier supprimé ; les demandes suspendues ne sont pas des manquants confirmés.
+
+[Priorités des costumes](bible/COMBAT_PRODUCTION_QUEUE_COSTUMES_PRIORITIES_2026-12-16.csv) : 225 états de familles base-costumes à examiner sur références avant les 1079 états crossover. La catégorie base ne certifie pas le canon ; les formes statiques atypiques peuvent rester statiques si leur anatomie ne permet pas une pose conventionnelle.
+
+[Répartition crossover par univers](bible/COMBAT_PRODUCTION_QUEUE_CROSSOVER_SUMMARY_2026-12-16.csv) : agrégation des 1079 états absents dans les familles existantes, hors costumes entièrement absents. Ne pas confondre avec la couverture de la franchise entière.
+
+[Couverture crossover de Max](bible/COMBAT_PRODUCTION_QUEUE_MAX_CROSSOVERS_2026-12-16.csv) : 27 combinaisons, 6 dossiers présents et 21 absents. Objectif proposé de 42 dessins statiques ou 231 états complets pour les familles absentes, hors file des poses existantes. Vérifier les définitions de costumes avant intégration.
+
+[Couverture crossover des 40 secondaires](bible/COMBAT_CROSSOVER_SECONDARY_COVERAGE_2026-12-16.csv) : matrice par univers, trois styles maximum. Les absences sont des possibilités d'extension, pas des obligations de production ; sélectionner selon pertinence narrative et visuelle.
+
+[Couverture crossover invités et abstractions](bible/COMBAT_CROSSOVER_GUEST_ABSTRACTION_COVERAGE_2026-12-16.csv) : 46 invités et 10 abstractions supplémentaires, aucun dossier crossover identifié. Ne pas traiter les 1512 combinaisons théoriques comme des manquants obligatoires ; projections et abstractions exigent une justification particulière.
+
+[Registre maître des lots](bible/COMBAT_PRODUCTION_MASTER_LOTS_2026-12-16.csv) : 2308 cibles de la file prioritaire provisoire, 380 demandes suspendues et 60 doublons confirmés ; les cinq candidats Sideshow, 21 familles Max et dix résidents Originals sont suivis séparément avec unités distinctes. Les matrices crossover facultatives ne gonflent pas les manquants obligatoires.
+
+### Correctif de présentation des invités
+Les 46 invités ont désormais un motif partagé entre projectile-art et render-presentation via guest-projectile-motifs.mjs. Les 11 motifs réutilisent des fichiers existants. Trois tests de contrat sont écrits (registre, couverture, parité du fallback et réflexion), non exécutés dans cette passe. Les pièges restent inchangés. Cette correction remplace le constat historique de registre limité à FIGHTERS pour les projectiles invités.

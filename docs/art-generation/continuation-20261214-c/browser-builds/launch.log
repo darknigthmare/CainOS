@@ -1,0 +1,7 @@
+PASS Built standalone root redirects to the shared game without loading CainOS
+PASS All nine new native files decode through loaders in the built standalone
+PASS Built standalone starts a playable new-costume duel beside the pillow fort
+PASS Built CainOS completes its actual boot and desktop launcher opens CircusCombat
+PASS Built CainOS return and reopen preserve the paused frame until explicit resume
+PASS The account widget remains usable on the desktop and cannot cover the embedded HUD
+ENCORE_BUILT_LAUNCH_SUMMARY {"pass":true,"checks":6,"errors":[]}

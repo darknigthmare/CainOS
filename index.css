@@ -5433,6 +5433,7 @@ body.encore-foreground { margin: 0; overflow: hidden; }
   max-width: none !important; max-height: none !important; border: 0 !important;
   border-radius: 0 !important; box-shadow: none !important; transform: none !important;
 }
+.encore-foreground > #cloudAccountWidget,
 .encore-foreground .crt-monitor > :not(.crt-bezel),
 .encore-foreground .crt-glass > :not(#desktop-workspace),
 .encore-foreground #desktop-workspace > :not(#windows-container),

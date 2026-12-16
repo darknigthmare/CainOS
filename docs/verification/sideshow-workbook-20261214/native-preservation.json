@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cellsChecked": 98136,
+  "sheetsChecked": 14,
+  "approvedSummaryChanges": 32,
+  "differences": [],
+  "checked": [
+    "Historical values, IDs, order and user notes",
+    "Existing formulas and effective cell styles",
+    "Dimensions, panes, table columns, filters, validations, conditional formats, margins and theme"
+  ],
+  "calculationSettings": "Automatic except tables; iteration enabled, 100 iterations, 0.001 tolerance; exported by the spreadsheet skill calculation-only helper"
+}

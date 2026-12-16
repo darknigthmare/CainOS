@@ -1,0 +1,74 @@
+[
+  {
+    "episode": 2,
+    "page": 0,
+    "url": "https://i.ytimg.com/sb/4ofJpOEXrZs/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKyp8bAG&sigh=rs$AOn4CLCALNd51ie-KHsf9DqZ9r1L5fXlig",
+    "firstTimestampSeconds": 0.0,
+    "intervalSeconds": 10.0,
+    "file": "/workspace/scratch/c77397fbf738/stage_refs/episode2-L3-M0.jpg",
+    "bytes": 39191,
+    "sha256": "9583aeee340a53c62b383c6bd8ecf5abb24ce1558cf5ba09e8c9072e4bb725da",
+    "status": "ok",
+    "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+  },
+  {
+    "episode": 2,
+    "page": 1,
+    "url": "https://i.ytimg.com/sb/4ofJpOEXrZs/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKyp8bAG&sigh=rs$AOn4CLCALNd51ie-KHsf9DqZ9r1L5fXlig",
+    "firstTimestampSeconds": 90.0,
+    "intervalSeconds": 10.0,
+    "file": "/workspace/scratch/c77397fbf738/stage_refs/episode2-L3-M1.jpg",
+    "bytes": 48343,
+    "sha256": "280ff78959884b983f1ef377a24df9be0a1a8495077083558ffb7ad53e4815d6",
+    "status": "ok",
+    "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+  },
+  {
+    "episode": 8,
+    "page": 16,
+    "url": "https://i.ytimg.com/sb/DMNlzf8PiEM/storyboard3_L3/M16.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJK27c0G&sigh=rs$AOn4CLDjlm8VVxs4gR25NLXq0v9viTntww",
+    "firstTimestampSeconds": 1440.0,
+    "intervalSeconds": 10.0,
+    "file": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M16.jpg",
+    "bytes": 45205,
+    "sha256": "b9d435fc565a55e5a9efd1827cf6cb0d974bd5ddf3f48f2a4ea43589bcccf372",
+    "status": "ok",
+    "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+  },
+  {
+    "episode": 8,
+    "page": 17,
+    "url": "https://i.ytimg.com/sb/DMNlzf8PiEM/storyboard3_L3/M17.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJK27c0G&sigh=rs$AOn4CLDjlm8VVxs4gR25NLXq0v9viTntww",
+    "firstTimestampSeconds": 1530.0,
+    "intervalSeconds": 10.0,
+    "file": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M17.jpg",
+    "bytes": 57250,
+    "sha256": "88362c48efdd8ea4ec3546d0613393f0805a463b5d033944ad5673085595865c",
+    "status": "ok",
+    "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+  },
+  {
+    "episode": 3,
+    "page": 7,
+    "url": "https://i.ytimg.com/sb/bKjfw77cxeQ/storyboard3_L3/M7.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKGE0LcG&sigh=rs$AOn4CLDKqdYBTzcHTJWO0pPCtlrwfxl6hQ",
+    "firstTimestampSeconds": 630,
+    "intervalSeconds": 10,
+    "file": "/workspace/scratch/c77397fbf738/stage_refs/episode3-L3-M7.jpg",
+    "bytes": 49307,
+    "sha256": "43f892138c8f41c71fb8e7bcdeadf43ec307a833a550ca4960459fd92b5e7995",
+    "status": "ok",
+    "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+  },
+  {
+    "episode": 3,
+    "page": 8,
+    "url": "https://i.ytimg.com/sb/bKjfw77cxeQ/storyboard3_L3/M8.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCKGE0LcG&sigh=rs$AOn4CLDKqdYBTzcHTJWO0pPCtlrwfxl6hQ",
+    "firstTimestampSeconds": 720,
+    "intervalSeconds": 10,
+    "file": "/workspace/scratch/c77397fbf738/stage_refs/episode3-L3-M8.jpg",
+    "bytes": 25788,
+    "sha256": "2230cffa515c82056e1746ba7ccd1a67c6262d2f8cf690b949bb9eaca2ed5304",
+    "status": "ok",
+    "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+  }
+]

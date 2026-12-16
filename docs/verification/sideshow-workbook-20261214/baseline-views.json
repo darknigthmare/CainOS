@@ -1,0 +1,8 @@
+{
+  "workbookSHA256": "8d19502298a30c489c8b4410bc032e1cb16c68b3a38190e283cab5f8de62af95",
+  "views": [
+    "baseline-summary.png",
+    "baseline-production.png",
+    "baseline-stages.png"
+  ]
+}

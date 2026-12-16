@@ -1,0 +1,23 @@
+# Suite ciblée après la continuation C
+
+## Variantes réellement observées dans Sideshow 1
+
+Les cinq entrées ci-dessous proviennent d’images inspectées de l’[épisode 1 officiel, The Train One](https://www.youtube.com/watch?v=HiV4mL3h-eg). Elles sont **à qualifier par comparaison au catalogue existant**. Cette revue de références ne les ajoute pas au nombre de manquants confirmés et ne propose pas de nouveaux combattants pour de simples accessoires.
+
+Les références originales sont conservées dans `references/`, avec les URL et empreintes dans [sources.json](sources.json). Les horodatages sont les positions nominales des aperçus de cinq secondes ; aucun visionnage continu de l’épisode n’est revendiqué.
+
+| Observation | Nature de l’élément | Référence précise | Travail utile suivant | Statut catalogue |
+| --- | --- | --- | --- | --- |
+| **Caine avec un chapeau de fruits** | Accessoire de tête / variante de tenue de Caine. Un ananas et sa touffe sont clairement visibles. | [Vers 8:20–8:25](https://www.youtube.com/watch?v=HiV4mL3h-eg&t=500s), puis 8:50–8:55 ; `sideshow1-L3-M11.jpg`, cases 2–3 et 8–9. | Comparer les tenues de Caine. Si aucune entrée ne représente cet accessoire, obtenir un plan plus grand pour inventorier les autres fruits et fixer le placement du chapeau, puis préparer une variante rattachée à Caine. | Comparaison non effectuée dans cette revue ; pas compté comme manquant confirmé. |
+| **Kinger avec un bâton vert lumineux** | Objet tenu et effet lumineux ; l’identité de Kinger et sa robe de base restent reconnaissables. | [Vers 8:40](https://www.youtube.com/watch?v=HiV4mL3h-eg&t=520s), `sideshow1-L3-M11.jpg`, ligne 2, colonne 3. | Comparer les props et tenues de Kinger. Faire préciser, par un plan plus grand ou plusieurs plans, la forme du bâton et celle de l’effet vert. Séparer la géométrie permanente de l’effet animé avant production. | Comparaison non effectuée ; pas de nouveau combattant déduit. |
+| **Ragatha tenant une planche de bois** | Objet de scène tenu par Ragatha dans sa tenue reconnaissable. | [Vers 0:25–0:35](https://www.youtube.com/watch?v=HiV4mL3h-eg&t=25s), `sideshow1-L3-M0.jpg`, case 6 puis cases 7–8. | Comparer les versions de Ragatha et leurs props. Si le besoin reste réel, documenter une variante avec planche ou une action utilisant cet objet. L’objet seul ne démontre pas une nouvelle tenue. | Comparaison non effectuée ; accessoire observé seulement. |
+| **Zooble avec une pièce blanche à plumes** | Variante de composant du corps modulaire de Zooble ; pièce en forme d’aile/main à plumes. | [Vers 5:35–5:40](https://www.youtube.com/watch?v=HiV4mL3h-eg&t=335s), `sideshow1-L3-M7.jpg`, cases 5–6 ; [vers 9:20](https://www.youtube.com/watch?v=HiV4mL3h-eg&t=560s), `sideshow1-L3-M12.jpg`, case 5. Visible également sur M11. | Comparer les silhouettes déjà disponibles de Zooble, en particulier le côté, l’orientation et le raccord de ce composant. Éviter de créer une variante si le modèle existant possède déjà la même pièce. | Comparaison non effectuée ; qualification de variante encore ouverte. |
+| **Petit employé de train bleu en forme d’étoile** | Personnage secondaire potentiel ; seul le haut du corps est suffisamment visible. Nom officiel non établi. | [Vers 1:45](https://www.youtube.com/watch?v=HiV4mL3h-eg&t=105s), `sideshow1-L3-M2.jpg`, ligne 2, colonne 1, derrière la fenêtre du guichet à gauche. | Chercher un nom donné par GLITCH et une vue complète. Comparer ensuite au catalogue des personnages secondaires. La partie masquée ne doit pas être reconstruite à l’aveugle. | Identité et comparaison non résolues ; aucune entrée de combattant proposée à ce stade. |
+
+## Limites du lot C à conserver
+
+Les trois paires de personnages du lot C fournissent des portraits et des gardes statiques. Elles ne terminent pas les cycles de marche, d’attaque, de saut, de dégâts ou les autres animations. Leur état doit rester explicite dans le suivi du projet.
+
+Le coach bénéficie de photographies officielles nettes pour les couleurs et les accessoires, mais ses proportions animées exactes restent à confirmer par un plan de la série. Evil Orbsman est identifié à partir d’un petit aperçu de l’épisode 5 : le nombre précis des orbes, les détails fins du visage et les rapports du torse restent ouverts. Ces améliorations sont distinctes d’une nouvelle variante Sideshow.
+
+Le bureau, le fort et le canyon sont des scènes adaptées au point de vue du jeu. Pour le fort en particulier, la vue large extérieure est recomposée depuis une ouverture et un extérieur partiel ; la géométrie du tas de coussins n’est pas certifiée. La documentation conserve donc le statut de fidélité partielle même après intégration et contrôle du rendu.

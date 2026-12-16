@@ -4,7 +4,7 @@
 
 ## Catalogue réel et quatre axes séparés
 
-Le jeu possède 27 arènes : 18 hors crossovers et 9 escales GLITCH, plus 64 arrangements dédiés. Une étape de route change de décor entre deux combats ; elle ne prouve pas une connexion utilisable au milieu d’un duel.
+Le jeu possède 29 arènes : 20 hors crossovers et 9 escales GLITCH, plus 64 arrangements dédiés. Une étape de route change de décor entre deux combats ; elle ne prouve pas une connexion utilisable au milieu d’un duel.
 
 | Axe | Question | État courant / cible |
 | --- | --- | --- |

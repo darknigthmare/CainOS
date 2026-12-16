@@ -1,0 +1,141 @@
+{
+  "schema": "encore-continuation-qa/1",
+  "asOf": "2026-12-14",
+  "completedAt": "2026-12-14T14:31:53.419074+00:00",
+  "pass": true,
+  "scope": "Three native character pairs, three locations, corrected existing guest presentation and frame anchors, historical catalogue and save preservation. The CainOS account widget is hidden during embedded combat and remains usable on the desktop.",
+  "command": "CAINOS_QA_PLAN=<snapshot> ENCORE_BUILD_OUTPUT=<fresh standalone QA directory> CAINOS_BUILD_OUTPUT=<fresh CainOS QA directory> NODE_OPTIONS=--require=<temporary preload.cjs> npm run qa",
+  "exitCode": 0,
+  "node": {
+    "tests": 511,
+    "passed": 511,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "durationMs": 24855.240843,
+    "log": "qa.log"
+  },
+  "targetedNode": {
+    "tests": 131,
+    "passed": 131,
+    "failed": 0,
+    "scope": "Subset executed before full QA; not added to the 511 tests.",
+    "log": "targeted-tests.log"
+  },
+  "browser": {
+    "checks": 11,
+    "passed": 11,
+    "javascriptErrors": 0,
+    "browserVersion": "158.0.8127.0",
+    "sourceHashesMatched": true,
+    "report": "browser/browser-report.json",
+    "reuseScope": "Art checks remain bound to identical combat source hashes; the later single-line host CSS correction is tested by the final built CainOS journey."
+  },
+  "builtEntryPaths": {
+    "checks": 6,
+    "passed": 6,
+    "javascriptErrors": 0,
+    "httpErrors": 0,
+    "nativeFilesDecoded": 9,
+    "paths": [
+      "standalone root redirect to combat",
+      "CainOS actual boot and desktop launcher to embedded combat"
+    ],
+    "pauseReturnResumePassed": true,
+    "sourceHashesMatched": true,
+    "serversStopped": true,
+    "report": "browser-builds/browser-builds-report.json",
+    "accountWidgetHiddenDuringCombat": true,
+    "accountWidgetUsableAfterDesktopReturn": true
+  },
+  "build": {
+    "passed": true,
+    "originalProductScriptsUnchanged": true,
+    "sourceFilesRehashed": 6471,
+    "builds": {
+      "standalone": {
+        "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c-fixed/standalone",
+        "files": 6458,
+        "directories": 925,
+        "bytes": 3713938279,
+        "linkedAssets": 6347,
+        "independentCodeFiles": 111,
+        "everyFileRehashed": true,
+        "outputHashesSHA256": "6dcc776466d71fe44499348305a712b2ebd349f47630183bc408c4b063fcfc41",
+        "copyReceipt": "/tmp/cainos-continuation-c-build-tools/before-fixed.json.standalone-copy.json",
+        "pass": true
+      },
+      "full": {
+        "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c-fixed/full",
+        "files": 6466,
+        "directories": 925,
+        "bytes": 3722574456,
+        "linkedAssets": 6351,
+        "independentCodeFiles": 115,
+        "everyFileRehashed": true,
+        "outputHashesSHA256": "3005615104c26b3e951199eeca85aff5ee45382f66260d4043cea0cc8249c788",
+        "copyReceipt": "/tmp/cainos-continuation-c-build-tools/before-fixed.json.full-copy.json",
+        "pass": true
+      }
+    },
+    "method": "The unchanged production scripts ran with a temporary Node preload that replaced only asset-copy operations by exclusive hard links. Runtime code and generated HTML are independent copies. Every source and output file was rehashed and inventories, modes and asset inodes checked.",
+    "limitation": "Images in QA products share source inodes; the test does not establish independent physical copies of those image bytes. No production script or product flow was changed to obtain this storage mode.",
+    "report": "build/build-verification.json"
+  },
+  "catalogue": {
+    "fighters": 64,
+    "freeFighters": 110,
+    "costumes": 581,
+    "freeCostumes": 599,
+    "arenas": 35,
+    "staticFamilies": 103,
+    "artFiles": 6347,
+    "artBytes": 3709712590,
+    "artVersion": "81d2e022071ccc22",
+    "offlineVersion": "0.7.0-d912d3858eed",
+    "historicalImagesPreserved": 6338,
+    "recomputedHistoricalDigest": "56330c38f8faf3f0",
+    "newNativeFiles": 9,
+    "newNativeBytes": 13945009,
+    "report": "catalogue-check.json"
+  },
+  "previousAttempts": [
+    {
+      "kind": "Full QA and built launch before the host account-badge correction",
+      "exitCode": 0,
+      "tests": 511,
+      "passed": 511,
+      "failed": 0,
+      "visualAccepted": false,
+      "cause": "Screenshot review found the host COMPTE: LOCAL badge over the end of the right fighter name in embedded CainOS. Automated launch checks had passed.",
+      "resolution": "One host CSS selector hides the widget while Encore is foregrounded. Full QA and both builds were rerun; six final launch checks confirm the HUD is unobstructed and the account panel works after returning to the desktop.",
+      "log": "attempts/embedded-account-badge/qa.log",
+      "report": "attempts/embedded-account-badge/qa-summary.json",
+      "screenshot": "attempts/embedded-account-badge/browser-builds/cainos-fight.png"
+    }
+  ],
+  "limits": [
+    "Desktop headless Chromium; no physical device session or whole-pack offline download in this continuation.",
+    "Static bases reuse their stance for states without dedicated art; no new animation cycle.",
+    "Visual reference comparison is partial and is not a global canonical 1:1 certification."
+  ],
+  "evidenceSHA256": {
+    "native-files.json": "cda5f1c4f5189e49b196fe2a1a575cfcb27fb28bcd4ac360fe92c77dc9635dd7",
+    "sources.json": "8a03d73f5f873f2eb969e6828d07d2cf125cec891d8cf799c71fbde8ba836302",
+    "visual-review.md": "11ccf793da2c251c06d95047ec686d7fd5474bbfe58eca68d5efaf5b574a76c7",
+    "catalogue-check.json": "0bcf9a61d110e441bbd87c9ab7cd02587254f0567fdac5570bbfec2b1c971ec7",
+    "qa.log": "f2de1467aa07645c254db88cdb1024850cfa827431f952d218bce8a2093e8977",
+    "targeted-tests.log": "7a95d6de3744b9ab06031c83b6eb177ee6d80472818517de200dd12552c2e50c",
+    "browser/browser-report.json": "033947a76bc9d1920c5d6a9d6d525a4c7f1074608db0f835df94d720c3a1f903",
+    "browser-builds/browser-builds-report.json": "d0b7c2ac6bd6716c036ab94a45b6bfcc74cd43a8cfb588ca4038b93b190cd03e",
+    "browser-builds/cainos-fight.png": "2025d1c7e51d9f86de104fa192aa12ac3479e06f2a4e4f530d632e804765cab4",
+    "build/build-verification.json": "c9ae7632dcda89cf8a9ec92e7ad117154294af5643458a18e4152173edfc2010",
+    "build/source-snapshot.json": "f3db41cdbfa9295e98293d0887f6d8a0da4a2617bcd8af0a3083de3fa2c8b28d",
+    "build/preload.cjs": "62ec3540906264fc21f846b265fefbb58b3560d7ad2a0c11a76b9b71521bf57f",
+    "build/verify-builds.mjs": "a1a125553940a74f77cbdb34a68e926e992f0e5fdb4386f53dfc420e2a7a9258",
+    "attempts/embedded-account-badge/qa-summary.json": "3a301a8c6800cf1237feee7fc90a3b8be24e470ba906564d1339dcd381c0ed3b",
+    "attempts/embedded-account-badge/qa.log": "2643c00c09e4ced30118ef2478ad437b4fe64e3b12440af97e09cc8d591df619",
+    "attempts/embedded-account-badge/browser-builds/cainos-fight.png": "72a033e93c9f8e325fc53d5fd4fcc3297fcebe218ee782eeebf44ef17f321d30"
+  },
+  "visualAcceptancePassed": true
+}

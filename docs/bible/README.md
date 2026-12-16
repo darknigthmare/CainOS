@@ -16,12 +16,19 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [Arènes, connexions et boss](ARENES_TRANSITIONS_BOSS.md) | Quatre axes de stage, 6 liaisons proposées et 4 contrats de boss. |
 | [Direction artistique et Derniers Actes](DIRECTION_ARTISTIQUE_ET_DERNIERS_ACTES.md) | Anatomie, fidélité, conclusions après verdict, cibles compatibles et production statique. |
 | [Fiches A–J et critères](MODELES_ET_CRITERES.md) | Modèles associés au projet et définition de terminé pour chaque étape. |
+| [Sideshow : périmètre et fidélité](SIDESHOW_ET_FIDELITE.md) | Mini-série officielle, douze familles statiques suivies, trois lieux du train/canyon, cinq autres décors de la série, sources et identités distinguées. |
 
 ## Périmètre de cette intégration
 
-Les 64 combattants, 640 techniques, 575 costumes et 27 arènes sont ceux du runtime existant ; les 9 crossovers sont inclus dans les arènes. La campagne globale, les six connexions et les nouvelles phases de boss sont des propositions de conception. Cette passe produit de la documentation et du suivi, **zéro image, zéro nouvelle animation et zéro mode jouable supplémentaire**.
+Le runtime courant contient 64 combattants, 640 techniques, 581 costumes de campagne et 35 arènes ; les 9 crossovers sont inclus dans les arènes. Les modes libres proposent 110 combattants et 599 tenues. La campagne globale, les six connexions et les nouvelles phases de boss sont des propositions de conception. L’intégration initiale des guides produit de la documentation et du suivi, **zéro image, zéro nouvelle animation et zéro mode jouable supplémentaire** ; les lots d’illustration ci-dessous ont leurs propres périmètres et preuves.
 
 Le [focus Pomni, Caine et abstractions du 27 novembre](../art-generation/focus-20261127/README.md) est une production distincte : deux nouvelles familles statiques, dix motifs de projectile et vingt tableaux peints. Le dossier expose les références, les adaptations et les vérifications de cette tranche ; les 36 scènes proposées pour la campagne globale gardent leur propre statut de conception.
+
+La [reprise Sideshow du 14 décembre](../art-generation/sideshow-20261214/README.md) ajoute un suivi distinct de la mini-série et de ses références officielles. Elle ne transforme pas les anciens constats de cette bible en validations courantes ; son état de production, ses compteurs et ses preuves sont consignés dans son propre dossier.
+
+La [continuation du même jour](../art-generation/continuation-20261214-b/README.md) ajoute quatre paires statiques et trois lieux. Elle raccorde aussi les apparences corrigées aux rivaux et aux archives sans doubler les identités. Les cinq arènes et neuf paires des deux lots représentent 23 PNG natifs ; ce décompte ne comprend pas de nouveau cycle d’animation.
+
+La [continuation C](../art-generation/continuation-20261214-c/README.md) ajoute les deux rivaux Evil Kinger et Evil Orbsman sous leurs identifiants existants, Gangle au balai et trois lieux supplémentaires. Les trois lots totalisent **32 PNG : douze paires et huit scènes**. Le nom de présentation Coach Dictatorer reste distinct du nom officiel de produit Evil Kinger ; le fort et les espaces jouables recomposés restent qualifiés comme adaptations.
 
 Le récit s’inspire du ton du Circus, tout en identifiant ses créations Encore. La fidélité canonique 1:1 n’est pas certifiée globalement. Les anciennes preuves de tests restent datées ; seuls les contrôles réellement exécutés dans cette passe sont rapportés comme courants.
 

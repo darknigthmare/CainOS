@@ -1,0 +1,397 @@
+{
+  "id": 15538932580717,
+  "title": "Evil Big Tops T-Shirt",
+  "handle": "evil-big-tops-t-shirt",
+  "description": "<p><span lang=\"EN-GB\">\u201cWhy didn\u2019t I get into the Sideshow episode?\u201d</span></p>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">\n<p class=\"MsoNormal\"><span lang=\"EN-GB\">-Evil Orbsman (translated from Orbish)</span></p>\n</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">\n<strong>Apparel</strong><b><br></b><span>Unisex Fit<br>Measurements are in inches,\u00a0\u00b11 inch.\u00a0<a href=\"https://12c7b7.myshopify.com/pages/measurement-guide\">Click here for our Measurement Guide</a>.</span><br>\n</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">\n<span></span><br>\n</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">\n<table class=\"t1\" cellpadding=\"0\" cellspacing=\"0\">\n<tbody>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">Size</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">Length</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">Width</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">XS</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">27\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">16\"</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">S</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">28\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">18\"</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">M</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">29\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">20\"</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">L</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">30\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">22\"</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">XL</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">31\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">24\"</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">2XL</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">32\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">26\"</p>\n</td>\n</tr>\n<tr>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">3XL</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">33\"</p>\n</td>\n<td class=\"td1\" valign=\"top\">\n<p class=\"p1\">28\"</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br>Designed by Latticha L and Yamainuken</p>\n</div>",
+  "published_at": "2026-12-12T09:50:08+11:00",
+  "created_at": "2026-12-04T06:24:27+11:00",
+  "vendor": "Digital Circus",
+  "type": "T-shirts",
+  "tags": [
+    "Apparel",
+    "BF2026_GLOBAL_15",
+    "DC Train",
+    "Digital Circus",
+    "T-shirt"
+  ],
+  "price": 2295,
+  "price_min": 2295,
+  "price_max": 2295,
+  "available": true,
+  "price_varies": false,
+  "compare_at_price": 2700,
+  "compare_at_price_min": 2700,
+  "compare_at_price_max": 2700,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 68314639827309,
+      "title": "XS",
+      "option1": "XS",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-00",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - XS",
+      "public_title": "XS",
+      "options": [
+        "XS"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008435",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 68314639860077,
+      "title": "S",
+      "option1": "S",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-01",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - S",
+      "public_title": "S",
+      "options": [
+        "S"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008442",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 68314639892845,
+      "title": "M",
+      "option1": "M",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-02",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - M",
+      "public_title": "M",
+      "options": [
+        "M"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008459",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 68314639925613,
+      "title": "L",
+      "option1": "L",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-03",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - L",
+      "public_title": "L",
+      "options": [
+        "L"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008466",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 68314639958381,
+      "title": "XL",
+      "option1": "XL",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-04",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - XL",
+      "public_title": "XL",
+      "options": [
+        "XL"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008473",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 68314639991149,
+      "title": "2XL",
+      "option1": "2XL",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-05",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - 2XL",
+      "public_title": "2XL",
+      "options": [
+        "2XL"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008480",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 68314640023917,
+      "title": "3XL",
+      "option1": "3XL",
+      "option2": null,
+      "option3": null,
+      "sku": "DC-TSHT-0012-06",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Evil Big Tops T-Shirt - 3XL",
+      "public_title": "3XL",
+      "options": [
+        "3XL"
+      ],
+      "price": 2295,
+      "weight": 290,
+      "compare_at_price": 2700,
+      "inventory_management": "shopify",
+      "barcode": "9361452008497",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt.webp?v=1796678916",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_2.webp?v=1796678916",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/WantedDeadOrAlive_Shirt.webp?v=1796678947",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_6.webp?v=1796678916",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_7.webp?v=1796678916",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_3.webp?v=1796678916",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_4.webp?v=1796678916",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_5.webp?v=1796678916"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt.webp?v=1796678916",
+  "options": [
+    {
+      "name": "Size",
+      "position": 1,
+      "values": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ]
+    }
+  ],
+  "url": "/products/evil-big-tops-t-shirt",
+  "media": [
+    {
+      "alt": null,
+      "id": 57990469484909,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt.webp?v=1796678916",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 57990469288301,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_2.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_2.webp?v=1796678916",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 57990475317613,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2160,
+        "width": 2160,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/WantedDeadOrAlive_Shirt.webp?v=1796678947"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2160,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/WantedDeadOrAlive_Shirt.webp?v=1796678947",
+      "width": 2160
+    },
+    {
+      "alt": null,
+      "id": 57990469419373,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_6.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_6.webp?v=1796678916",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 57990469452141,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_7.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_7.webp?v=1796678916",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 57990469321069,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_3.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_3.webp?v=1796678916",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 57990469353837,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_4.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_4.webp?v=1796678916",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 57990469386605,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_5.webp?v=1796678916"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/EvilBigTopsT-Shirt-_5.webp?v=1796678916",
+      "width": 2000
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

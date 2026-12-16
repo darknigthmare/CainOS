@@ -1,0 +1,304 @@
+{
+  "schema": "encore-built-launch-continuation/1",
+  "createdAt": "2026-12-14T13:10:12.091Z",
+  "products": {
+    "standalone": "/workspace/scratch/5febf2385680/cainos-qa-20261214-b/standalone",
+    "full": "/workspace/scratch/5febf2385680/cainos-qa-20261214-b/full"
+  },
+  "reusedJourneys": [
+    "tests/combat-browser.mjs: actual CainOS boot, desktop launcher and return/resume",
+    "tests/combat-progression-browser.mjs: independent built standalone origin"
+  ],
+  "scope": "Two built entry paths, eleven new native files through real runtime loaders, two playable training launches and one embedded pause/return/resume cycle.",
+  "limitations": [
+    "Desktop headless Chromium; no physical device or complete offline-download test.",
+    "QA build assets share source inodes; code and generated entry pages are separate copies."
+  ],
+  "checks": [
+    {
+      "name": "Built standalone root redirects to the shared game without loading CainOS",
+      "detail": {
+        "url": "http://127.0.0.1:33327/combat/index.html?standalone=1"
+      },
+      "pass": true
+    },
+    {
+      "name": "All eleven new native files decode through loaders in the built standalone",
+      "detail": [
+        {
+          "id": "sideshow-eviljax",
+          "slot": "selection",
+          "decoded": true,
+          "width": 256,
+          "height": 384
+        },
+        {
+          "id": "sideshow-eviljax",
+          "slot": "stance",
+          "decoded": true,
+          "width": 427,
+          "height": 640
+        },
+        {
+          "id": "sideshow-evilragatha",
+          "slot": "selection",
+          "decoded": true,
+          "width": 293,
+          "height": 384
+        },
+        {
+          "id": "sideshow-evilragatha",
+          "slot": "stance",
+          "decoded": true,
+          "width": 487,
+          "height": 640
+        },
+        {
+          "id": "sideshow-kingerhammerrope",
+          "slot": "selection",
+          "decoded": true,
+          "width": 264,
+          "height": 384
+        },
+        {
+          "id": "sideshow-kingerhammerrope",
+          "slot": "stance",
+          "decoded": true,
+          "width": 439,
+          "height": 640
+        },
+        {
+          "id": "sideshow-evilragatharifle",
+          "slot": "selection",
+          "decoded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "id": "sideshow-evilragatharifle",
+          "slot": "stance",
+          "decoded": true,
+          "width": 640,
+          "height": 427
+        },
+        {
+          "id": "pomniroom",
+          "slot": "scene",
+          "decoded": true,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "therapyroom",
+          "slot": "scene",
+          "decoded": true,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "caoffice",
+          "slot": "scene",
+          "decoded": true,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Built standalone starts a playable new-costume duel in Pomni’s room",
+      "pass": true
+    },
+    {
+      "name": "Built CainOS completes its actual boot and desktop launcher opens CircusCombat",
+      "detail": {
+        "frame": "http://127.0.0.1:44365/combat/index.html?embedded=1"
+      },
+      "pass": true
+    },
+    {
+      "name": "Built CainOS return and reopen preserve the paused frame until explicit resume",
+      "detail": {
+        "stopped": 58
+      },
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "pass": true,
+  "before": {
+    "standalone": {
+      "combat/app.mjs": "37899155ef93bf0f9f653b324d98d0ae3f0be98b71c1919a9984d86f4b5f129a",
+      "combat/data.mjs": "b56506131101e6f5a938909ef9c046ad0129195b00f3d6233ab1b13a09ae0dfb",
+      "combat/illustrations.mjs": "3cfb68867207ae6f7c886731722b44f8d505e236e18ba8828b50b03c745c0b4e",
+      "combat/render-poses.mjs": "e67916fe347c985ff3effa096335beca162e044651a77d33f0cb32b63961891f",
+      "combat/continuation-base-content-20261214-b.mjs": "32c4ca27bc3c6e5717f9f312a5c9049f7f0414d6e308fc3ce77f4e55348aea77",
+      "combat/continuation-art-reviews-20261214-b.mjs": "6e1ca51df989a2762ec78ebe8a8484f12007a25d5bed7f08702e7e0a8e8a0576",
+      "combat/continuation-stages-20261214-b.mjs": "e96bdcea96711e62d3d476b49b50bf7c3c7ffcb766586e0b0af1579de9935515",
+      "combat/offline-manifest.mjs": "3d289ed3dcea87d73abf2187e004b36125e07d02f1e735e8b869ce93350124a4",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "assets/encore/stages/caoffice/scene-20261214-b.png": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8"
+    },
+    "full": {
+      "combat/app.mjs": "37899155ef93bf0f9f653b324d98d0ae3f0be98b71c1919a9984d86f4b5f129a",
+      "combat/data.mjs": "b56506131101e6f5a938909ef9c046ad0129195b00f3d6233ab1b13a09ae0dfb",
+      "combat/illustrations.mjs": "3cfb68867207ae6f7c886731722b44f8d505e236e18ba8828b50b03c745c0b4e",
+      "combat/render-poses.mjs": "e67916fe347c985ff3effa096335beca162e044651a77d33f0cb32b63961891f",
+      "combat/continuation-base-content-20261214-b.mjs": "32c4ca27bc3c6e5717f9f312a5c9049f7f0414d6e308fc3ce77f4e55348aea77",
+      "combat/continuation-art-reviews-20261214-b.mjs": "6e1ca51df989a2762ec78ebe8a8484f12007a25d5bed7f08702e7e0a8e8a0576",
+      "combat/continuation-stages-20261214-b.mjs": "e96bdcea96711e62d3d476b49b50bf7c3c7ffcb766586e0b0af1579de9935515",
+      "combat/offline-manifest.mjs": "3d289ed3dcea87d73abf2187e004b36125e07d02f1e735e8b869ce93350124a4",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "assets/encore/stages/caoffice/scene-20261214-b.png": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8"
+    }
+  },
+  "browserVersion": "158.0.8127.0",
+  "origins": {
+    "standalone": "http://127.0.0.1:33327",
+    "full": "http://127.0.0.1:44365"
+  },
+  "nativeLoads": [
+    {
+      "id": "sideshow-eviljax",
+      "slot": "selection",
+      "decoded": true,
+      "width": 256,
+      "height": 384
+    },
+    {
+      "id": "sideshow-eviljax",
+      "slot": "stance",
+      "decoded": true,
+      "width": 427,
+      "height": 640
+    },
+    {
+      "id": "sideshow-evilragatha",
+      "slot": "selection",
+      "decoded": true,
+      "width": 293,
+      "height": 384
+    },
+    {
+      "id": "sideshow-evilragatha",
+      "slot": "stance",
+      "decoded": true,
+      "width": 487,
+      "height": 640
+    },
+    {
+      "id": "sideshow-kingerhammerrope",
+      "slot": "selection",
+      "decoded": true,
+      "width": 264,
+      "height": 384
+    },
+    {
+      "id": "sideshow-kingerhammerrope",
+      "slot": "stance",
+      "decoded": true,
+      "width": 439,
+      "height": 640
+    },
+    {
+      "id": "sideshow-evilragatharifle",
+      "slot": "selection",
+      "decoded": true,
+      "width": 384,
+      "height": 256
+    },
+    {
+      "id": "sideshow-evilragatharifle",
+      "slot": "stance",
+      "decoded": true,
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "pomniroom",
+      "slot": "scene",
+      "decoded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "therapyroom",
+      "slot": "scene",
+      "decoded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "caoffice",
+      "slot": "scene",
+      "decoded": true,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "after": {
+    "standalone": {
+      "combat/app.mjs": "37899155ef93bf0f9f653b324d98d0ae3f0be98b71c1919a9984d86f4b5f129a",
+      "combat/data.mjs": "b56506131101e6f5a938909ef9c046ad0129195b00f3d6233ab1b13a09ae0dfb",
+      "combat/illustrations.mjs": "3cfb68867207ae6f7c886731722b44f8d505e236e18ba8828b50b03c745c0b4e",
+      "combat/render-poses.mjs": "e67916fe347c985ff3effa096335beca162e044651a77d33f0cb32b63961891f",
+      "combat/continuation-base-content-20261214-b.mjs": "32c4ca27bc3c6e5717f9f312a5c9049f7f0414d6e308fc3ce77f4e55348aea77",
+      "combat/continuation-art-reviews-20261214-b.mjs": "6e1ca51df989a2762ec78ebe8a8484f12007a25d5bed7f08702e7e0a8e8a0576",
+      "combat/continuation-stages-20261214-b.mjs": "e96bdcea96711e62d3d476b49b50bf7c3c7ffcb766586e0b0af1579de9935515",
+      "combat/offline-manifest.mjs": "3d289ed3dcea87d73abf2187e004b36125e07d02f1e735e8b869ce93350124a4",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "assets/encore/stages/caoffice/scene-20261214-b.png": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8"
+    },
+    "full": {
+      "combat/app.mjs": "37899155ef93bf0f9f653b324d98d0ae3f0be98b71c1919a9984d86f4b5f129a",
+      "combat/data.mjs": "b56506131101e6f5a938909ef9c046ad0129195b00f3d6233ab1b13a09ae0dfb",
+      "combat/illustrations.mjs": "3cfb68867207ae6f7c886731722b44f8d505e236e18ba8828b50b03c745c0b4e",
+      "combat/render-poses.mjs": "e67916fe347c985ff3effa096335beca162e044651a77d33f0cb32b63961891f",
+      "combat/continuation-base-content-20261214-b.mjs": "32c4ca27bc3c6e5717f9f312a5c9049f7f0414d6e308fc3ce77f4e55348aea77",
+      "combat/continuation-art-reviews-20261214-b.mjs": "6e1ca51df989a2762ec78ebe8a8484f12007a25d5bed7f08702e7e0a8e8a0576",
+      "combat/continuation-stages-20261214-b.mjs": "e96bdcea96711e62d3d476b49b50bf7c3c7ffcb766586e0b0af1579de9935515",
+      "combat/offline-manifest.mjs": "3d289ed3dcea87d73abf2187e004b36125e07d02f1e735e8b869ce93350124a4",
+      "assets/encore/base-costumes/sideshow-eviljax/selection.png": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "assets/encore/base-costumes/sideshow-eviljax/stance.png": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "assets/encore/base-costumes/sideshow-evilragatha/selection.png": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "assets/encore/base-costumes/sideshow-evilragatha/stance.png": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "assets/encore/stages/pomniroom/scene-20261214-b.png": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "assets/encore/stages/therapyroom/scene-20261214-b.png": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "assets/encore/stages/caoffice/scene-20261214-b.png": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8"
+    }
+  },
+  "serversStopped": true,
+  "completedAt": "2026-12-14T13:10:39.223Z"
+}

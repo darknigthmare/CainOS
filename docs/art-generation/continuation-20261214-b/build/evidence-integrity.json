@@ -1,0 +1,13 @@
+{
+  "schema": "encore-build-evidence-copy/1",
+  "files": {
+    "premature-verification-attempt.json": "af2a7692eb695404e6aad199a1edbeb08e72d84f5f096c797987cac5e45718eb",
+    "full-copy.json": "a2db906dbcd0d7c27fab7fd08ea4afd9338896032b2e3784cf148be754adc959",
+    "verify-builds.mjs": "a1a125553940a74f77cbdb34a68e926e992f0e5fdb4386f53dfc420e2a7a9258",
+    "verify.log": "bbf34ba5ac5688539cade085770183064c2d83d0e5d6426073869ac4ad9e0cfe",
+    "source-snapshot.json": "d0c6af6b979021000b65bcd41150b687502b9e60122dd7e06e616f29b291cf72",
+    "build-verification.json": "1d8b6c1d814dd3fbafbb7c0b3bc5d267f2892a42a341b4f7efd4a9fd913605e7",
+    "preload.cjs": "62ec3540906264fc21f846b265fefbb58b3560d7ad2a0c11a76b9b71521bf57f",
+    "standalone-copy.json": "440a55d376b4fce133ccedfaeda579660df714a3e87b9981cd8a919bede0b398"
+  }
+}

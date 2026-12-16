@@ -1,0 +1,221 @@
+/** Focused Sideshow release check. Normal selection and wardrobe actions;
+ * read-only runtime inspection plus isolated renderer canvases for mirroring.
+ * No production hook, saved profile injection or combat-state assignment.
+ */
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { pathToFileURL } from 'node:url';
+import { SIDESHOW_BASE_DEFINITIONS } from '../combat/sideshow-base-content-20261214.mjs';
+import { SIDESHOW_STAGES } from '../combat/sideshow-stages-20261214.mjs';
+import { COMBAT_COSTUMES } from '../combat/data.mjs';
+
+let playwright;
+try { playwright = await import('playwright'); }
+catch (error) {
+  if (!process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES) throw error;
+  playwright = await import(pathToFileURL(path.join(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES, 'playwright/index.mjs')));
+}
+const base = (process.env.COMBAT_TEST_URL || 'http://127.0.0.1:4178').replace(/\/$/, '');
+const output = path.resolve(process.env.COMBAT_SIDESHOW_OUTPUT || 'audit-combat/sideshow-20261214');
+await fs.mkdir(output, { recursive: true });
+const sources = ['combat/app.mjs', 'combat/data.mjs', 'combat/base-sprite-content.mjs',
+  'combat/sideshow-base-content-20261214.mjs', 'combat/sideshow-stages-20261214.mjs', 'combat/sideshow-art-reviews-20261214.mjs',
+  'combat/render.mjs', 'combat/render-stage-scenery.mjs', 'combat/render-stage-motion.mjs', 'combat/render-poses.mjs',
+  'combat/illustrations.mjs', 'combat/stage-parallax.mjs', 'combat/stage-scenes-20261127.mjs',
+  'combat/selection-show.css', 'combat/offline-manifest.mjs', 'tests/combat-sideshow-browser.mjs'];
+const hashes = () => Promise.all(sources.map(async file => [file, createHash('sha256').update(await fs.readFile(file)).digest('hex')])).then(Object.fromEntries);
+const report = {
+  schema: 'encore-sideshow-browser/1', createdAt: new Date().toISOString(), base,
+  scope: 'Five reviewed selection portraits and static stances, two full train paintings, free/campaign ownership, native mirroring and width limits.',
+  limitations: ['Desktop headless Chromium; no physical device session.', 'Static drawings and composition checks do not certify every canonical view or action.'],
+  sourceHashes: await hashes(), checks: [], errors: [], appearances: [], stages: [], pass: false,
+};
+const checked = (name, detail) => { report.checks.push({ name, pass: true, detail }); console.log('PASS ' + name); };
+const press = async (page, selector) => { await page.locator(selector).focus(); await page.keyboard.press('Enter'); };
+const home = page => press(page, '.masthead nav [data-nav="home"]');
+const waitPortrait = (page, id) => page.waitForFunction(id => {
+  const card = document.querySelector('[data-selection-artist="0"]');
+  return card?.dataset.appearanceId === id && card.dataset.portraitState === 'ready';
+}, id);
+let browser;
+try {
+  assert.equal(SIDESHOW_BASE_DEFINITIONS.length, 5);
+  for (const definition of SIDESHOW_BASE_DEFINITIONS) assert.ok(COMBAT_COSTUMES.some(item => item.id === definition.id), definition.id + ': reviewed pair not yet published');
+  assert.deepEqual(SIDESHOW_STAGES.map(item => item.id), ['sideshowtrain', 'sideshowroof']);
+  browser = await playwright.chromium.launch({ headless: true,
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
+    args: ['--no-sandbox', '--disable-dev-shm-usage', '--single-process', '--no-zygote'] });
+  report.browserVersion = browser.version();
+  const context = await browser.newContext({ viewport: { width: 1440, height: 1100 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
+  const page = await context.newPage();
+  page.on('pageerror', error => report.errors.push(error.message));
+  const artRequests = new Set();
+  page.on('request', request => { if (/\/base-costumes\/sideshow-/.test(request.url())) artRequests.add(new URL(request.url()).pathname); });
+  await page.goto(base + '/combat/', { waitUntil: 'networkidle' });
+  await page.waitForFunction(() => window.Encore?.screen === 'home');
+  await press(page, '.mode-card[data-mode="training"]');
+  for (const definition of SIDESHOW_BASE_DEFINITIONS) {
+    await press(page, '[data-side="0"]');
+    await press(page, `[data-fighter="${definition.fighterId}"]`);
+    const filter = page.locator('[data-costume-picker="variant-0"] .costume-filters');
+    if (await filter.getAttribute('open') === null) await filter.locator('summary').click();
+    await filter.locator('[data-costume-filter="series"]').selectOption('circus');
+    assert.equal(await filter.locator('[data-costume-filter="style"]').isDisabled(), true);
+    await page.locator('#variant-0').selectOption(definition.id);
+    await waitPortrait(page, definition.id);
+    assert.equal(await page.locator('[data-selection-artist="0"] .selected-costume').textContent(), definition.name);
+    await page.locator('[data-selection-artist="0"]').screenshot({ path: path.join(output, definition.id + '-selection.png') });
+    await press(page, `[data-selection-artist="0"] [data-appearance="${definition.id}"]`);
+    await page.waitForFunction(id => document.querySelector('#wardrobe-preview')?.dataset.appearanceId === id
+      && document.querySelector('#wardrobe-load')?.textContent === '', definition.id);
+    assert.equal(await page.locator('#wardrobe-variant').inputValue(), definition.id);
+    await page.locator('#wardrobe-preview').screenshot({ path: path.join(output, definition.id + '-wardrobe.png') });
+    await press(page, '#modal [data-action="close-modal"]');
+    checked(definition.id + ': own portrait, circus filter and wardrobe comparison');
+  }
+  await home(page); await press(page, '.mode-card[data-mode="arcade"]');
+  assert.equal(await page.locator('[data-fighter="evilzooble"]').count(), 0);
+  await press(page, '[data-fighter="zooble"]');
+  assert.equal(await page.locator('#variant-0 option[value="sideshow-bazooble"]').count(), 0);
+  for (const definition of SIDESHOW_BASE_DEFINITIONS.filter(item => item.fighterId !== 'evilzooble')) {
+    await press(page, `[data-fighter="${definition.fighterId}"]`);
+    assert.equal(await page.locator(`#variant-0 option[value="${definition.id}"]`).count(), 1);
+  }
+  checked('The four hero appearances remain in campaign; Bazooble stays with the existing free-match rival');
+
+  // Real textures through the production renderer on a separate canvas. These
+  // fixtures cannot mutate the current menu or running match.
+  const illustrated = await page.evaluate(async definitions => {
+    const { getFighter, equipCostume } = await import('/combat/data.mjs');
+    const { CombatRenderer } = await import('/combat/render.mjs');
+    const { loadFighterIllustration } = await import('/combat/illustrations.mjs');
+    const sheet = document.createElement('canvas'); sheet.width = 1280; sheet.height = 5 * 420;
+    const sheetContext = sheet.getContext('2d');
+    const records = [];
+    for (const [index, definition] of definitions.entries()) {
+      const fighter = equipCostume(getFighter(definition.fighterId), definition.id);
+      const stance = await loadFighterIllustration('stance', fighter);
+      if (!stance) throw new Error('Missing stance: ' + definition.id);
+      const target = document.createElement('canvas'), renderer = new CombatRenderer(target), ctx = renderer.ctx;
+      const draw = ctx.drawImage.bind(ctx), matrices = [];
+      ctx.drawImage = (source, ...args) => {
+        if (source === stance.canvas) { const m = ctx.getTransform(); matrices.push([m.a, m.b, m.c, m.d, m.e, m.f]); }
+        return draw(source, ...args);
+      };
+      const cases = [];
+      for (const face of [-1, 1]) for (const state of ['idle', 'guard', 'crouch']) {
+        const actor = { f: fighter, slot: 0, x: 640, y: 568, face, state, onGround: true };
+        ctx.clearRect(0, 0, 1280, 720); const before = JSON.stringify(actor);
+        renderer.drawActor(actor, 0, true, { phase: 'fight', presentationFrame: 0 });
+        cases.push({ face, state, matrix: matrices.at(-1), unchanged: JSON.stringify(actor) === before });
+        if (state === 'idle') {
+          const x = face === -1 ? 0 : 640, y = index * 420;
+          sheetContext.fillStyle = '#262538'; sheetContext.fillRect(x, y, 640, 420);
+          sheetContext.drawImage(target, 320, 180, 640, 420, x, y, 640, 420);
+          sheetContext.fillStyle = '#f1eadf'; sheetContext.font = '17px system-ui';
+          sheetContext.fillText(definition.name + (face === -1 ? ' · gauche' : ' · droite'), x + 20, y + 415);
+        }
+      }
+      const scale = Math.abs(cases[0].matrix[0]);
+      records.push({ id: definition.id, nativeFacing: stance.nativeFacing, width: stance.bounds.width * scale,
+        height: stance.bounds.height * scale, maxWidth: fighter.visual.maxIllustratedWidth, cases });
+    }
+    return { records, image: sheet.toDataURL('image/png') };
+  }, SIDESHOW_BASE_DEFINITIONS.map(({ id, fighterId, name }) => ({ id, fighterId, name })));
+  await fs.writeFile(path.join(output, 'static-stances-both-sides.png'), Buffer.from(illustrated.image.split(',')[1], 'base64'));
+  for (const record of illustrated.records) {
+    assert.ok(record.width > 0 && record.height > 0 && record.width <= record.maxWidth + 0.001, record.id + ': width cap');
+    assert.equal(record.nativeFacing, -1);
+    for (const item of record.cases) {
+      assert.equal(item.unchanged, true);
+      assert.equal(Math.sign(item.matrix[0]), item.face * record.nativeFacing);
+      assert.equal(Math.abs(item.matrix[0]), item.matrix[3]);
+      assert.deepEqual(item.matrix, record.cases.find(other => other.face === item.face).matrix);
+    }
+  }
+  report.appearances = illustrated.records;
+  checked('Five native stances keep uniform scale, static states and correct mirroring on both sides', illustrated.records.map(({ id, width, height }) => ({ id, width, height })));
+
+  for (const stage of SIDESHOW_STAGES) {
+    await home(page); await press(page, '.mode-card[data-mode="training"]');
+    await press(page, '[data-side="0"]'); await press(page, '[data-fighter="pomni"]');
+    await page.locator('#variant-0').selectOption('sideshow-carpomni');
+    await press(page, '[data-side="1"]'); await press(page, '[data-fighter="jax"]');
+    await page.locator('#variant-1').selectOption('sideshow-magicaljax');
+    await press(page, '[data-action="choose-stage"]');
+    await press(page, `[data-stage="${stage.id}"]`);
+    await page.waitForFunction(async id => {
+      const { getStage } = await import('/combat/data.mjs');
+      const { loadStagePlanes } = await import('/combat/stage-parallax.mjs');
+      const art = await loadStagePlanes(getStage(id));
+      const canvas = document.querySelector('#stage-preview');
+      return art?.fullScene && art.layers.length === 1 && canvas?.dataset.stagePreview === id && canvas.toDataURL() === art.still.toDataURL();
+    }, stage.id);
+    assert.ok((await page.locator(`[data-theme="${stage.id}"]`).evaluate(element => getComputedStyle(element).backgroundImage)).includes(stage.id + '/scene-20261214.png'));
+    await page.locator('#stage-preview').screenshot({ path: path.join(output, stage.id + '-preview.png') });
+    await press(page, '[data-action="start"]');
+    await page.waitForFunction(() => window.Encore?.ready && window.Encore.snapshot?.phase === 'fight');
+    assert.ok((await page.locator('.fight-caption').textContent()).includes(stage.name));
+    await press(page, '[data-action="pause"]');
+    // Export the frozen game canvas itself; the pause dialog and its backdrop
+    // would otherwise blur and cover an element screenshot of the arena.
+    const duel = await page.locator('#arena').evaluate(canvas => canvas.toDataURL('image/png'));
+    await fs.writeFile(path.join(output, stage.id + '-duel.png'), Buffer.from(duel.split(',')[1], 'base64'));
+    report.stages.push({ id: stage.id, fullScene: true, playable: true });
+    await press(page, '#modal [data-action="home"]');
+    checked(stage.id + ': native thumbnail, complete selector painting and playable training duel');
+  }
+
+  // A fresh cache lets one missing scene exercise the neutral fallback and retry.
+  const failureContext = await browser.newContext({ viewport: { width: 1440, height: 1100 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
+  const failurePage = await failureContext.newPage();
+  failurePage.on('pageerror', error => report.errors.push(error.message));
+  const missing = '**/stages/sideshowtrain/scene-20261214.png';
+  await failurePage.route(missing, route => route.abort('failed'));
+  await failurePage.goto(base + '/combat/', { waitUntil: 'networkidle' });
+  await press(failurePage, '.mode-card[data-mode="training"]');
+  await press(failurePage, '[data-action="choose-stage"]');
+  await press(failurePage, '[data-stage="sideshowtrain"]');
+  await failurePage.waitForFunction(async () => {
+    const { getStage } = await import('/combat/data.mjs');
+    const { loadStagePlanes } = await import('/combat/stage-parallax.mjs');
+    return !await loadStagePlanes(getStage('sideshowtrain'));
+  });
+  const unavailable = await failurePage.locator('#stage-preview').evaluate(canvas => canvas.toDataURL());
+  await failurePage.locator('#stage-preview').screenshot({ path: path.join(output, 'sideshowtrain-unavailable.png') });
+  await failurePage.unroute(missing);
+  await press(failurePage, '[data-stage="sideshowtrain"]');
+  await failurePage.waitForFunction(async () => {
+    const { getStage } = await import('/combat/data.mjs');
+    const { loadStagePlanes } = await import('/combat/stage-parallax.mjs');
+    const art = await loadStagePlanes(getStage('sideshowtrain'));
+    return art?.fullScene && document.querySelector('#stage-preview')?.toDataURL() === art.still.toDataURL();
+  });
+  assert.notEqual(await failurePage.locator('#stage-preview').evaluate(canvas => canvas.toDataURL()), unavailable);
+  // The lightweight single-process Chromium closes all contexts together.
+  // Defer this context's disposal to the final browser.close() below.
+  checked('An unavailable train painting keeps a labelled neutral surface and returns on a normal retry');
+  for (const definition of SIDESHOW_BASE_DEFINITIONS) for (const slot of ['selection', 'stance']) {
+    assert.ok(artRequests.has(`/assets/encore/base-costumes/${definition.id}/${slot}.png`), definition.id + '/' + slot + ': requested native texture');
+  }
+  // Later reviewed defaults can be loaded by their roster cards during this
+  // original five-family journey. Every extra request must still be a known
+  // published Sideshow portrait or stance, never an invented action drawing.
+  const allowedArt = new Set(COMBAT_COSTUMES.filter(item => item.id.startsWith('sideshow-')).flatMap(item =>
+    ['selection', 'stance'].map(slot => `/assets/encore/base-costumes/${item.id}/${slot}.png`)));
+  assert.ok([...artRequests].every(url => allowedArt.has(url)));
+  assert.ok([...artRequests].every(url => /\/(selection|stance)\.png$/.test(url)));
+  assert.deepEqual(report.errors, []);
+  assert.deepEqual(await hashes(), report.sourceHashes, 'The inspected runtime and manifest must not change during this journey');
+  report.artRequests = [...artRequests].sort();
+  report.pass = true;
+} catch (error) {
+  report.failure = error.stack || String(error); process.exitCode = 1; console.error(report.failure);
+} finally {
+  await browser?.close();
+  report.completedAt = new Date().toISOString();
+  await fs.writeFile(path.join(output, 'browser-report.json'), JSON.stringify(report, null, 2) + '\n');
+  console.log('ENCORE_SIDESHOW_SUMMARY ' + JSON.stringify({ pass: report.pass, checks: report.checks.length }));
+}

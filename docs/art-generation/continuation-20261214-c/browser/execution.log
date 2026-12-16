@@ -1,0 +1,12 @@
+PASS series-20261214-coachdictatorer: own portrait, circus filter and wardrobe comparison
+PASS series-20261214-evilorbsman: own portrait, circus filter and wardrobe comparison
+PASS sideshow-ganglebroom: own portrait, circus filter and wardrobe comparison
+PASS Official identity names and historical IDs remain searchable without changing archive ownership
+PASS Default rivals, their baseball aliases and archive cards use the reviewed corrected pair
+PASS Gangle remains a campaign costume; the Evil appearances stay with existing free-match rivals
+PASS Three native stances keep uniform scale, static states and correct mirroring on both sides
+PASS pillowfort: native thumbnail, complete selector painting and playable training duel
+PASS presidentoffice: native thumbnail, complete selector painting and playable training duel
+PASS traincanyon: native thumbnail, complete selector painting and playable training duel
+PASS An unavailable location painting keeps a labelled neutral surface and returns on a normal retry
+ENCORE_CONTINUATION_SUMMARY {"pass":true,"checks":11}

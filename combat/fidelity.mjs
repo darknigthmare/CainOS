@@ -5,6 +5,9 @@ import { COSTUME_ADDITION_SOURCES } from './costume-additions.mjs';
 import { BASE_SPRITE_SOURCES } from './base-sprite-content.mjs';
 import { COMPLETED_STAGE_SOURCES, COMPLETED_STAGE_FIDELITY } from './fidelity-completion-stages-20261127.mjs';
 import { MAX_ILLUSTRATED_SOURCES, MAX_ILLUSTRATED_FIDELITY } from './fidelity-max-illustrated-20261127.mjs';
+import { SIDESHOW_STAGE_SOURCES, SIDESHOW_STAGE_FIDELITY } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGE_SOURCES, CONTINUATION_20261214_STAGE_FIDELITY } from './continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGE_SOURCES, CONTINUATION_20261214_C_STAGE_FIDELITY } from './continuation-stages-20261214-c.mjs';
 
 /**
  * Shared provenance for the codex and the planning workbook.
@@ -30,6 +33,9 @@ export const FIDELITY_SOURCES = freeze([
   ...CROSSOVER_STAGE_SOURCES,
   ...COMPLETED_STAGE_SOURCES,
   ...MAX_ILLUSTRATED_SOURCES,
+  ...SIDESHOW_STAGE_SOURCES,
+  ...CONTINUATION_20261214_STAGE_SOURCES,
+  ...CONTINUATION_20261214_C_STAGE_SOURCES,
   { id: 'glitch', title: 'GLITCH — The Amazing Digital Circus', url: 'https://www.glitchprod.com/digital-circus', kind: 'Source primaire', scope: 'Présentation officielle et galerie de la série. La page ne documente ni les règles de combat ni les dimensions du jeu.' },
   episode('ep1', 'Pilot', 'HwAPLk_sQ3w', 'Référence du cirque, de ses résidents, de Caine, Bubble, Kaufmo et des Gloinks. Les plans non décrits dans les visuels consultés restent à revoir.'),
   episode('ep2', 'Candy Carrier Chaos!', '4ofJpOEXrZs', 'Référence de Candy Canyon et de ses personnages. Les attaques du fan-game ne sont pas attestées par ce lien.'),
@@ -640,6 +646,9 @@ export const MOVE_FIDELITY = freeze({
 });
 
 export const STAGE_FIDELITY = freeze({
+  ...SIDESHOW_STAGE_FIDELITY,
+  ...CONTINUATION_20261214_STAGE_FIDELITY,
+  ...CONTINUATION_20261214_C_STAGE_FIDELITY,
   memoryfracture: record([], ['Arches rouge-violet disjointes, miroir ovale fracturé et éclats de verre suspendus dans le décor original du jeu.'], 'Composition originale pour les abstractions inventées : trois plans, piste à y568, lumières et musique créées pour Encore.', 'Création originale Encore', 'Ce lieu est inventé. Les références du cirque fixent une direction artistique ; aucune scène officielle ni reproduction canonique 1:1 n’est revendiquée.'),
   abstractionthreshold: record([], ['Faille noire facettée, arches d’obsidienne et petits yeux colorés dans le lointain ; passerelle horizontale dégagée.'], 'Composition originale pour les abstractions : parallaxe, piste à y568, pulsations discrètes et ambiance sonore créées pour Encore.', 'Création originale Encore', 'Ce seuil est un lieu de fan-game inventé. Aucun plan officiel, aucune géographie canonique ni dimension mesurée n’est revendiqué.'),
   falseexit: record(['ep1', 'glitch-false-exit'],
