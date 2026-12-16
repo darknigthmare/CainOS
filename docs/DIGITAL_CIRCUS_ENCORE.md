@@ -1543,3 +1543,5 @@ File de production exploitable : [CSV des états de costumes absents](bible/COMB
 [Qualification des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_TRIAGE_2026-12-16.csv) : classification préliminaire des 814 lignes par identité invitée, alias, override, projection ou décor. Les archives non reconnues restent à qualifier ; aucune suppression automatique.
 
 [Qualification détaillée des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_QUALIFIED_2026-12-16.csv) : les 28 identités restantes sont classées selon les annexes de réconciliation. Les abstractions ont des dossiers dédiés à comparer ; props, effets et projections ne nécessitent pas automatiquement dix poses. Classification de production, pas validation visuelle.
+
+[Réconciliation des dossiers abstractions](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_RECONCILED_2026-12-16.csv) : 60 cibles d'archives disposent déjà d'un fichier dédié de même état dans abstractions/. Total brut 2748, après exclusion de ces doublons de chemin 2688, encore provisoire. Ne pas régénérer ces fichiers sans motif de qualité.
