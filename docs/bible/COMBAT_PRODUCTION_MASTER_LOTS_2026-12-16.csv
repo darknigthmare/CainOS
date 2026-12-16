@@ -1,0 +1,14 @@
+category,lot,count,next_action,evidence
+official,Sideshow candidates,5,reference verification,not confirmed missing
+official,December stage layers,24,reference and art,missing dedicated paths
+costume,Base appearances,225,anatomy and source review,candidate states
+crossover,Existing costume states,1079,art production,missing dedicated paths
+narrative,Campaign illustrations,480,story and art,missing dedicated paths
+narrative,Finale backgrounds,150,art,missing dedicated paths
+guest,Guest poses,350,identity and art review,candidate states
+archive,Identity mapping,190,reconcile,held
+archive,Props and effects,120,replace inappropriate pose requests,held
+archive,Projections,70,review,held
+archive,Abstraction alternate files,60,exclude duplicate requests,existing
+crossover,Max new families,21,optional design then art,outside pose queue
+original,Human resident concepts,10,visual validation,not implemented
