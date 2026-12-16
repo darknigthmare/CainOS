@@ -1,0 +1,28 @@
+# Consolidation boss, transitions et extensions — 16 décembre 2026
+
+PR 18. Contrats existants : [Arènes et boss](ARENES_TRANSITIONS_BOSS.md), [Extensions](EXTENSIONS_COMBAT_INTEGRATION.md). Le Boss Rush actuel est décrit comme quatre duels : Gloink Queen, Fudge, Kaufmo abstrait, Caine. Les phases dédiées et le mode Boss Combat autonome restent à produire. Six transitions spécifiées, zéro intégré selon le contrat : bigtop→backstage, bigtop→grounds, backstage→falseexit, backstage→cellar, candy→undermap, memoryfracture→abstractionthreshold. Assets : rideau, toile, porte, trappe, plancher, miroir et raccords. Conserver règles compétitives sans danger par défaut.
+
+| Domaine | Contrat existant | Statut documentaire |
+|---|---|---|
+| Taunts, sélection, désélection | 192 fiches pour 64 artistes | Partiel statique ; gestes complets à produire |
+| Duos | 12 | Assistance, tag, super et finale à intégrer |
+| Bonus | 8 | À intégrer |
+| Archives | 5 salles, 4 liens réciproques | Hub à intégrer |
+| Déblocages | 9 règles | À intégrer |
+| Soutien externe | 3 modèles | Désactivés |
+| Acceptation extensions | 40 scénarios | Non exécutés ici |
+| Guide extensions | 38 rubriques, 114 exigences | Documenté |
+
+## Index des annexes d'audit
+- [AUDIT_2026-12-15](COMBAT_COVERAGE_AUDIT_2026-12-15.md)
+- [ASSETS_2026-12-15](COMBAT_COVERAGE_ASSETS_2026-12-15.md)
+- [INDIVIDUAL_INDEX_2026-12-15](COMBAT_COVERAGE_INDIVIDUAL_INDEX_2026-12-15.md)
+- [MANIFEST_2026-12-15](COMBAT_COVERAGE_MANIFEST_2026-12-15.md)
+- [PROJECTILES_EPISODES_2026-12-15](COMBAT_COVERAGE_PROJECTILES_EPISODES_2026-12-15.md)
+- [NARRATIVE_2026-12-15](COMBAT_COVERAGE_NARRATIVE_2026-12-15.md)
+- [MOVES_2026-12-15](COMBAT_COVERAGE_MOVES_2026-12-15.md)
+- [CANON_REGISTER_2026-12-16](COMBAT_COVERAGE_CANON_REGISTER_2026-12-16.md)
+- [AUDIO_VFX_2026-12-16](COMBAT_COVERAGE_AUDIO_VFX_2026-12-16.md)
+- [ARCHIVE_RECONCILIATION_2026-12-16](COMBAT_COVERAGE_ARCHIVE_RECONCILIATION_2026-12-16.md)
+
+Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes lacunes Ribbit ne doivent pas remplacer les inventaires récents (35 arènes, 110 combattants, 465 dossiers crossover). Les contrats ne sont pas des preuves d'implémentation. Aucun test ni changement moteur.
