@@ -52,3 +52,5 @@ Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes la
 - [Originals — costumes et abstractions](COMBAT_COVERAGE_ORIGINALS_APPEARANCES_2026-12-16.md)
 
 - [Originals — arènes et direction artistique](COMBAT_COVERAGE_ORIGINALS_STAGES_2026-12-16.md)
+
+- [Originals — bible visuelle et comportementale](COMBAT_COVERAGE_ORIGINALS_MODEL_SHEETS_2026-12-16.md)
