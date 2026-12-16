@@ -16,6 +16,7 @@ import { GAME_VERSION, SAVE_KEY, REPLAY_KEY, replayRulesVersion, validateReplay 
 import { PRE_SIDESHOW_STAGE_IDS } from '../combat/catalog-history.mjs';
 import { SIDESHOW_STAGES } from '../combat/sideshow-stages-20261214.mjs';
 import { CONTINUATION_20261214_STAGES } from '../combat/continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from '../combat/continuation-stages-20261214-c.mjs';
 
 let playwright;
 try { playwright = await import('playwright'); }
@@ -135,7 +136,7 @@ async function completeWithKeyboard() {
 
 try {
   assert.equal(GAME_VERSION, '0.7.0'); assert.equal(FIGHTERS.length, 64);
-  assert.deepEqual(STAGES.map(stage => stage.id), [...PRE_SIDESHOW_STAGE_IDS, ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id)]);
+  assert.deepEqual(STAGES.map(stage => stage.id), [...PRE_SIDESHOW_STAGE_IDS, ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_C_STAGES.map(stage => stage.id)]);
   browser = await playwright.chromium.launch({ headless: true, executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined, args: ['--no-sandbox', '--disable-dev-shm-usage', '--single-process', '--no-zygote'] });
   report.browserVersion = browser.version();
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true, serviceWorkers: 'block' });
