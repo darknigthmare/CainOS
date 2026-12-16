@@ -56,3 +56,5 @@ Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes la
 - [Originals — bible visuelle et comportementale](COMBAT_COVERAGE_ORIGINALS_MODEL_SHEETS_2026-12-16.md)
 
 - [Originals — accessoires et effets](COMBAT_COVERAGE_ORIGINALS_EQUIPMENT_2026-12-16.md)
+
+- [Sideshow — réconciliation des apparences](COMBAT_COVERAGE_SIDESHOW_RECONCILIATION_2026-12-16.md)
