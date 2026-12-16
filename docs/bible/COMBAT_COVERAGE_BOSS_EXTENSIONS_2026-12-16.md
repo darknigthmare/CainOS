@@ -42,3 +42,5 @@ Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes la
 - [Originals — techniques individuelles](COMBAT_COVERAGE_ORIGINALS_MOVESETS_2026-12-16.md)
 
 - [Originals — boss et phases](COMBAT_COVERAGE_ORIGINALS_BOSSES_2026-12-16.md)
+
+- [Originals — ennemis](COMBAT_COVERAGE_ORIGINALS_ENEMIES_2026-12-16.md)
