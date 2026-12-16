@@ -17,3 +17,17 @@ test('mapped exhibition projectiles resolve to published art and preserve named 
     }
   }
 });
+
+ test('every exhibition guest has an explicit published projectile mapping', () => {
+  const guests = COMBAT_FIGHTERS.filter(f => f.guest);
+  assert.equal(guests.length, 46);
+  assert.deepEqual(Object.keys(GUEST_PROJECTILE_ART).sort(), guests.map(f => f.id).sort());
+  for (const f of guests) {
+    const spec = PROJECTILE_ART[GUEST_PROJECTILE_ART[f.id]];
+    assert.ok(spec && ART_FILES.includes(spec.src), f.id);
+    for (const [slot, def] of Object.entries(f.moves)) {
+      if (def.kind !== 'projectile') continue;
+      assert.equal(projectileArtSpec({ slot }, { f }), spec, f.id);
+    }
+  }
+});
