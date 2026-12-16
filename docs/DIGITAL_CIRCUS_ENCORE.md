@@ -1549,3 +1549,5 @@ File de production exploitable : [CSV des états de costumes absents](bible/COMB
 [Décisions de production des archives](bible/COMBAT_PRODUCTION_QUEUE_ARCHIVES_DECISIONS_2026-12-16.csv) : 60 fichiers alternatifs présents, 120 demandes de poses à remplacer par une revue d'accessoires/effets, 70 demandes de projections suspendues, 190 demandes d'identités à réconcilier, 350 poses d'invités à examiner, 24 couches à référencer. Aucun fichier supprimé ; les demandes suspendues ne sont pas des manquants confirmés.
 
 [Priorités des costumes](bible/COMBAT_PRODUCTION_QUEUE_COSTUMES_PRIORITIES_2026-12-16.csv) : 225 états de familles base-costumes à examiner sur références avant les 1079 états crossover. La catégorie base ne certifie pas le canon ; les formes statiques atypiques peuvent rester statiques si leur anatomie ne permet pas une pose conventionnelle.
+
+[Répartition crossover par univers](bible/COMBAT_PRODUCTION_QUEUE_CROSSOVER_SUMMARY_2026-12-16.csv) : agrégation des 1079 états absents dans les familles existantes, hors costumes entièrement absents. Ne pas confondre avec la couverture de la franchise entière.
