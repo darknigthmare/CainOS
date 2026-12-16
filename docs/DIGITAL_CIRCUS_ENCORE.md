@@ -1523,4 +1523,13 @@ ses extensions. Le classeur conserve ces manquants et leurs critères de récept
 
 ## Audit consolidé du 15–16 décembre 2026
 
-[Consulter l'index des onze annexes de couverture](bible/COMBAT_COVERAGE_BOSS_EXTENSIONS_2026-12-16.md). Les inventaires récents de la PR 18 documentent 110 combattants libres, 64 de campagne, 599 costumes libres, 35 arènes et 6347 chemins graphiques. Les chiffres historiques ci-dessus restent des instantanés datés, notamment les anciens manquants de Ribbit et les archives sans kit. Les annexes distinguent présence manifeste, raccordement statique, conception et validation visuelle ; elles ne certifient pas la fidélité 1:1 ni des tests nouveaux.
+[Consulter l'index consolidé des annexes de couverture](bible/COMBAT_COVERAGE_BOSS_EXTENSIONS_2026-12-16.md). Les inventaires récents de la PR 18 documentent 110 combattants libres, 64 de campagne, 599 costumes libres, 35 arènes et 6347 chemins graphiques. Les chiffres historiques ci-dessus restent des instantanés datés, notamment les anciens manquants de Ribbit et les archives sans kit. Les annexes distinguent présence manifeste, raccordement statique, conception et validation visuelle ; elles ne certifient pas la fidélité 1:1 ni des tests nouveaux.
+
+
+### Synthèse de production — 16 décembre 2026
+
+Référence PR 18 : 110 combattants libres, 64 campagnes, 599 costumes libres, 35 arènes, 6347 chemins graphiques. Les 86 kits partagés (40 secondaires et 46 invités) représentent 860 slots, pas une obligation de 860 nouveaux coups. 103 familles statiques, 24 couches de parallaxe cibles sur huit décors récents, 480 illustrations narratives cibles et 150 fonds de finales dédiés à examiner. Ces objectifs ne sont pas des assets livrés et peuvent se recouper.
+
+Ordre de production proposé : (1) vérifier les cinq candidats Sideshow et les références visuelles, (2) compléter les décors officiels et les accessoires attestés, (3) individualiser les kits des résidents et rivaux prioritaires, (4) compléter les illustrations et poses, (5) valider les dix avatars Originals comme résidents humains fictifs avant génération. Les Originals (10 résidents, 20 arènes, 20 ennemis, 20 boss, 30 costumes) restent des propositions non canoniques, non implémentées. Les abstractions proposées ne sont pas incluses automatiquement dans le roster.
+
+Critère de clôture : référence, fichier, identité stable, raccordement, contrôle visuel et test en jeu distincts. Le classeur historique reste à synchroniser. Aucun nouveau test exécuté dans cette passe documentaire.
