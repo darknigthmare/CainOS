@@ -62,3 +62,5 @@ Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes la
 - [Décors de décembre — couches manquantes](COMBAT_COVERAGE_DECEMBER_STAGE_LAYERS_2026-12-16.md)
 
 - [Invités — promotion et projectiles](COMBAT_COVERAGE_GUEST_PROMOTION_2026-12-16.md)
+
+- [Kits partagés — contrat et vérification](COMBAT_COVERAGE_SHARED_KIT_CONTRACT_2026-12-16.md)
