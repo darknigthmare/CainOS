@@ -26,3 +26,10 @@ PR 18. Contrats existants : [Arènes et boss](ARENES_TRANSITIONS_BOSS.md), [Exte
 - [ARCHIVE_RECONCILIATION_2026-12-16](COMBAT_COVERAGE_ARCHIVE_RECONCILIATION_2026-12-16.md)
 
 Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes lacunes Ribbit ne doivent pas remplacer les inventaires récents (35 arènes, 110 combattants, 465 dossiers crossover). Les contrats ne sont pas des preuves d'implémentation. Aucun test ni changement moteur.
+
+## Annexes complémentaires
+
+- [COSTUME_EXTENSIONS](COMBAT_COVERAGE_COSTUME_EXTENSIONS_2026-12-16.md)
+- [COSTUME_POSES](COMBAT_COVERAGE_COSTUME_POSES_2026-12-16.md)
+- [INDEPENDENT_POSES](COMBAT_COVERAGE_INDEPENDENT_POSES_2026-12-16.md)
+- [PRODUCTION_BACKLOG](COMBAT_COVERAGE_PRODUCTION_BACKLOG_2026-12-16.md)
