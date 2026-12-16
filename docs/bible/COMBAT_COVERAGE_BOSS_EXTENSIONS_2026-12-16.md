@@ -36,3 +36,5 @@ Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes la
 
 - [Équipements](COMBAT_COVERAGE_EQUIPMENT_2026-12-16.md)
 - [Programmes de combat](COMBAT_COVERAGE_PROGRAMS_2026-12-16.md)
+
+- [Extension Originals — propositions](COMBAT_COVERAGE_ORIGINALS_2026-12-16.md)
