@@ -1,4 +1,4 @@
-import { FIGHTERS } from './data.mjs';
+import { FIGHTERS, COMBAT_FIGHTERS } from './data.mjs';
 import { ART_FILES } from './offline-manifest.mjs';
 import { projectilePresentation } from './render-presentation.mjs';
 
@@ -107,17 +107,21 @@ export const ABSTRACTION_PROJECTILE_ART = Object.freeze({
   originalabstractedkinger: abstraction('abstraction-kinger-bastion', 'Créneau noir et violet à œil cyan et courte garniture de cape ; fragment original de son bastion inventé.'),
   originalabstractedzooble: abstraction('abstraction-zooble-fragment', 'Triangle asymétrique noir à pièces cyan, roses et jaunes ; accessoire original partagé par ses deux tirs.'),
 });
+// Exhibition guests reuse existing art; no new canonical powers are implied.
+export const GUEST_PROJECTILE_ART = Object.freeze({ evilpomni: 'juggle', eviljax: 'key', evilragatha: 'button', evilkinger: 'pellet', evilzooble: 'module', evilorbsman: 'orbsman-orb' });
 const namedMoves = new Map(), fighterMoves = new Map();
-for (const fighter of FIGHTERS) {
+for (const fighter of COMBAT_FIGHTERS) {
   const slots = new Map();
   for (const [slot, move] of Object.entries(fighter.moves || {})) {
     if (move.kind !== 'projectile') continue;
     const motif = ABSTRACTION_PROJECTILE_ART[fighter.id]?.motif
       || NPC_PROJECTILE_ART[fighter.id]?.motif
+      || GUEST_PROJECTILE_ART[fighter.id]
       || projectilePresentation({ def: move }, { f: fighter });
     const spec = PROJECTILE_ART[motif];
     if (!spec) continue;
-    namedMoves.set(move.name, spec); slots.set(slot, spec);
+    if (!namedMoves.has(move.name) || FIGHTERS.includes(fighter)) namedMoves.set(move.name, spec);
+    slots.set(slot, spec);
   }
   fighterMoves.set(fighter.id, slots);
 }
