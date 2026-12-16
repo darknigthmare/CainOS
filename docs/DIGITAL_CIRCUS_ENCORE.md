@@ -1551,3 +1551,5 @@ File de production exploitable : [CSV des états de costumes absents](bible/COMB
 [Priorités des costumes](bible/COMBAT_PRODUCTION_QUEUE_COSTUMES_PRIORITIES_2026-12-16.csv) : 225 états de familles base-costumes à examiner sur références avant les 1079 états crossover. La catégorie base ne certifie pas le canon ; les formes statiques atypiques peuvent rester statiques si leur anatomie ne permet pas une pose conventionnelle.
 
 [Répartition crossover par univers](bible/COMBAT_PRODUCTION_QUEUE_CROSSOVER_SUMMARY_2026-12-16.csv) : agrégation des 1079 états absents dans les familles existantes, hors costumes entièrement absents. Ne pas confondre avec la couverture de la franchise entière.
+
+[Couverture crossover de Max](bible/COMBAT_PRODUCTION_QUEUE_MAX_CROSSOVERS_2026-12-16.csv) : 27 combinaisons, 6 dossiers présents et 21 absents. Objectif proposé de 42 dessins statiques ou 231 états complets pour les familles absentes, hors file des poses existantes. Vérifier les définitions de costumes avant intégration.
