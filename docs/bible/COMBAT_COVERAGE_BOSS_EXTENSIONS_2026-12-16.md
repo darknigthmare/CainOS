@@ -60,3 +60,5 @@ Les chiffres historiques de 29 arènes, 74 archives sans kit et les anciennes la
 - [Sideshow — réconciliation des apparences](COMBAT_COVERAGE_SIDESHOW_RECONCILIATION_2026-12-16.md)
 
 - [Décors de décembre — couches manquantes](COMBAT_COVERAGE_DECEMBER_STAGE_LAYERS_2026-12-16.md)
+
+- [Invités — promotion et projectiles](COMBAT_COVERAGE_GUEST_PROMOTION_2026-12-16.md)
