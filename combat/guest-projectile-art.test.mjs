@@ -31,3 +31,17 @@ test('mapped exhibition projectiles resolve to published art and preserve named 
     }
   }
 });
+
+import { projectilePresentation } from './render-presentation.mjs';
+
+test('guest fallback motif matches the published texture motif', () => {
+  for (const f of COMBAT_FIGHTERS.filter(f => f.guest)) {
+    for (const [slot, def] of Object.entries(f.moves)) {
+      if (def.kind !== 'projectile') continue;
+      const motif = GUEST_PROJECTILE_ART[f.id];
+      assert.equal(projectilePresentation({ def }, { f }), motif, f.id);
+      assert.equal(projectilePresentation({ def }, { f: COMBAT_FIGHTERS[0] }), motif, f.id);
+      assert.equal(projectilePresentation({ slot }, { f }), motif, f.id);
+    }
+  }
+});
