@@ -1519,3 +1519,8 @@ Le réseau/rollback, tag/assists, coopération, campagnes par épisode, finisher
 cinématiques avec nouvelles animations dessinées, synchronisation cloud des combats, économie/déblocages et paquets
 natifs ne sont pas livrés. Reprendre le noyau CQC ne signifie pas reprendre toutes
 ses extensions. Le classeur conserve ces manquants et leurs critères de réception.
+
+
+## Audit consolidé du 15–16 décembre 2026
+
+[Consulter l'index des onze annexes de couverture](bible/COMBAT_COVERAGE_BOSS_EXTENSIONS_2026-12-16.md). Les inventaires récents de la PR 18 documentent 110 combattants libres, 64 de campagne, 599 costumes libres, 35 arènes et 6347 chemins graphiques. Les chiffres historiques ci-dessus restent des instantanés datés, notamment les anciens manquants de Ribbit et les archives sans kit. Les annexes distinguent présence manifeste, raccordement statique, conception et validation visuelle ; elles ne certifient pas la fidélité 1:1 ni des tests nouveaux.
