@@ -108,7 +108,7 @@ export const ABSTRACTION_PROJECTILE_ART = Object.freeze({
   originalabstractedzooble: abstraction('abstraction-zooble-fragment', 'Triangle asymétrique noir à pièces cyan, roses et jaunes ; accessoire original partagé par ses deux tirs.'),
 });
 // Exhibition guests reuse existing art; no new canonical powers are implied.
-export const GUEST_PROJECTILE_ART = Object.freeze({ evilpomni: 'juggle', eviljax: 'key', evilragatha: 'button', evilkinger: 'pellet', evilzooble: 'module', evilorbsman: 'orbsman-orb' });
+export const GUEST_PROJECTILE_ART = Object.freeze({ evilpomni: 'juggle', eviljax: 'key', evilragatha: 'button', evilkinger: 'pellet', evilzooble: 'module', evilorbsman: 'orbsman-orb', gloinkstar: 'gloink', gloinkcube: 'gloink', gloinkpyramid: 'gloink', gloinkcrescent: 'gloink', gloinkpin: 'gloink', gloinkround: 'gloink', horrorghost: 'spectral-shot', horrormonster: 'spectral-shot', ragathamothershadow: 'spectral-shot', laughingshadows: 'spectral-shot', truthtellerfish: 'bubble', liarfish: 'bubble', creditsfish: 'bubble', healingbutterfly: 'sugar', themachine: 'module', floatingworm: 'juggle' });
 const namedMoves = new Map(), fighterMoves = new Map();
 for (const fighter of COMBAT_FIGHTERS) {
   const slots = new Map();
