@@ -1555,3 +1555,5 @@ File de production exploitable : [CSV des états de costumes absents](bible/COMB
 [Couverture crossover de Max](bible/COMBAT_PRODUCTION_QUEUE_MAX_CROSSOVERS_2026-12-16.csv) : 27 combinaisons, 6 dossiers présents et 21 absents. Objectif proposé de 42 dessins statiques ou 231 états complets pour les familles absentes, hors file des poses existantes. Vérifier les définitions de costumes avant intégration.
 
 [Couverture crossover des 40 secondaires](bible/COMBAT_CROSSOVER_SECONDARY_COVERAGE_2026-12-16.csv) : matrice par univers, trois styles maximum. Les absences sont des possibilités d'extension, pas des obligations de production ; sélectionner selon pertinence narrative et visuelle.
+
+[Couverture crossover invités et abstractions](bible/COMBAT_CROSSOVER_GUEST_ABSTRACTION_COVERAGE_2026-12-16.csv) : 46 invités et 10 abstractions supplémentaires, aucun dossier crossover identifié. Ne pas traiter les 1512 combinaisons théoriques comme des manquants obligatoires ; projections et abstractions exigent une justification particulière.
