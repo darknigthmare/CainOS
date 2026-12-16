@@ -10,6 +10,7 @@ import { ART_FILES } from '../combat/offline-manifest.mjs';
 import { PRE_SIDESHOW_STAGE_IDS } from '../combat/catalog-history.mjs';
 import { SIDESHOW_STAGES } from '../combat/sideshow-stages-20261214.mjs';
 import { CONTINUATION_20261214_STAGES } from '../combat/continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from '../combat/continuation-stages-20261214-c.mjs';
 
 let playwright;
 try { playwright = await import('playwright'); }
@@ -34,10 +35,10 @@ try {
   await page.locator('.mode-card[data-mode="training"]').click();
   await page.locator('[data-action="choose-stage"]').click();
   const rebuiltIds = ['falseexit', 'undermap', 'kingdom', 'spudsy', 'bigtop', 'candy', 'manor', 'cellar', 'void', 'lake', 'gloink', 'grounds', 'backstage',
-    ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id)];
+    ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_C_STAGES.map(stage => stage.id)];
   assert.deepEqual(Object.keys(REBUILT_STAGE_SCENES).sort(), [...rebuiltIds].sort(),
     'The full-scene contract covers the thirteen rebuilt arenas and each reviewed Sideshow scene');
-  assert.deepEqual(STAGES.map(stage => stage.id), [...PRE_SIDESHOW_STAGE_IDS, ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id)],
+  assert.deepEqual(STAGES.map(stage => stage.id), [...PRE_SIDESHOW_STAGE_IDS, ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_C_STAGES.map(stage => stage.id)],
     'New scenes append after the complete historical stage catalogue');
   for (const id of rebuiltIds) assert.ok(ART_FILES.includes(REBUILT_STAGE_SCENES[id].path), id + ': full painting absent from the published art pack');
 
