@@ -1535,3 +1535,5 @@ Ordre de production proposé : (1) vérifier les cinq candidats Sideshow et les 
 Critère de clôture : référence, fichier, identité stable, raccordement, contrôle visuel et test en jeu distincts. Le classeur historique reste à synchroniser. Aucun nouveau test exécuté dans cette passe documentaire.
 
 File de production exploitable : [CSV des états de costumes absents](bible/COMBAT_PRODUCTION_QUEUE_COSTUMES_2026-12-16.csv), 1304 lignes calculées sur 490 dossiers du manifeste. Absence de fichier dédié, pas nécessairement absence de rendu en jeu.
+
+[File narrative et finales](bible/COMBAT_PRODUCTION_QUEUE_NARRATIVE_2026-12-16.csv) : 630 cibles sans fichier dédié, calculées sur 64 identités (extensions et dossiers campagne existants). Les fallbacks restent possibles.
