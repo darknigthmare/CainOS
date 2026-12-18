@@ -24,6 +24,7 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [EP01 — Fusions vague 04](SPINOFF_EP01_FUSIONS_VAGUE_04.md) | 3636 triples avec deux parents du noyau et un autre parent. |
 | [EP01 — Fusions vague 05](SPINOFF_EP01_FUSIONS_VAGUE_05.md) | Registre compact reproductible de 45450 triples avec un parent du noyau. |
 | [EP01 — Fusions vague 06](SPINOFF_EP01_FUSIONS_VAGUE_06.md) | 166650 triples hors noyau ; clôture du registre combinatoire principal. |
+| [EP01 — Mutations spéciales](SPINOFF_EP01_MUTATIONS_SPECIALES.md) | Modificateurs roues/abstraction, 610 cibles et sept pilotes. |
 
 ## Périmètre de cette intégration
 
