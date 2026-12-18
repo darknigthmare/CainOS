@@ -22,6 +22,7 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [EP01 — Fusions vague 02](SPINOFF_EP01_FUSIONS_VAGUE_02.md) | 909 doubles entre noyau et autres parents, briefs matriciels. |
 | [EP01 — Fusions vague 03](SPINOFF_EP01_FUSIONS_VAGUE_03.md) | Registre des 5050 doubles restants et contrats artistiques par famille. |
 | [EP01 — Fusions vague 04](SPINOFF_EP01_FUSIONS_VAGUE_04.md) | 3636 triples avec deux parents du noyau et un autre parent. |
+| [EP01 — Fusions vague 05](SPINOFF_EP01_FUSIONS_VAGUE_05.md) | Registre compact reproductible de 45450 triples avec un parent du noyau. |
 
 ## Périmètre de cette intégration
 
