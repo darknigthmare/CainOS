@@ -17,6 +17,8 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [Direction artistique et Derniers Actes](DIRECTION_ARTISTIQUE_ET_DERNIERS_ACTES.md) | Anatomie, fidélité, conclusions après verdict, cibles compatibles et production statique. |
 | [Fiches A–J et critères](MODELES_ET_CRITERES.md) | Modèles associés au projet et définition de terminé pour chaque étape. |
 | [Spin-off EP01 — Roues et fusions](SPINOFF_EP01_ROUES_FUSIONS.md) | 110 parents, roues, fusions doubles et triples, contrats artistiques et priorités ; conception non implémentée. |
+| [EP01 — Production artistique](SPINOFF_EP01_PRODUCTION_ART.md) | 110 briefs roues, 36 doubles et 84 triples prioritaires. |
+| [Extensions originales et roadmap](EXTENSIONS_ORIGINALES_ET_ROADMAP.md) | 12 collections, contrats gameplay et critères de réception. |
 
 ## Périmètre de cette intégration
 
