@@ -25,6 +25,7 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [EP01 — Fusions vague 05](SPINOFF_EP01_FUSIONS_VAGUE_05.md) | Registre compact reproductible de 45450 triples avec un parent du noyau. |
 | [EP01 — Fusions vague 06](SPINOFF_EP01_FUSIONS_VAGUE_06.md) | 166650 triples hors noyau ; clôture du registre combinatoire principal. |
 | [EP01 — Mutations spéciales](SPINOFF_EP01_MUTATIONS_SPECIALES.md) | Modificateurs roues/abstraction, 610 cibles et sept pilotes. |
+| [Résidents originaux — lot 01](ORIGINAL_RESIDENTS_LOT_01.md) | 25 nouveaux avatars humains fictifs, personnalité, anatomie, route et abstraction. |
 
 ## Périmètre de cette intégration
 
