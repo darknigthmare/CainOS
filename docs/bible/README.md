@@ -20,6 +20,7 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [EP01 — Production artistique](SPINOFF_EP01_PRODUCTION_ART.md) | 110 briefs roues, 36 doubles et 84 triples prioritaires. |
 | [Extensions originales et roadmap](EXTENSIONS_ORIGINALES_ET_ROADMAP.md) | 12 collections, contrats gameplay et critères de réception. |
 | [EP01 — Fusions vague 02](SPINOFF_EP01_FUSIONS_VAGUE_02.md) | 909 doubles entre noyau et autres parents, briefs matriciels. |
+| [EP01 — Fusions vague 03](SPINOFF_EP01_FUSIONS_VAGUE_03.md) | Registre des 5050 doubles restants et contrats artistiques par famille. |
 
 ## Périmètre de cette intégration
 
