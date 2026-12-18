@@ -19,6 +19,7 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [Spin-off EP01 — Roues et fusions](SPINOFF_EP01_ROUES_FUSIONS.md) | 110 parents, roues, fusions doubles et triples, contrats artistiques et priorités ; conception non implémentée. |
 | [EP01 — Production artistique](SPINOFF_EP01_PRODUCTION_ART.md) | 110 briefs roues, 36 doubles et 84 triples prioritaires. |
 | [Extensions originales et roadmap](EXTENSIONS_ORIGINALES_ET_ROADMAP.md) | 12 collections, contrats gameplay et critères de réception. |
+| [EP01 — Fusions vague 02](SPINOFF_EP01_FUSIONS_VAGUE_02.md) | 909 doubles entre noyau et autres parents, briefs matriciels. |
 
 ## Périmètre de cette intégration
 
