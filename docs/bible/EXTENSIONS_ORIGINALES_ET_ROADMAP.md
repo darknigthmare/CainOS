@@ -1,5 +1,7 @@
 # Encore — Extensions originales et feuille de route gameplay
 
+**Priorité artistique :** pour les nouveaux résidents humains, appliquer [la direction révisée](RESIDENTS_ORIGINAUX_DIRECTION_REVISEE.md), qui remplace les consignes objet-jouet génériques. Les anciens briefs incompatibles sont à reprendre avant production.
+
 Statut : propositions détaillées pour production, non implémentées. Toutes les nouvelles aventures et transformations ci-dessous sont originales, pas des événements canoniques.
 
 ## Douze collections
