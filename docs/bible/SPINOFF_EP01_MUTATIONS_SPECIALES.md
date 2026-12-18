@@ -1,5 +1,7 @@
 # EP01 — Modificateurs et collections spéciales
 
+**Priorité artistique :** pour les nouveaux résidents humains, appliquer [la direction révisée](RESIDENTS_ORIGINAUX_DIRECTION_REVISEE.md), qui remplace les consignes objet-jouet génériques. Les anciens briefs incompatibles sont à reprendre avant production.
+
 Statut : conception originale Encore, non implémentée. Référence EP01 à vérifier. Les 221925 entrées du registre principal sont des possibilités, pas des assets disponibles.
 
 ## Modificateurs
