@@ -16,6 +16,7 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [Arènes, connexions et boss](ARENES_TRANSITIONS_BOSS.md) | Quatre axes de stage, 6 liaisons proposées et 4 contrats de boss. |
 | [Direction artistique et Derniers Actes](DIRECTION_ARTISTIQUE_ET_DERNIERS_ACTES.md) | Anatomie, fidélité, conclusions après verdict, cibles compatibles et production statique. |
 | [Fiches A–J et critères](MODELES_ET_CRITERES.md) | Modèles associés au projet et définition de terminé pour chaque étape. |
+| [Spin-off EP01 — Roues et fusions](SPINOFF_EP01_ROUES_FUSIONS.md) | 110 parents, roues, fusions doubles et triples, contrats artistiques et priorités ; conception non implémentée. |
 
 ## Périmètre de cette intégration
 
