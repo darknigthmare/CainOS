@@ -16,6 +16,17 @@ Le [guide général de combat v1.0](references/Combat_Games_Guide_General_v1.0.t
 | [Arènes, connexions et boss](ARENES_TRANSITIONS_BOSS.md) | Quatre axes de stage, 6 liaisons proposées et 4 contrats de boss. |
 | [Direction artistique et Derniers Actes](DIRECTION_ARTISTIQUE_ET_DERNIERS_ACTES.md) | Anatomie, fidélité, conclusions après verdict, cibles compatibles et production statique. |
 | [Fiches A–J et critères](MODELES_ET_CRITERES.md) | Modèles associés au projet et définition de terminé pour chaque étape. |
+| [Spin-off EP01 — Roues et fusions](SPINOFF_EP01_ROUES_FUSIONS.md) | 110 parents, roues, fusions doubles et triples, contrats artistiques et priorités ; conception non implémentée. |
+| [EP01 — Production artistique](SPINOFF_EP01_PRODUCTION_ART.md) | 110 briefs roues, 36 doubles et 84 triples prioritaires. |
+| [Extensions originales et roadmap](EXTENSIONS_ORIGINALES_ET_ROADMAP.md) | 12 collections, contrats gameplay et critères de réception. |
+| [EP01 — Fusions vague 02](SPINOFF_EP01_FUSIONS_VAGUE_02.md) | 909 doubles entre noyau et autres parents, briefs matriciels. |
+| [EP01 — Fusions vague 03](SPINOFF_EP01_FUSIONS_VAGUE_03.md) | Registre des 5050 doubles restants et contrats artistiques par famille. |
+| [EP01 — Fusions vague 04](SPINOFF_EP01_FUSIONS_VAGUE_04.md) | 3636 triples avec deux parents du noyau et un autre parent. |
+| [EP01 — Fusions vague 05](SPINOFF_EP01_FUSIONS_VAGUE_05.md) | Registre compact reproductible de 45450 triples avec un parent du noyau. |
+| [EP01 — Fusions vague 06](SPINOFF_EP01_FUSIONS_VAGUE_06.md) | 166650 triples hors noyau ; clôture du registre combinatoire principal. |
+| [EP01 — Mutations spéciales](SPINOFF_EP01_MUTATIONS_SPECIALES.md) | Modificateurs roues/abstraction, 610 cibles et sept pilotes. |
+| [Résidents originaux — lot 01](ORIGINAL_RESIDENTS_LOT_01.md) | 25 nouveaux avatars humains fictifs, personnalité, anatomie, route et abstraction. |
+| [Résidents originaux — direction révisée](RESIDENTS_ORIGINAUX_DIRECTION_REVISEE.md) | Direction prioritaire après retour propriétaire ; dix pilotes à valider. |
 
 ## Périmètre de cette intégration
 
