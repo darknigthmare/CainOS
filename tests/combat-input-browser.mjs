@@ -99,11 +99,11 @@ try {
     freshPressStarts: (await snapshot()).fighters[0].stats.starts,
   });
 
-  // Reach Pause through actual keyboard traversal, then use native activation.
+  // Pause follows the arena canvas in DOM order. Use forward keyboard traversal.
   await canvas();
   let tabs = 0;
   while (await page.evaluate(() => document.activeElement?.dataset?.action !== 'pause') && tabs < 12) {
-    await page.keyboard.press('Shift+Tab'); tabs++;
+    await page.keyboard.press('Tab'); tabs++;
   }
   assert.equal(await page.evaluate(() => document.activeElement?.dataset?.action), 'pause');
   const jumpsBefore = (await snapshot()).metrics.jump || 0;
