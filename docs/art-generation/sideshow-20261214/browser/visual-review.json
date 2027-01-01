@@ -1,0 +1,103 @@
+{
+  "schema": "encore-sideshow-ui-visual-review/1",
+  "reviewedOn": "2026-12-14",
+  "browserReport": "audit-combat/sideshow-20261214/browser-report.json",
+  "browserReportSHA256": "6fc37e257490f1db49d5c6958706d99b8eeed7a8b0c2699adb48e47fa1138518",
+  "scope": "Inspection visuelle des captures de la sélection, des gardes réellement rendues et des deux duels après activation du lot.",
+  "observations": [
+    "Les cinq portraits de sélection restent lisibles et cadrés. Les cheveux et bottes du duo magique, les roues visibles de Car Pomni, les ballons de Gangle, les deux tronçonneuses de Bazooble et la composition Ragatha/cheval sont conservés dans les gardes.",
+    "La fiche Bazooble conserve le propriétaire Evil Zooble et affiche Bazooble comme tenue distincte ; aucune seconde identité de combattant n’est affichée.",
+    "Les gardes du comparatif gauche/droite sont entières, sans fond rectangulaire résiduel. Le miroir horizontal est celui du renderer existant ; il ne constitue pas un dessin canonique séparé de l’autre côté.",
+    "Car Pomni mesure 140 x 142,09 pixels logiques et Balloon Gangle 100 x 145,32. Leurs formes compactes gardent leur rapport de proportions, sans étirement à la hauteur du propriétaire.",
+    "Le duel du wagon place les pieds sur le plancher libre devant les sièges. Le duel du toit place les pieds juste à l’intérieur de la surface métallique. Aucun ajustement groundAnchor supplémentaire n’a été nécessaire.",
+    "Les captures finales des duels exportent le Canvas figé, sans le dialogue de pause et son flou. La panne de chargement affiche le nom du wagon et Décor non chargé sur un fond neutre ; le décor revient lors de la sélection suivante."
+  ],
+  "limits": [
+    "Comparaison de cadrage et de fonctionnement dans Chromium desktop ; aucune session sur appareil physique.",
+    "La revue canonique des références et des fichiers natifs est distincte et se trouve dans docs/art-generation/sideshow-20261214/.",
+    "Deux dessins statiques par apparence ; aucune animation de combat dessinée supplémentaire. Les scènes larges sont des adaptations pour le duel, pas une mesure intégrale du lieu officiel."
+  ],
+  "measurements": [
+    {
+      "id": "sideshow-magicaljax",
+      "width": 159.67845249176025,
+      "height": 259.9999933242798,
+      "maxWidth": 250,
+      "nativeFacing": -1
+    },
+    {
+      "id": "sideshow-carpomni",
+      "width": 140.00000198185444,
+      "height": 142.08955425024033,
+      "maxWidth": 140,
+      "nativeFacing": -1
+    },
+    {
+      "id": "sideshow-balloongangle",
+      "width": 100.00000104308128,
+      "height": 145.31645721197128,
+      "maxWidth": 100,
+      "nativeFacing": -1
+    },
+    {
+      "id": "sideshow-bazooble",
+      "width": 188.00640487670898,
+      "height": 216.0000056028366,
+      "maxWidth": 290,
+      "nativeFacing": -1
+    },
+    {
+      "id": "sideshow-horsewhispererragatha",
+      "width": 185.03602993488312,
+      "height": 234.99999225139618,
+      "maxWidth": 290,
+      "nativeFacing": -1
+    }
+  ],
+  "viewedFiles": [
+    {
+      "path": "audit-combat/sideshow-20261214/static-stances-both-sides.png",
+      "sha256": "ab012bcedf0c266026e1148e2d1a73892f193e8ca8e7794c4def5d951a07daa0"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshowtrain-duel.png",
+      "sha256": "b004e78d7e540c9b70d52d7a72c649390e32eeab51d89078b4c0cdc0393a0494"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshowroof-duel.png",
+      "sha256": "a7ded811175c828a3ef2a9e630d78dd9be00a40f80f178ee64e0bc50b1dbe916"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshowtrain-unavailable.png",
+      "sha256": "849f439900f8c40aa37c735e0140a6435a0ca28eb813b345c934e95bb310597a"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-carpomni-wardrobe.png",
+      "sha256": "5ddb09dde96f5cac6336ee4196032b269e7a4bac9218ba83c484c2ad83c2af3a"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-balloongangle-wardrobe.png",
+      "sha256": "e0ff585e19fc721023a81bd199b4c54a843da61f139d346cba93c00cfe7d74db"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-magicaljax-selection.png",
+      "sha256": "f9a8527398fefad9a1e5c3f58567168a53304b5acb8116adbf977d0566931dca"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-carpomni-selection.png",
+      "sha256": "88c03ea5e2bac412bd715ba121669db4c9c38590c70d430b344ece79564d9d85"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-balloongangle-selection.png",
+      "sha256": "bf854cb4c20f8a0dd7da921d14b0e1786db9eae4a837b560945996f506bc2e46"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-bazooble-selection.png",
+      "sha256": "d51c52cfd4a652008e42a88e2108ce32830ec7430f082f3dec2697c86c3ea87b"
+    },
+    {
+      "path": "audit-combat/sideshow-20261214/sideshow-horsewhispererragatha-selection.png",
+      "sha256": "90b6d5b2bd0382a76a932f13167594044c75d0ba7b8dfec5b48ce081734b642b"
+    }
+  ]
+}

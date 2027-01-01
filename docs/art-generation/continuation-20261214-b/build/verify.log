@@ -1,0 +1,22 @@
+Verification: rehashing all source files.
+Source verified 1000/6459
+Source verified 2000/6459
+Source verified 3000/6459
+Source verified 4000/6459
+Source verified 5000/6459
+Source verified 6000/6459
+Verification: hashing every file in standalone (6446).
+standalone verified 1000/6446
+standalone verified 2000/6446
+standalone verified 3000/6446
+standalone verified 4000/6446
+standalone verified 5000/6446
+standalone verified 6000/6446
+Verification: hashing every file in full (6454).
+full verified 1000/6454
+full verified 2000/6454
+full verified 3000/6454
+full verified 4000/6454
+full verified 5000/6454
+full verified 6000/6454
+QA_BUILD_VERIFICATION {"pass":true,"sourceUnchanged":true,"builds":{"standalone":{"output":"/workspace/scratch/5febf2385680/cainos-qa-20261214-b/standalone","files":6446,"directories":919,"bytes":3699963719,"linkedAssets":6338,"independentCodeFiles":108,"everyFileRehashed":true,"outputHashesSHA256":"2bacabcec7c3fb5e636fba4000a9d500e52dd8b06afef5de56393256a8fcc03b","copyReceipt":"/tmp/cainos-continuation-build-tools/before.json.standalone-copy.json","pass":true},"full":{"output":"/workspace/scratch/5febf2385680/cainos-qa-20261214-b/full","files":6454,"directories":919,"bytes":3708599854,"linkedAssets":6342,"independentCodeFiles":112,"everyFileRehashed":true,"outputHashesSHA256":"54f6a63c52596a31889019af662e96875ec6e4e3312a75ec85e412b74f1555e1","copyReceipt":"/tmp/cainos-continuation-build-tools/before.json.full-copy.json","pass":true}},"reportFile":"/tmp/cainos-continuation-build-tools/build-verification-final.json"}

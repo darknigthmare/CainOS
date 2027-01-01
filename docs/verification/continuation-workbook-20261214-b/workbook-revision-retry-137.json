@@ -1,0 +1,9 @@
+{
+  "scope": "Workbook label revision only; game QA and native assets unchanged",
+  "status": "terminated",
+  "exitCode": 137,
+  "stepCompleted": "baseline-imported",
+  "newExportCompleted": false,
+  "previousVerifiedExportPreserved": true,
+  "resolution": "Minimal H14 edit through Artifact Tool on the protected first verified export"
+}

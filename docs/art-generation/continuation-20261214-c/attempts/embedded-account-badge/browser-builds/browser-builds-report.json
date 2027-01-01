@@ -1,0 +1,268 @@
+{
+  "schema": "encore-built-launch-continuation/1",
+  "createdAt": "2026-12-14T14:24:39.899Z",
+  "products": {
+    "standalone": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c/standalone",
+    "full": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c/full"
+  },
+  "reusedJourneys": [
+    "tests/combat-browser.mjs: actual CainOS boot, desktop launcher and return/resume",
+    "tests/combat-progression-browser.mjs: independent built standalone origin"
+  ],
+  "scope": "Two built entry paths, nine new native files through real runtime loaders, two playable training launches and one embedded pause/return/resume cycle.",
+  "limitations": [
+    "Desktop headless Chromium; no physical device or complete offline-download test.",
+    "QA build assets share source inodes; code and generated entry pages are separate copies."
+  ],
+  "checks": [
+    {
+      "name": "Built standalone root redirects to the shared game without loading CainOS",
+      "detail": {
+        "url": "http://127.0.0.1:37099/combat/index.html?standalone=1"
+      },
+      "pass": true
+    },
+    {
+      "name": "All nine new native files decode through loaders in the built standalone",
+      "detail": [
+        {
+          "id": "series-20261214-coachdictatorer",
+          "slot": "selection",
+          "decoded": true,
+          "width": 256,
+          "height": 384
+        },
+        {
+          "id": "series-20261214-coachdictatorer",
+          "slot": "stance",
+          "decoded": true,
+          "width": 427,
+          "height": 640
+        },
+        {
+          "id": "series-20261214-evilorbsman",
+          "slot": "selection",
+          "decoded": true,
+          "width": 384,
+          "height": 351
+        },
+        {
+          "id": "series-20261214-evilorbsman",
+          "slot": "stance",
+          "decoded": true,
+          "width": 591,
+          "height": 640
+        },
+        {
+          "id": "sideshow-ganglebroom",
+          "slot": "selection",
+          "decoded": true,
+          "width": 256,
+          "height": 384
+        },
+        {
+          "id": "sideshow-ganglebroom",
+          "slot": "stance",
+          "decoded": true,
+          "width": 427,
+          "height": 640
+        },
+        {
+          "id": "pillowfort",
+          "slot": "scene",
+          "decoded": true,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "presidentoffice",
+          "slot": "scene",
+          "decoded": true,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "id": "traincanyon",
+          "slot": "scene",
+          "decoded": true,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Built standalone starts a playable new-costume duel beside the pillow fort",
+      "pass": true
+    },
+    {
+      "name": "Built CainOS completes its actual boot and desktop launcher opens CircusCombat",
+      "detail": {
+        "frame": "http://127.0.0.1:33459/combat/index.html?embedded=1"
+      },
+      "pass": true
+    },
+    {
+      "name": "Built CainOS return and reopen preserve the paused frame until explicit resume",
+      "detail": {
+        "stopped": 59
+      },
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "pass": true,
+  "before": {
+    "standalone": {
+      "combat/app.mjs": "df70836575c37522d6ffaf7eca8afb437134f042943c717b6339f6f6f54898f4",
+      "combat/data.mjs": "22892c0233da56b0e9dea1244c6de7949e0badad1dd5d186cbba571725bd00af",
+      "combat/illustrations.mjs": "055395d1e7ff2b586fe2af6137f1c37cba62a357552feb853962541cda7b1747",
+      "combat/render-poses.mjs": "f8952fb14fb222b1879b5502f9c93a54ee0e251c3fabe58b44c3be717617b09b",
+      "combat/continuation-base-content-20261214-c.mjs": "1bb58710ebc96dd3784713496833ceddb9a1b516cc7e0491a8303db7f797629e",
+      "combat/continuation-art-reviews-20261214-c.mjs": "b08bd87e8817bbdd516a3bd22ffff9444fff8bef6eaf7dfc02991d077673335d",
+      "combat/continuation-stages-20261214-c.mjs": "f3514bf5d362374d88407745ee1c58c75f3ff872c498aef84042c6044285ce5f",
+      "combat/offline-manifest.mjs": "f1c45c85192fff36a2ed5a28cd6ce65fa782d98373a9b1ae40eb207e73184220",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png": "a14e3838ec5de82372e08a12a7a486884102451638dda98cff10df5ddaad6b2b",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png": "a1d0b12fc69e0531e00f5ae7a4c9e1b4d6670bab9b4cd8eefda72df2cd147e15",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png": "f790d0263cb6624c9f0f9194a068dbd3eb630de61258ba64e418ef78c23b4da7",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png": "a2dfde3143728e2dadc8989c1ab8e1a1cfbab0771718fc275694f4566a18c3fd",
+      "assets/encore/base-costumes/sideshow-ganglebroom/selection.png": "4aea0b6c058e2396ebb3b65a2ecc23c06cc172c7e0c78db9c1e052259e892f8f",
+      "assets/encore/base-costumes/sideshow-ganglebroom/stance.png": "c0b89bb9fdf9f6a1d3979a77b83bce69c2eb649504e6a255a5282d2ac6f32e88",
+      "assets/encore/stages/pillowfort/scene-20261214-c.png": "6de6885302f507bd0e3b87888db69696a2628490c68e18e5cb0e6b5f581baae3",
+      "assets/encore/stages/presidentoffice/scene-20261214-c.png": "6fe50fed7b889ce2cbcfdcc36e92eb9c338b0bd526e6aea5eea47726b7237f3a",
+      "assets/encore/stages/traincanyon/scene-20261214-c.png": "b2dc4859214d5044a41e2843ea582d2c7dcb612a890ec3d915b68a9da9e27e06"
+    },
+    "full": {
+      "combat/app.mjs": "df70836575c37522d6ffaf7eca8afb437134f042943c717b6339f6f6f54898f4",
+      "combat/data.mjs": "22892c0233da56b0e9dea1244c6de7949e0badad1dd5d186cbba571725bd00af",
+      "combat/illustrations.mjs": "055395d1e7ff2b586fe2af6137f1c37cba62a357552feb853962541cda7b1747",
+      "combat/render-poses.mjs": "f8952fb14fb222b1879b5502f9c93a54ee0e251c3fabe58b44c3be717617b09b",
+      "combat/continuation-base-content-20261214-c.mjs": "1bb58710ebc96dd3784713496833ceddb9a1b516cc7e0491a8303db7f797629e",
+      "combat/continuation-art-reviews-20261214-c.mjs": "b08bd87e8817bbdd516a3bd22ffff9444fff8bef6eaf7dfc02991d077673335d",
+      "combat/continuation-stages-20261214-c.mjs": "f3514bf5d362374d88407745ee1c58c75f3ff872c498aef84042c6044285ce5f",
+      "combat/offline-manifest.mjs": "f1c45c85192fff36a2ed5a28cd6ce65fa782d98373a9b1ae40eb207e73184220",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png": "a14e3838ec5de82372e08a12a7a486884102451638dda98cff10df5ddaad6b2b",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png": "a1d0b12fc69e0531e00f5ae7a4c9e1b4d6670bab9b4cd8eefda72df2cd147e15",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png": "f790d0263cb6624c9f0f9194a068dbd3eb630de61258ba64e418ef78c23b4da7",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png": "a2dfde3143728e2dadc8989c1ab8e1a1cfbab0771718fc275694f4566a18c3fd",
+      "assets/encore/base-costumes/sideshow-ganglebroom/selection.png": "4aea0b6c058e2396ebb3b65a2ecc23c06cc172c7e0c78db9c1e052259e892f8f",
+      "assets/encore/base-costumes/sideshow-ganglebroom/stance.png": "c0b89bb9fdf9f6a1d3979a77b83bce69c2eb649504e6a255a5282d2ac6f32e88",
+      "assets/encore/stages/pillowfort/scene-20261214-c.png": "6de6885302f507bd0e3b87888db69696a2628490c68e18e5cb0e6b5f581baae3",
+      "assets/encore/stages/presidentoffice/scene-20261214-c.png": "6fe50fed7b889ce2cbcfdcc36e92eb9c338b0bd526e6aea5eea47726b7237f3a",
+      "assets/encore/stages/traincanyon/scene-20261214-c.png": "b2dc4859214d5044a41e2843ea582d2c7dcb612a890ec3d915b68a9da9e27e06"
+    }
+  },
+  "browserVersion": "158.0.8127.0",
+  "origins": {
+    "standalone": "http://127.0.0.1:37099",
+    "full": "http://127.0.0.1:33459"
+  },
+  "nativeLoads": [
+    {
+      "id": "series-20261214-coachdictatorer",
+      "slot": "selection",
+      "decoded": true,
+      "width": 256,
+      "height": 384
+    },
+    {
+      "id": "series-20261214-coachdictatorer",
+      "slot": "stance",
+      "decoded": true,
+      "width": 427,
+      "height": 640
+    },
+    {
+      "id": "series-20261214-evilorbsman",
+      "slot": "selection",
+      "decoded": true,
+      "width": 384,
+      "height": 351
+    },
+    {
+      "id": "series-20261214-evilorbsman",
+      "slot": "stance",
+      "decoded": true,
+      "width": 591,
+      "height": 640
+    },
+    {
+      "id": "sideshow-ganglebroom",
+      "slot": "selection",
+      "decoded": true,
+      "width": 256,
+      "height": 384
+    },
+    {
+      "id": "sideshow-ganglebroom",
+      "slot": "stance",
+      "decoded": true,
+      "width": 427,
+      "height": 640
+    },
+    {
+      "id": "pillowfort",
+      "slot": "scene",
+      "decoded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "presidentoffice",
+      "slot": "scene",
+      "decoded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "traincanyon",
+      "slot": "scene",
+      "decoded": true,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "after": {
+    "standalone": {
+      "combat/app.mjs": "df70836575c37522d6ffaf7eca8afb437134f042943c717b6339f6f6f54898f4",
+      "combat/data.mjs": "22892c0233da56b0e9dea1244c6de7949e0badad1dd5d186cbba571725bd00af",
+      "combat/illustrations.mjs": "055395d1e7ff2b586fe2af6137f1c37cba62a357552feb853962541cda7b1747",
+      "combat/render-poses.mjs": "f8952fb14fb222b1879b5502f9c93a54ee0e251c3fabe58b44c3be717617b09b",
+      "combat/continuation-base-content-20261214-c.mjs": "1bb58710ebc96dd3784713496833ceddb9a1b516cc7e0491a8303db7f797629e",
+      "combat/continuation-art-reviews-20261214-c.mjs": "b08bd87e8817bbdd516a3bd22ffff9444fff8bef6eaf7dfc02991d077673335d",
+      "combat/continuation-stages-20261214-c.mjs": "f3514bf5d362374d88407745ee1c58c75f3ff872c498aef84042c6044285ce5f",
+      "combat/offline-manifest.mjs": "f1c45c85192fff36a2ed5a28cd6ce65fa782d98373a9b1ae40eb207e73184220",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png": "a14e3838ec5de82372e08a12a7a486884102451638dda98cff10df5ddaad6b2b",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png": "a1d0b12fc69e0531e00f5ae7a4c9e1b4d6670bab9b4cd8eefda72df2cd147e15",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png": "f790d0263cb6624c9f0f9194a068dbd3eb630de61258ba64e418ef78c23b4da7",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png": "a2dfde3143728e2dadc8989c1ab8e1a1cfbab0771718fc275694f4566a18c3fd",
+      "assets/encore/base-costumes/sideshow-ganglebroom/selection.png": "4aea0b6c058e2396ebb3b65a2ecc23c06cc172c7e0c78db9c1e052259e892f8f",
+      "assets/encore/base-costumes/sideshow-ganglebroom/stance.png": "c0b89bb9fdf9f6a1d3979a77b83bce69c2eb649504e6a255a5282d2ac6f32e88",
+      "assets/encore/stages/pillowfort/scene-20261214-c.png": "6de6885302f507bd0e3b87888db69696a2628490c68e18e5cb0e6b5f581baae3",
+      "assets/encore/stages/presidentoffice/scene-20261214-c.png": "6fe50fed7b889ce2cbcfdcc36e92eb9c338b0bd526e6aea5eea47726b7237f3a",
+      "assets/encore/stages/traincanyon/scene-20261214-c.png": "b2dc4859214d5044a41e2843ea582d2c7dcb612a890ec3d915b68a9da9e27e06"
+    },
+    "full": {
+      "combat/app.mjs": "df70836575c37522d6ffaf7eca8afb437134f042943c717b6339f6f6f54898f4",
+      "combat/data.mjs": "22892c0233da56b0e9dea1244c6de7949e0badad1dd5d186cbba571725bd00af",
+      "combat/illustrations.mjs": "055395d1e7ff2b586fe2af6137f1c37cba62a357552feb853962541cda7b1747",
+      "combat/render-poses.mjs": "f8952fb14fb222b1879b5502f9c93a54ee0e251c3fabe58b44c3be717617b09b",
+      "combat/continuation-base-content-20261214-c.mjs": "1bb58710ebc96dd3784713496833ceddb9a1b516cc7e0491a8303db7f797629e",
+      "combat/continuation-art-reviews-20261214-c.mjs": "b08bd87e8817bbdd516a3bd22ffff9444fff8bef6eaf7dfc02991d077673335d",
+      "combat/continuation-stages-20261214-c.mjs": "f3514bf5d362374d88407745ee1c58c75f3ff872c498aef84042c6044285ce5f",
+      "combat/offline-manifest.mjs": "f1c45c85192fff36a2ed5a28cd6ce65fa782d98373a9b1ae40eb207e73184220",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png": "a14e3838ec5de82372e08a12a7a486884102451638dda98cff10df5ddaad6b2b",
+      "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png": "a1d0b12fc69e0531e00f5ae7a4c9e1b4d6670bab9b4cd8eefda72df2cd147e15",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png": "f790d0263cb6624c9f0f9194a068dbd3eb630de61258ba64e418ef78c23b4da7",
+      "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png": "a2dfde3143728e2dadc8989c1ab8e1a1cfbab0771718fc275694f4566a18c3fd",
+      "assets/encore/base-costumes/sideshow-ganglebroom/selection.png": "4aea0b6c058e2396ebb3b65a2ecc23c06cc172c7e0c78db9c1e052259e892f8f",
+      "assets/encore/base-costumes/sideshow-ganglebroom/stance.png": "c0b89bb9fdf9f6a1d3979a77b83bce69c2eb649504e6a255a5282d2ac6f32e88",
+      "assets/encore/stages/pillowfort/scene-20261214-c.png": "6de6885302f507bd0e3b87888db69696a2628490c68e18e5cb0e6b5f581baae3",
+      "assets/encore/stages/presidentoffice/scene-20261214-c.png": "6fe50fed7b889ce2cbcfdcc36e92eb9c338b0bd526e6aea5eea47726b7237f3a",
+      "assets/encore/stages/traincanyon/scene-20261214-c.png": "b2dc4859214d5044a41e2843ea582d2c7dcb612a890ec3d915b68a9da9e27e06"
+    }
+  },
+  "serversStopped": true,
+  "completedAt": "2026-12-14T14:25:05.846Z"
+}

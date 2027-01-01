@@ -1,0 +1,5 @@
+Business rule reviewed for Synthèse!B7:B12: Existing tracker counts inventoried fighters, techniques, stages and costume categories.
+Business rule reviewed for Synthèse!B15:F18: Existing production summary counts recorded statuses in the corresponding source tables.
+Business rule reviewed for Synthèse!B22:F23: Existing QA summary counts dated result statuses without transferring old passes to the new campaign.
+Business rule reviewed for Synthèse!H19:H32: Existing content summaries count source rows by the documented category labels.
+Formula checks passed (0 declared Active Selection ranges).

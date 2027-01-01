@@ -1,5 +1,5 @@
-// Compare the real selector to the published compositions: thirteen full paintings
-// and fourteen three-plane scenes. Exercise failure, retry and cached return.
+// Compare the real selector to every published full painting and three-plane
+// scene. Exercise failure, retry and cached return, including reviewed Sideshow.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -7,6 +7,10 @@ import { pathToFileURL } from 'node:url';
 import { STAGES } from '../combat/data.mjs';
 import { REBUILT_STAGE_SCENES } from '../combat/stage-scenes-20261127.mjs';
 import { ART_FILES } from '../combat/offline-manifest.mjs';
+import { PRE_SIDESHOW_STAGE_IDS } from '../combat/catalog-history.mjs';
+import { SIDESHOW_STAGES } from '../combat/sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from '../combat/continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from '../combat/continuation-stages-20261214-c.mjs';
 
 let playwright;
 try { playwright = await import('playwright'); }
@@ -30,10 +34,12 @@ try {
   await page.goto(base + '/combat/');
   await page.locator('.mode-card[data-mode="training"]').click();
   await page.locator('[data-action="choose-stage"]').click();
-  const rebuiltIds = ['falseexit', 'undermap', 'kingdom', 'spudsy', 'bigtop', 'candy', 'manor', 'cellar', 'void', 'lake', 'gloink', 'grounds', 'backstage'];
+  const rebuiltIds = ['falseexit', 'undermap', 'kingdom', 'spudsy', 'bigtop', 'candy', 'manor', 'cellar', 'void', 'lake', 'gloink', 'grounds', 'backstage',
+    ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_C_STAGES.map(stage => stage.id)];
   assert.deepEqual(Object.keys(REBUILT_STAGE_SCENES).sort(), [...rebuiltIds].sort(),
-    'The full-scene contract must cover exactly the thirteen rebuilt arenas');
-  assert.equal(STAGES.length, 27, 'Scene replacements must not create new arena identities');
+    'The full-scene contract covers the thirteen rebuilt arenas and each reviewed Sideshow scene');
+  assert.deepEqual(STAGES.map(stage => stage.id), [...PRE_SIDESHOW_STAGE_IDS, ...SIDESHOW_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_STAGES.map(stage => stage.id), ...CONTINUATION_20261214_C_STAGES.map(stage => stage.id)],
+    'New scenes append after the complete historical stage catalogue');
   for (const id of rebuiltIds) assert.ok(ART_FILES.includes(REBUILT_STAGE_SCENES[id].path), id + ': full painting absent from the published art pack');
 
   const near = '**/assets/encore/stages/training/near.webp';
@@ -357,10 +363,10 @@ try {
     await fs.writeFile(path.join(output, stage.id + '.webp'), Buffer.from(exportURL.split(',')[1], 'base64'));
     report.stages.push(measured);
   }
-  assert.equal(report.stages.filter(stage => stage.fullScene).length, 13);
+  assert.equal(report.stages.filter(stage => stage.fullScene).length, rebuiltIds.length);
   assert.equal(report.stages.filter(stage => !stage.fullScene).length, 14);
-  check('Thirteen full paintings pan six pixels; fourteen layered scenes pan six, seventeen and thirty-one pixels, with reduced motion fixed');
-  check('All 27 playable selector previews display their published composition, including recovered full paintings and layers');
+  check(`${rebuiltIds.length} full paintings pan six pixels; fourteen layered scenes pan six, seventeen and thirty-one pixels, with reduced motion fixed`);
+  check(`All ${STAGES.length} playable selector previews display their published composition, including recovered full paintings and layers`);
   await page.locator('[data-stage="showgrounds"]').click();
   await page.locator('[data-action="start"]').click();
   await page.waitForFunction(() => window.Encore?.ready && window.Encore.snapshot?.phase === 'fight');

@@ -1,0 +1,54 @@
+{
+  "schema": "cainos-hardlink-qa-verification/1",
+  "createdAt": "2026-12-14T14:30:10.589Z",
+  "planFile": "/tmp/cainos-continuation-c-build-tools/before-fixed.json",
+  "sourceRoot": "/workspace/scratch/5febf2385680/CainOS",
+  "manifest": {
+    "offlineVersion": "0.7.0-d912d3858eed",
+    "artVersion": "81d2e022071ccc22",
+    "artCount": 6347,
+    "artBytes": 3709712590
+  },
+  "modality": "Original build scripts; asset copying replaced by exclusive hard links; runtime and HTML copied normally.",
+  "limitations": [
+    "Output assets share source inodes during QA; these are not independent physical asset copies.",
+    "Do not edit linked output assets. Generated files and runtime code are ordinary independent copies."
+  ],
+  "sourceUnchanged": true,
+  "builds": {
+    "standalone": {
+      "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c-fixed/standalone",
+      "files": 6458,
+      "directories": 925,
+      "bytes": 3713938279,
+      "linkedAssets": 6347,
+      "independentCodeFiles": 111,
+      "everyFileRehashed": true,
+      "outputHashesSHA256": "6dcc776466d71fe44499348305a712b2ebd349f47630183bc408c4b063fcfc41",
+      "copyReceipt": "/tmp/cainos-continuation-c-build-tools/before-fixed.json.standalone-copy.json",
+      "pass": true
+    },
+    "full": {
+      "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c-fixed/full",
+      "files": 6466,
+      "directories": 925,
+      "bytes": 3722574456,
+      "linkedAssets": 6351,
+      "independentCodeFiles": 115,
+      "everyFileRehashed": true,
+      "outputHashesSHA256": "3005615104c26b3e951199eeca85aff5ee45382f66260d4043cea0cc8249c788",
+      "copyReceipt": "/tmp/cainos-continuation-c-build-tools/before-fixed.json.full-copy.json",
+      "pass": true
+    }
+  },
+  "pass": true,
+  "originalScriptHashes": {
+    "scripts/build-combat.mjs": "9ccf5209aa0b0dabd446766ae073dbe3d6ec3a137abd68bd349674b6b63877a6",
+    "scripts/build-static.js": "f2f8d7b150f822002b91d237ac52450dce970d16f90a5ad049a55eb4c92244fd",
+    "scripts/build-output.cjs": "a0b04cff555e953d6537894852bf9572da4e459a2d4b162439964b1b22da51bf",
+    "scripts/build-combat-offline.mjs": "4a2b2e84aad991630111ae84aa94e3fe194631b32823b99113f08574c0fd45dd",
+    "package.json": "66449eda38ed6095d56bad1dc2463cdde644c54b48fc882ad27cf8dee38ce2cc"
+  },
+  "checkedSourceFiles": 6471,
+  "completedAt": "2026-12-14T14:30:39.205Z"
+}

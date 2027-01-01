@@ -1,0 +1,3384 @@
+{
+  "commit": "abdd607b0261ed7dc3ab65c94d3ca7f3dbd24ab3",
+  "fighterIds": [
+    "pomni",
+    "jax",
+    "ragatha",
+    "gangle",
+    "zooble",
+    "kinger",
+    "caine",
+    "bubble",
+    "gummigoo",
+    "loolilalu",
+    "gloinkqueen",
+    "fudge",
+    "abstractedkaufmo",
+    "baronmildenhall",
+    "queenie",
+    "kaufmo",
+    "ribbit",
+    "scratch",
+    "wormo",
+    "bizco",
+    "rattie",
+    "spike",
+    "pinkcyclops",
+    "yellowclown",
+    "oyster",
+    "bulbcreature",
+    "abel",
+    "max",
+    "chad",
+    "orbsman",
+    "ming",
+    "marthamildenhall",
+    "ghostly",
+    "angel",
+    "disappearingguy",
+    "committeemember",
+    "shrimpnpc",
+    "chineseroomnpc",
+    "blueai",
+    "cookiebutterfly",
+    "gummyelephant",
+    "giantcentipede",
+    "spudsycustomer",
+    "candyguardcyan",
+    "candyguardblue",
+    "candyguardpurple",
+    "gummyworm",
+    "barrelmonkey",
+    "jeffery",
+    "mildenhallsouls",
+    "redmannequin",
+    "orangemannequin",
+    "yellowmannequin",
+    "magentamannequin",
+    "cellarabstraction",
+    "aquaticabstraction",
+    "abstractedjax",
+    "abstractedqueenie",
+    "abstractedribbit",
+    "originalabstractedpomni",
+    "originalabstractedragatha",
+    "originalabstractedgangle",
+    "originalabstractedkinger",
+    "originalabstractedzooble"
+  ],
+  "fightersSHA256": "c87ed066d9484e971b447728d171a76331a1a655e423c279632ba7dadd7b001d",
+  "freeFighterCount": 110,
+  "freeFightersSHA256": "a61ba7191c259babc4bc6259a5f196751ad8d3351ab779a019c9ecaed0480f64",
+  "stageIds": [
+    "bigtop",
+    "candy",
+    "manor",
+    "spudsy",
+    "cellar",
+    "void",
+    "lake",
+    "training",
+    "gloink",
+    "kingdom",
+    "grounds",
+    "backstage",
+    "coppernine",
+    "silicacity",
+    "portaurora",
+    "gaslightwharf",
+    "parkplanet",
+    "gameoverse",
+    "littledaisy",
+    "showgrounds",
+    "simpleflipisland",
+    "falseexit",
+    "undermap",
+    "barnoir",
+    "softballfield",
+    "memoryfracture",
+    "abstractionthreshold"
+  ],
+  "stagesSHA256": "a3681d38ab645f001fd7783d32d856afa0090107c491095936d3b7ad9995b61a",
+  "costumeCount": 575,
+  "costumesSHA256": "d596397bd0d9cc8fbea99160101304402bd54ef8f07d428e9d401472da3d2351",
+  "freeCostumeCount": 587,
+  "freeCostumesSHA256": "559132bcaa59cf60103bca0a05737f3f3e3a7fd9bbe3ba0c8b31eb6dd8978211",
+  "fixtures": [
+    {
+      "player": "pomni",
+      "mode": "arcade",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 6,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "pomni",
+      "mode": "survival",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "magentamannequin",
+          "oyster",
+          "ghostly",
+          "yellowmannequin",
+          "giantcentipede"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 9023,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "magentamannequin",
+          "oyster",
+          "ghostly",
+          "yellowmannequin",
+          "giantcentipede"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 7619,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "magentamannequin",
+          "oyster",
+          "ghostly",
+          "yellowmannequin",
+          "giantcentipede"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "magentamannequin",
+          "oyster",
+          "ghostly",
+          "yellowmannequin",
+          "giantcentipede"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "magentamannequin",
+          "oyster",
+          "ghostly",
+          "yellowmannequin",
+          "giantcentipede"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 10,
+        "health": 9023,
+        "status": "complete",
+        "opponents": [
+          "disappearingguy",
+          "abstractedkaufmo",
+          "ribbit",
+          "cookiebutterfly",
+          "chad",
+          "magentamannequin",
+          "oyster",
+          "ghostly",
+          "yellowmannequin",
+          "giantcentipede"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "pomni",
+      "mode": "boss",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 4,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "pomni",
+      "mode": "tournament",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "magentamannequin",
+          null,
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [],
+        "tournament": {
+          "participants": [
+            "cookiebutterfly",
+            "ribbit",
+            "jax",
+            "abstractedkaufmo",
+            "pomni",
+            "magentamannequin",
+            "disappearingguy",
+            "chad"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "cookiebutterfly",
+                  "b": "ribbit",
+                  "winner": "ribbit",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "jax",
+                  "b": "abstractedkaufmo",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "pomni",
+                  "b": "magentamannequin",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "disappearingguy",
+                  "b": "chad",
+                  "winner": "chad",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "ribbit",
+                  "b": "jax",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": null,
+                  "b": "chad",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": null,
+                  "b": null,
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "magentamannequin",
+          "chad",
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "cookiebutterfly",
+            "ribbit",
+            "jax",
+            "abstractedkaufmo",
+            "pomni",
+            "magentamannequin",
+            "disappearingguy",
+            "chad"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "cookiebutterfly",
+                  "b": "ribbit",
+                  "winner": "ribbit",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "jax",
+                  "b": "abstractedkaufmo",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "pomni",
+                  "b": "magentamannequin",
+                  "winner": "pomni",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "disappearingguy",
+                  "b": "chad",
+                  "winner": "chad",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "ribbit",
+                  "b": "jax",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "pomni",
+                  "b": "chad",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "jax",
+                  "b": null,
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "magentamannequin",
+          "chad",
+          "jax"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "cookiebutterfly",
+            "ribbit",
+            "jax",
+            "abstractedkaufmo",
+            "pomni",
+            "magentamannequin",
+            "disappearingguy",
+            "chad"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "cookiebutterfly",
+                  "b": "ribbit",
+                  "winner": "ribbit",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "jax",
+                  "b": "abstractedkaufmo",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "pomni",
+                  "b": "magentamannequin",
+                  "winner": "pomni",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "disappearingguy",
+                  "b": "chad",
+                  "winner": "chad",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "ribbit",
+                  "b": "jax",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "pomni",
+                  "b": "chad",
+                  "winner": "pomni",
+                  "method": "played"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "jax",
+                  "b": "pomni",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "magentamannequin",
+          null,
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "cookiebutterfly",
+            "ribbit",
+            "jax",
+            "abstractedkaufmo",
+            "pomni",
+            "magentamannequin",
+            "disappearingguy",
+            "chad"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "cookiebutterfly",
+                  "b": "ribbit",
+                  "winner": "ribbit",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "jax",
+                  "b": "abstractedkaufmo",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "pomni",
+                  "b": "magentamannequin",
+                  "winner": "magentamannequin",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "disappearingguy",
+                  "b": "chad",
+                  "winner": "chad",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "ribbit",
+                  "b": "jax",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "magentamannequin",
+                  "b": "chad",
+                  "winner": "magentamannequin",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "jax",
+                  "b": "magentamannequin",
+                  "winner": "jax",
+                  "method": "simulated"
+                }
+              ]
+            }
+          ],
+          "champion": "jax"
+        }
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "magentamannequin",
+          null,
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [],
+        "tournament": {
+          "participants": [
+            "cookiebutterfly",
+            "ribbit",
+            "jax",
+            "abstractedkaufmo",
+            "pomni",
+            "magentamannequin",
+            "disappearingguy",
+            "chad"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "cookiebutterfly",
+                  "b": "ribbit",
+                  "winner": "ribbit",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "jax",
+                  "b": "abstractedkaufmo",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "pomni",
+                  "b": "magentamannequin",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "disappearingguy",
+                  "b": "chad",
+                  "winner": "chad",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "ribbit",
+                  "b": "jax",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": null,
+                  "b": "chad",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": null,
+                  "b": null,
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 3,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "magentamannequin",
+          "chad",
+          "jax"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "cookiebutterfly",
+            "ribbit",
+            "jax",
+            "abstractedkaufmo",
+            "pomni",
+            "magentamannequin",
+            "disappearingguy",
+            "chad"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "cookiebutterfly",
+                  "b": "ribbit",
+                  "winner": "ribbit",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "jax",
+                  "b": "abstractedkaufmo",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "pomni",
+                  "b": "magentamannequin",
+                  "winner": "pomni",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "disappearingguy",
+                  "b": "chad",
+                  "winner": "chad",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "ribbit",
+                  "b": "jax",
+                  "winner": "jax",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "pomni",
+                  "b": "chad",
+                  "winner": "pomni",
+                  "method": "played"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "jax",
+                  "b": "pomni",
+                  "winner": "pomni",
+                  "method": "played"
+                }
+              ]
+            }
+          ],
+          "champion": "pomni"
+        }
+      }
+    },
+    {
+      "player": "pomni",
+      "mode": "story",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "bigtop",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "ragatha",
+          "jax",
+          "gummigoo",
+          "caine"
+        ],
+        "stages": [
+          "bigtop",
+          "backstage",
+          "candy",
+          "training"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "bigtop",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "ragatha",
+          "jax",
+          "gummigoo",
+          "caine"
+        ],
+        "stages": [
+          "bigtop",
+          "backstage",
+          "candy",
+          "training"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "bigtop",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "ragatha",
+          "jax",
+          "gummigoo",
+          "caine"
+        ],
+        "stages": [
+          "bigtop",
+          "backstage",
+          "candy",
+          "training"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "bigtop",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "ragatha",
+          "jax",
+          "gummigoo",
+          "caine"
+        ],
+        "stages": [
+          "bigtop",
+          "backstage",
+          "candy",
+          "training"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "bigtop",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "ragatha",
+          "jax",
+          "gummigoo",
+          "caine"
+        ],
+        "stages": [
+          "bigtop",
+          "backstage",
+          "candy",
+          "training"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "pomni",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "bigtop",
+        "index": 4,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "ragatha",
+          "jax",
+          "gummigoo",
+          "caine"
+        ],
+        "stages": [
+          "bigtop",
+          "backstage",
+          "candy",
+          "training"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "abstractedqueenie",
+      "mode": "arcade",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "arcade",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 6,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "abstractedqueenie",
+      "mode": "survival",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "yellowmannequin",
+          "yellowclown",
+          "marthamildenhall",
+          "orangemannequin",
+          "gummyelephant"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 9023,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "yellowmannequin",
+          "yellowclown",
+          "marthamildenhall",
+          "orangemannequin",
+          "gummyelephant"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 7619,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "yellowmannequin",
+          "yellowclown",
+          "marthamildenhall",
+          "orangemannequin",
+          "gummyelephant"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "yellowmannequin",
+          "yellowclown",
+          "marthamildenhall",
+          "orangemannequin",
+          "gummyelephant"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "yellowmannequin",
+          "yellowclown",
+          "marthamildenhall",
+          "orangemannequin",
+          "gummyelephant"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "survival",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 10,
+        "health": 9023,
+        "status": "complete",
+        "opponents": [
+          "angel",
+          "fudge",
+          "kaufmo",
+          "blueai",
+          "max",
+          "yellowmannequin",
+          "yellowclown",
+          "marthamildenhall",
+          "orangemannequin",
+          "gummyelephant"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold",
+          "backstage",
+          "coppernine",
+          "training",
+          "softballfield",
+          "silicacity",
+          "showgrounds"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "abstractedqueenie",
+      "mode": "boss",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "boss",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 4,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "gloinkqueen",
+          "fudge",
+          "abstractedkaufmo",
+          "caine"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    },
+    {
+      "player": "abstractedqueenie",
+      "mode": "tournament",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "yellowmannequin",
+          null,
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [],
+        "tournament": {
+          "participants": [
+            "blueai",
+            "kaufmo",
+            "kinger",
+            "fudge",
+            "abstractedqueenie",
+            "yellowmannequin",
+            "angel",
+            "max"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "blueai",
+                  "b": "kaufmo",
+                  "winner": "blueai",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "kinger",
+                  "b": "fudge",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "abstractedqueenie",
+                  "b": "yellowmannequin",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "angel",
+                  "b": "max",
+                  "winner": "max",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "blueai",
+                  "b": "kinger",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": null,
+                  "b": "max",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": null,
+                  "b": null,
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "yellowmannequin",
+          "max",
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "blueai",
+            "kaufmo",
+            "kinger",
+            "fudge",
+            "abstractedqueenie",
+            "yellowmannequin",
+            "angel",
+            "max"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "blueai",
+                  "b": "kaufmo",
+                  "winner": "blueai",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "kinger",
+                  "b": "fudge",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "abstractedqueenie",
+                  "b": "yellowmannequin",
+                  "winner": "abstractedqueenie",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "angel",
+                  "b": "max",
+                  "winner": "max",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "blueai",
+                  "b": "kinger",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "abstractedqueenie",
+                  "b": "max",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "kinger",
+                  "b": null,
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "yellowmannequin",
+          "max",
+          "kinger"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "blueai",
+            "kaufmo",
+            "kinger",
+            "fudge",
+            "abstractedqueenie",
+            "yellowmannequin",
+            "angel",
+            "max"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "blueai",
+                  "b": "kaufmo",
+                  "winner": "blueai",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "kinger",
+                  "b": "fudge",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "abstractedqueenie",
+                  "b": "yellowmannequin",
+                  "winner": "abstractedqueenie",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "angel",
+                  "b": "max",
+                  "winner": "max",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "blueai",
+                  "b": "kinger",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "abstractedqueenie",
+                  "b": "max",
+                  "winner": "abstractedqueenie",
+                  "method": "played"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "kinger",
+                  "b": "abstractedqueenie",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "yellowmannequin",
+          null,
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "blueai",
+            "kaufmo",
+            "kinger",
+            "fudge",
+            "abstractedqueenie",
+            "yellowmannequin",
+            "angel",
+            "max"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "blueai",
+                  "b": "kaufmo",
+                  "winner": "blueai",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "kinger",
+                  "b": "fudge",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "abstractedqueenie",
+                  "b": "yellowmannequin",
+                  "winner": "yellowmannequin",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "angel",
+                  "b": "max",
+                  "winner": "max",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "blueai",
+                  "b": "kinger",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "yellowmannequin",
+                  "b": "max",
+                  "winner": "yellowmannequin",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "kinger",
+                  "b": "yellowmannequin",
+                  "winner": "kinger",
+                  "method": "simulated"
+                }
+              ]
+            }
+          ],
+          "champion": "kinger"
+        }
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "yellowmannequin",
+          null,
+          null
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [],
+        "tournament": {
+          "participants": [
+            "blueai",
+            "kaufmo",
+            "kinger",
+            "fudge",
+            "abstractedqueenie",
+            "yellowmannequin",
+            "angel",
+            "max"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "blueai",
+                  "b": "kaufmo",
+                  "winner": "blueai",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "kinger",
+                  "b": "fudge",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "abstractedqueenie",
+                  "b": "yellowmannequin",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "angel",
+                  "b": "max",
+                  "winner": "max",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "blueai",
+                  "b": "kinger",
+                  "winner": null,
+                  "method": "pending"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": null,
+                  "b": "max",
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": null,
+                  "b": null,
+                  "winner": null,
+                  "method": "pending"
+                }
+              ]
+            }
+          ],
+          "champion": null
+        }
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "tournament",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "memoryfracture",
+        "index": 3,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "yellowmannequin",
+          "max",
+          "kinger"
+        ],
+        "stages": [
+          "memoryfracture",
+          "kingdom",
+          "candy"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": {
+          "participants": [
+            "blueai",
+            "kaufmo",
+            "kinger",
+            "fudge",
+            "abstractedqueenie",
+            "yellowmannequin",
+            "angel",
+            "max"
+          ],
+          "rounds": [
+            {
+              "id": "quarterfinal",
+              "label": "Quarts de finale",
+              "matches": [
+                {
+                  "id": "quarterfinal-1",
+                  "a": "blueai",
+                  "b": "kaufmo",
+                  "winner": "blueai",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-2",
+                  "a": "kinger",
+                  "b": "fudge",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "quarterfinal-3",
+                  "a": "abstractedqueenie",
+                  "b": "yellowmannequin",
+                  "winner": "abstractedqueenie",
+                  "method": "played"
+                },
+                {
+                  "id": "quarterfinal-4",
+                  "a": "angel",
+                  "b": "max",
+                  "winner": "max",
+                  "method": "simulated"
+                }
+              ]
+            },
+            {
+              "id": "semifinal",
+              "label": "Demi-finales",
+              "matches": [
+                {
+                  "id": "semifinal-1",
+                  "a": "blueai",
+                  "b": "kinger",
+                  "winner": "kinger",
+                  "method": "simulated"
+                },
+                {
+                  "id": "semifinal-2",
+                  "a": "abstractedqueenie",
+                  "b": "max",
+                  "winner": "abstractedqueenie",
+                  "method": "played"
+                }
+              ]
+            },
+            {
+              "id": "final",
+              "label": "Finale",
+              "matches": [
+                {
+                  "id": "final-1",
+                  "a": "kinger",
+                  "b": "abstractedqueenie",
+                  "winner": "abstractedqueenie",
+                  "method": "played"
+                }
+              ]
+            }
+          ],
+          "champion": "abstractedqueenie"
+        }
+      }
+    },
+    {
+      "player": "abstractedqueenie",
+      "mode": "story",
+      "start": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "abstractionthreshold",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "caine",
+          "kaufmo",
+          "kinger",
+          "angel"
+        ],
+        "stages": [
+          "abstractionthreshold",
+          "cellar",
+          "memoryfracture",
+          "abstractionthreshold"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "firstWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "abstractionthreshold",
+        "index": 1,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "caine",
+          "kaufmo",
+          "kinger",
+          "angel"
+        ],
+        "stages": [
+          "abstractionthreshold",
+          "cellar",
+          "memoryfracture",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      },
+      "secondWin": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "abstractionthreshold",
+        "index": 2,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "caine",
+          "kaufmo",
+          "kinger",
+          "angel"
+        ],
+        "stages": [
+          "abstractionthreshold",
+          "cellar",
+          "memoryfracture",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 6419
+          }
+        ],
+        "tournament": null
+      },
+      "defeated": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "abstractionthreshold",
+        "index": 0,
+        "health": 10000,
+        "status": "eliminated",
+        "opponents": [
+          "caine",
+          "kaufmo",
+          "kinger",
+          "angel"
+        ],
+        "stages": [
+          "abstractionthreshold",
+          "cellar",
+          "memoryfracture",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": false,
+            "health": 0
+          }
+        ],
+        "tournament": null
+      },
+      "retried": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "abstractionthreshold",
+        "index": 0,
+        "health": 10000,
+        "status": "active",
+        "opponents": [
+          "caine",
+          "kaufmo",
+          "kinger",
+          "angel"
+        ],
+        "stages": [
+          "abstractionthreshold",
+          "cellar",
+          "memoryfracture",
+          "abstractionthreshold"
+        ],
+        "results": [],
+        "tournament": null
+      },
+      "completion": {
+        "format": "circus-encore-program",
+        "version": 1,
+        "mode": "story",
+        "playerId": "abstractedqueenie",
+        "variantId": "",
+        "seed": 20261214,
+        "difficulty": "normal",
+        "roundTime": 90,
+        "initialStage": "abstractionthreshold",
+        "index": 4,
+        "health": 10000,
+        "status": "complete",
+        "opponents": [
+          "caine",
+          "kaufmo",
+          "kinger",
+          "angel"
+        ],
+        "stages": [
+          "abstractionthreshold",
+          "cellar",
+          "memoryfracture",
+          "abstractionthreshold"
+        ],
+        "results": [
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          },
+          {
+            "won": true,
+            "health": 7823
+          }
+        ],
+        "tournament": null
+      }
+    }
+  ]
+}

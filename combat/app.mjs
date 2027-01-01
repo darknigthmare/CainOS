@@ -4,6 +4,8 @@ import { CROSSOVER_SERIES, CROSSOVER_STYLES, crossoverStylesFor, matchesCostumeF
 import { FIGHTERS, STAGES, ALL_STAGES, COSTUMES, COMBAT_FIGHTERS, COMBAT_COSTUMES, archiveCombatAppearance, ARCHIVE, MOVE_SLOTS, SLOT_LABELS, equipCostume as costume, getFighter, getReplayFighter, getStage, getDedicatedStage } from './data.mjs';
 import { rosterForMode, costumesForMode } from './data.mjs';
 import { paintRosterThumbnail } from './selection-thumbnails.mjs';
+import { ART_FILES } from './offline-manifest.mjs';
+import { continuationCArchiveIllustrationOverride, continuationCIdentityName } from './continuation-base-content-20261214-c.mjs';
 import { getFidelitySources, getIllustratedFighterFidelity } from './fidelity.mjs';
 import { CombatEngine, FIXED_DT } from './engine.mjs';
 import { CombatRenderer, drawPortrait } from './render.mjs';
@@ -30,6 +32,14 @@ const $ = selector => document.querySelector(selector);
 const main = $('#main'), modal = $('#modal');
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const number = value => Math.round(Number(value) || 0).toLocaleString('fr-FR');
+const publishedArt = new Set(ART_FILES);
+function appearanceName(appearance) {
+  return continuationCIdentityName(appearance?.costume || appearance?.id, publishedArt) || appearance?.name || '';
+}
+function appearanceSearchText(appearance) {
+  // Keep old names and IDs searchable while exposing the reviewed identity.
+  return [appearanceName(appearance), appearance?.name, appearance?.id].filter(Boolean).join(' ');
+}
 const embedded = new URLSearchParams(location.search).get('embedded') === '1' && window.parent !== window;
 const reducedMotionPreference = matchMedia('(prefers-reduced-motion: reduce)');
 let storage;
@@ -192,7 +202,7 @@ async function paintPortrait(canvas) {
   try {
     available = await drawPortrait(canvas, fighter, { selection: ['select', 'stage', 'home', 'archives'].includes(screen) || (screen === 'codex' && fighter.id === 'max') });
     if (!available) throw new Error('Portrait indisponible');
-  } catch { canvas.setAttribute('aria-label', `${fighter.name} — illustration indisponible`); }
+  } catch { canvas.setAttribute('aria-label', `${appearanceName(fighter)} — illustration indisponible`); }
   if (selected && canvas.isConnected && screen === 'select' && selectionPresentation.finishPortrait(side, request, available)) updateSelectionPortraitStatus(side);
 }
 function portraits() {
@@ -206,7 +216,10 @@ function portraits() {
     nodes.forEach(node => currentObserver.observe(node));
   } else nodes.forEach(load);
 }
-function portraitMarkup(id, className='', width=200, height=230) { return `<canvas class="${className}" width="${width}" height="${height}" data-portrait="${escapeHTML(id)}" role="img" aria-label="${escapeHTML(rosterForMode('training').find(f=>f.id===id)?.name || ARCHIVE.find(f=>f.id===id)?.name || costumesForMode('training').find(f=>f.id===id)?.name || id)}"></canvas>`; }
+function portraitMarkup(id, className='', width=200, height=230) {
+  const appearance = rosterForMode('training').find(f=>f.id===id) || ARCHIVE.find(f=>f.id===id) || costumesForMode('training').find(f=>f.id===id);
+  return `<canvas class="${className}" width="${width}" height="${height}" data-portrait="${escapeHTML(id)}" role="img" aria-label="${escapeHTML(appearanceName(appearance) || id)}"></canvas>`;
+}
 
 function archivePortraitMarkup(item) {
   const parts = archiveSelectionParts(item.id);
@@ -282,8 +295,8 @@ function rosterChips(fighterId) {
     + (!singleSelection() && selection.fighters[1] === fighterId ? `<span class="fighter-chip p2">${selection.mode === 'local' ? 'J2' : selection.mode === 'training' ? 'MAN.' : 'CPU'}</span>` : '');
 }
 function rosterCard(fighter) {
-  return `<button class="fighter-card" data-fighter="${fighter.id}" data-search="${escapeHTML(searchText(fighter.name))}" style="--fighter-color:${fighter.color}" aria-label="Choisir ${escapeHTML(fighter.name)}">
-    ${portraitMarkup(fighter.id, '', 96, 100)}<strong>${escapeHTML(fighter.name)}</strong><span class="fighter-chips">${rosterChips(fighter.id)}</span></button>`;
+  return `<button class="fighter-card" data-fighter="${fighter.id}" data-search="${escapeHTML(searchText(appearanceSearchText(fighter)))}" style="--fighter-color:${fighter.color}" aria-label="Choisir ${escapeHTML(appearanceName(fighter))}">
+    ${portraitMarkup(fighter.id, '', 96, 100)}<strong>${escapeHTML(appearanceName(fighter))}</strong><span class="fighter-chips">${rosterChips(fighter.id)}</span></button>`;
 }
 function selectionWardrobe(side) {
   const fighter = getFighter(selection.fighters[side]);
@@ -405,7 +418,7 @@ function renderStageSelect() {
   main.innerHTML = `<section class="selection-show" data-selection-step="stages">${selectionHeading(mode, true)}
     <div class="scouting-layout"><section class="stage-preview" aria-labelledby="stage-preview-title"><div class="stage-projector"><div class="stage-frame"><canvas id="stage-preview" role="img"></canvas></div></div><div class="stage-caption"></div><div class="show-stage-source"></div></section>
       <section class="stage-reel" aria-labelledby="stage-reel-heading"><h2 id="stage-reel-heading">${story ? 'Les lieux du récit' : 'Les décors'} <span>${choices.length}</span></h2><div class="stages" role="group" aria-label="Décors du jeu">${choices.map((item, i) => stageCard(item, i, {chapter: !!story, active: i === 0 && !!story})).join('')}</div></section></div>
-    <div class="show-match-ticket"><button class="text-button" data-action="choose-fighters">← Les artistes</button><div>${fighters.map((id, side) => `<span><small>${selectionSideName(side)}</small><strong>${escapeHTML(getFighter(id).name)}</strong></span>`).join('<i aria-hidden="true">×</i>')}</div>
+    <div class="show-match-ticket"><button class="text-button" data-action="choose-fighters">← Les artistes</button><div>${fighters.map((id, side) => `<span><small>${selectionSideName(side)}</small><strong>${escapeHTML(appearanceName(getFighter(id)))}</strong></span>`).join('<i aria-hidden="true">×</i>')}</div>
       <label class="field"><span>Difficulté CPU</span><select id="select-difficulty">${[['easy','Détente'],['normal','Équilibrée'],['hard','Exigeante']].map(([id, name]) => `<option value="${id}" ${profile.settings.difficulty === id ? 'selected' : ''}>${name}</option>`).join('')}</select></label>
       <button class="primary show-continue" data-action="start">Lever le rideau <span aria-hidden="true">→</span></button></div>
     </section>`;
@@ -449,7 +462,7 @@ function selectionSideName(side) { return side === 0 ? 'Joueur 1' : selection.mo
 function announceSelection(side, restored = false) {
   const fighter = getFighter(selection.fighters[side]);
   const variant = costumesForMode(selection.mode).find(item => item.id === selection.variants[side] && item.fighterId === fighter.id);
-  $('#selection-status').textContent = `${selectionSideName(side)} : ${fighter.name}, ${variant?.name || 'apparence originale'}. ${restored ? 'Choix précédent rétabli.' : 'Choix retenu.'}`;
+  $('#selection-status').textContent = `${selectionSideName(side)} : ${appearanceName(fighter)}, ${variant?.name || 'apparence originale'}. ${restored ? 'Choix précédent rétabli.' : 'Choix retenu.'}`;
 }
 function updateSelectionPortraitStatus(side) {
   const card = main.querySelector(`[data-selection-artist="${side}"]`);
@@ -481,7 +494,7 @@ function selectionArtist(side) {
   const fighter = getFighter(selection.fighters[side]);
   const appearance = costumesForMode(selection.mode).find(v=>v.id===selection.variants[side] && v.fighterId===fighter.id) || fighter;
   const state = selectionPresentation.snapshot(side);
-  return `<div class="selected-artist" style="--fighter-color:${fighter.color}" data-selection-artist="${side}" data-appearance-id="${appearance.id}" data-selection-brief="${state.selectionBriefId}" data-portrait-state="${state.portrait}">${portraitMarkup(appearance.id,'selected-portrait',340,360)}<div><span class="eyebrow">${selectionSideName(side).toUpperCase()}</span><h3>${escapeHTML(fighter.name)}</h3><p class="selected-costume">${escapeHTML(appearance===fighter?'Apparence originale':appearance.name)}</p><p>${escapeHTML(fighter.role)} · 10 techniques</p><p class="selection-choice-status" data-selection-portrait-status>${selectionPortraitStatus(state.portrait)}</p><div class="selection-artist-actions"><button class="text-button" data-appearance="${appearance.id}" aria-label="Comparer l’apparence de ${escapeHTML(fighter.name)}">Voir la tenue ↗</button><button class="text-button" id="undo-selection-${side}" data-undo-selection="${side}" aria-label="Annuler le dernier choix — ${selectionSideName(side)}" ${state.previous?'':'disabled'}>Annuler le dernier choix</button></div></div></div>`;
+  return `<div class="selected-artist" style="--fighter-color:${fighter.color}" data-selection-artist="${side}" data-appearance-id="${appearance.id}" data-selection-brief="${state.selectionBriefId}" data-portrait-state="${state.portrait}">${portraitMarkup(appearance.id,'selected-portrait',340,360)}<div><span class="eyebrow">${selectionSideName(side).toUpperCase()}</span><h3>${escapeHTML(appearanceName(fighter))}</h3><p class="selected-costume">${escapeHTML(appearance===fighter?'Apparence originale':appearance.name)}</p><p>${escapeHTML(fighter.role)} · 10 techniques</p><p class="selection-choice-status" data-selection-portrait-status>${selectionPortraitStatus(state.portrait)}</p><div class="selection-artist-actions"><button class="text-button" data-appearance="${appearance.id}" aria-label="Comparer l’apparence de ${escapeHTML(appearanceName(fighter))}">Voir la tenue ↗</button><button class="text-button" id="undo-selection-${side}" data-undo-selection="${side}" aria-label="Annuler le dernier choix — ${selectionSideName(side)}" ${state.previous?'':'disabled'}>Annuler le dernier choix</button></div></div></div>`;
 }
 function refreshSelectionArtist(side) {
   const current = main.querySelector(`[data-selection-artist="${side}"]`);
@@ -497,7 +510,9 @@ async function showAppearance(id, restoreSelect=false) {
   const fighter = variant ? getFighter(variant.fighterId) : COMBAT_FIGHTERS.find(f=>f.id===id);
   if (!fighter) return;
   const appearance = variant || fighter;
-  showDialog(`<span class="ticket-label">LA GARDE-ROBE</span><h2 id="modal-title">Les apparences de ${escapeHTML(fighter.name)}</h2>${costumePicker(fighter, 'wardrobe-variant', 'Apparence à comparer', appearance.id, fighter.id)}<div class="wardrobe-labels"><span>Apparence originale</span><span>${escapeHTML(variant?.name || 'Apparence originale')}</span></div><canvas id="wardrobe-preview" data-appearance-id="${appearance.id}" role="img" aria-label="Comparaison à la même échelle : ${escapeHTML(fighter.name)} et ${escapeHTML(variant?.name || 'son apparence originale')}"></canvas><p id="wardrobe-load" class="small-note" role="status">Préparation des illustrations…</p><p class="small-note">Les deux apparences sont montrées à l’échelle utilisée dans l’arène. Changer de tenue conserve les mêmes techniques.</p>${fidelityDetails(appearance.fidelity,'Repères de cette apparence','costume-fidelity')}${costumeReviewDetails(appearance.fidelity?.assetReview)}<div class="modal-actions"><button class="primary" data-try-appearance="${appearance.id}">Essayer en entraînement</button><button class="secondary" data-action="close-modal">Fermer</button></div>`);
+  const correction = continuationCArchiveIllustrationOverride(appearance.id, 'selection', publishedArt);
+  const reviewedAppearance = COMBAT_COSTUMES.find(item => item.id === correction?.appearanceId) || appearance;
+  showDialog(`<span class="ticket-label">LA GARDE-ROBE</span><h2 id="modal-title">Les apparences de ${escapeHTML(appearanceName(fighter))}</h2>${costumePicker(fighter, 'wardrobe-variant', 'Apparence à comparer', appearance.id, fighter.id)}<div class="wardrobe-labels"><span>Apparence originale</span><span>${escapeHTML(variant?.name || 'Apparence originale')}</span></div><canvas id="wardrobe-preview" data-appearance-id="${appearance.id}" role="img" aria-label="Comparaison à la même échelle : ${escapeHTML(appearanceName(fighter))} et ${escapeHTML(variant?.name || 'son apparence originale')}"></canvas><p id="wardrobe-load" class="small-note" role="status">Préparation des illustrations…</p><p class="small-note">Les deux apparences sont montrées à l’échelle utilisée dans l’arène. Changer de tenue conserve les mêmes techniques.</p>${fidelityDetails(reviewedAppearance.fidelity,'Repères de cette apparence','costume-fidelity')}${costumeReviewDetails(reviewedAppearance.fidelity?.assetReview)}<div class="modal-actions"><button class="primary" data-try-appearance="${appearance.id}">Essayer en entraînement</button><button class="secondary" data-action="close-modal">Fermer</button></div>`);
   modal.classList.add('wardrobe-dialog');
   if (restoreSelect) $('#wardrobe-variant')?.focus({preventScroll:true});
   const target = $('#wardrobe-preview'), message = $('#wardrobe-load');
@@ -525,7 +540,7 @@ function moveTable(fighter, player = 0, label = 'Joueur 1') {
 }
 function renderCodex() {
   setScreen('codex'); const fighter=getFighter(codexId);
-  main.innerHTML=`${title('LE PROGRAMME','Carnet des artistes')}<div class="codex-layout"><aside class="codex-list" aria-label="Liste des combattants">${FIGHTERS.map(f=>`<button data-codex="${f.id}" class="${f.id===codexId?'active':''}">${portraitMarkup(f.id,'',100,120)}<span><strong>${escapeHTML(f.name)}</strong><small>${escapeHTML(f.role)}</small></span></button>`).join('')}</aside><section><div class="codex-head">${portraitMarkup(fighter.id)}<div><span class="eyebrow">${escapeHTML(fighter.role)}</span><h2>${escapeHTML(fighter.name)}</h2><p>${escapeHTML(fighter.title)}<br>Vie : 10 000 · Puissance ×${fighter.power} · Vitesse ×${fighter.speed}</p><button class="secondary" data-practice="${fighter.id}">Répéter avec ${escapeHTML(fighter.name)}</button><button class="secondary" data-finale-fighter="${fighter.id}">Les trois finales de spectacle</button></div></div>${fidelityDetails(getIllustratedFighterFidelity(fighter.id),`Repères de ${fighter.name}`,'fighter-fidelity')}${moveTable(fighter)}<p class="small-note">Enchaînements sur touche confirmée : léger → fort ; bas → spécial ; fort → spécial avant. Les projectiles, boucliers, parades et déplacements varient selon l’artiste. Le labo permet de voir les zones de contact.</p><p class="small-note">Les techniques sont des créations pour le jeu. Leurs fiches indiquent les repères visuels et les références qui ont servi à leur adaptation.</p></section></div>`;
+  main.innerHTML=`${title('LE PROGRAMME','Carnet des artistes')}<div class="codex-layout"><aside class="codex-list" aria-label="Liste des combattants">${FIGHTERS.map(f=>`<button data-codex="${f.id}" class="${f.id===codexId?'active':''}">${portraitMarkup(f.id,'',100,120)}<span><strong>${escapeHTML(appearanceName(f))}</strong><small>${escapeHTML(f.role)}</small></span></button>`).join('')}</aside><section><div class="codex-head">${portraitMarkup(fighter.id)}<div><span class="eyebrow">${escapeHTML(fighter.role)}</span><h2>${escapeHTML(appearanceName(fighter))}</h2><p>${escapeHTML(fighter.title)}<br>Vie : 10 000 · Puissance ×${fighter.power} · Vitesse ×${fighter.speed}</p><button class="secondary" data-practice="${fighter.id}">Répéter avec ${escapeHTML(appearanceName(fighter))}</button><button class="secondary" data-finale-fighter="${fighter.id}">Les trois finales de spectacle</button></div></div>${fidelityDetails(getIllustratedFighterFidelity(fighter.id),`Repères de ${appearanceName(fighter)}`,'fighter-fidelity')}${moveTable(fighter)}<p class="small-note">Enchaînements sur touche confirmée : léger → fort ; bas → spécial ; fort → spécial avant. Les projectiles, boucliers, parades et déplacements varient selon l’artiste. Le labo permet de voir les zones de contact.</p><p class="small-note">Les techniques sont des créations pour le jeu. Leurs fiches indiquent les repères visuels et les références qui ont servi à leur adaptation.</p></section></div>`;
   portraits();
 }
 async function showFinisherGallery(fighterId, finisherId = '', variantId = '') {
@@ -567,10 +582,10 @@ function renderArchives() {
     const appearance = archiveCombatAppearance(item.id);
     const type = appearance ? (appearance.moves ? 'playable' : 'variant') : 'archive';
     return { item, appearance, type };
-  }).filter(({item, type}) => (item.name + ' ' + item.id).toLocaleLowerCase('fr').includes(query)
+  }).filter(({item, type}) => appearanceSearchText(item).toLocaleLowerCase('fr').includes(query)
     && (archiveFilter === 'all' || type === archiveFilter));
   const pages=Math.max(1,Math.ceil(matching.length/24)); archivePage=Math.min(archivePage,pages-1);
-  main.innerHTML=`${title('LA MÉMOIRE DU CIRQUE','Archives')}<div class="toolbar"><input type="search" id="archive-search" value="${escapeHTML(archiveQuery)}" placeholder="Chercher un personnage ou une variante…" aria-label="Rechercher dans les archives"><select id="archive-filter" aria-label="Filtrer les archives">${[['all','Toutes les apparences'],['playable','Combattants jouables'],['variant','Costumes de combattants'],['archive','Archives à adapter']].map(([id,name])=>`<option value="${id}" ${archiveFilter===id?'selected':''}>${name}</option>`).join('')}</select><span class="small-note">${matching.length} résultats</span></div><div class="archive-grid">${matching.slice(archivePage*24,archivePage*24+24).map(({item, appearance, type})=>`<article class="archive-card" data-archive-id="${item.id}">${archivePortraitMarkup(item)}<h3>${escapeHTML(item.name)}</h3><p>${escapeHTML(item.provenance)}</p><span class="badge ${type==='playable'?'success':''}">${appearance?.guest?'INVITÉ':type==='playable'?'COMBATTANT':type==='variant'?'APPARENCE':'ARCHIVE'}</span>${appearance?`<button class="text-button archive-appearance" data-appearance="${appearance.id}" aria-label="Voir ${escapeHTML(item.name)} dans la garde-robe">Voir la tenue ↗</button>`:''}</article>`).join('')||'<p class="empty-state">Aucune apparition ne correspond à cette recherche.</p>'}</div><div class="toolbar"><button class="secondary" data-page="-1" ${archivePage===0?'disabled':''}>← Précédent</button><span class="small-note">Page ${archivePage+1} / ${pages}</span><button class="secondary" data-page="1" ${archivePage===pages-1?'disabled':''}>Suivant →</button></div>`;
+  main.innerHTML=`${title('LA MÉMOIRE DU CIRQUE','Archives')}<div class="toolbar"><input type="search" id="archive-search" value="${escapeHTML(archiveQuery)}" placeholder="Chercher un personnage ou une variante…" aria-label="Rechercher dans les archives"><select id="archive-filter" aria-label="Filtrer les archives">${[['all','Toutes les apparences'],['playable','Combattants jouables'],['variant','Costumes de combattants'],['archive','Archives à adapter']].map(([id,name])=>`<option value="${id}" ${archiveFilter===id?'selected':''}>${name}</option>`).join('')}</select><span class="small-note">${matching.length} résultats</span></div><div class="archive-grid">${matching.slice(archivePage*24,archivePage*24+24).map(({item, appearance, type})=>`<article class="archive-card" data-archive-id="${item.id}">${archivePortraitMarkup(item)}<h3>${escapeHTML(appearanceName(item))}</h3><p>${escapeHTML(item.provenance)}</p><span class="badge ${type==='playable'?'success':''}">${appearance?.guest?'INVITÉ':type==='playable'?'COMBATTANT':type==='variant'?'APPARENCE':'ARCHIVE'}</span>${appearance?`<button class="text-button archive-appearance" data-appearance="${appearance.id}" aria-label="Voir ${escapeHTML(appearanceName(item))} dans la garde-robe">Voir la tenue ↗</button>`:''}</article>`).join('')||'<p class="empty-state">Aucune apparition ne correspond à cette recherche.</p>'}</div><div class="toolbar"><button class="secondary" data-page="-1" ${archivePage===0?'disabled':''}>← Précédent</button><span class="small-note">Page ${archivePage+1} / ${pages}</span><button class="secondary" data-page="1" ${archivePage===pages-1?'disabled':''}>Suivant →</button></div>`;
   portraits();
 }
 function renderSettings() {
@@ -741,7 +756,7 @@ function hudPlayer(f,index) {
   const label = index ? active.mode === 'local' ? 'J2' : ['training','challenge'].includes(active.mode) ? 'J2 · MANNEQUIN' : 'J2 · CPU' : 'J1';
   const maximum = f.stats?.health || 10000;
   const gauge = (kind, label, maximum) => `<div class="gauge-label readability-only"><span>${label}</span><b id="${kind}-value-${index}"></b></div><div class="${kind === 'health' ? 'health' : kind === 'guard' ? 'guard' : 'meter'}-track" id="${kind}-track-${index}" role="meter" aria-label="${label.toLowerCase()} joueur ${index+1}" aria-valuemin="0" aria-valuemax="${maximum}" aria-valuenow="${kind==='health'?maximum:kind==='guard'?100:0}"><div id="${kind === 'finale' ? 'meter' : kind}-${index}" class="${kind === 'finale' ? 'meter' : kind}-fill"></div></div>`;
-  return `<div class="hud-player player-${index} ${index?'second':''}"><div class="hud-name"><span>${escapeHTML(f.name)}</span><span class="hud-player-id"><i class="identity-shape readability-only" aria-hidden="true"></i><span>${label}</span></span></div>${gauge('health','VIE',maximum)}${gauge('guard','GARDE',100)}${gauge('finale','FINALE',100)}<div class="hud-bars-meta"><span id="hp-${index}">${number(maximum)}</span><span id="resource-${index}">STABILITÉ 100</span><span id="super-${index}">FINALE 0%</span></div><p class="readability-status readability-only" id="readability-status-${index}"></p><div class="round-pips" id="wins-${index}">○ ○</div></div>`;
+  return `<div class="hud-player player-${index} ${index?'second':''}"><div class="hud-name"><span>${escapeHTML(appearanceName(f))}</span><span class="hud-player-id"><i class="identity-shape readability-only" aria-hidden="true"></i><span>${label}</span></span></div>${gauge('health','VIE',maximum)}${gauge('guard','GARDE',100)}${gauge('finale','FINALE',100)}<div class="hud-bars-meta"><span id="hp-${index}">${number(maximum)}</span><span id="resource-${index}">STABILITÉ 100</span><span id="super-${index}">FINALE 0%</span></div><p class="readability-status readability-only" id="readability-status-${index}"></p><div class="round-pips" id="wins-${index}">○ ○</div></div>`;
 }
 function touchMarkup() {
   const padButton = (action, label, spoken = label, style = '') => `<button type="button" data-control="${action}" class="${style}" aria-label="${spoken}">${label}</button>`;
@@ -916,9 +931,9 @@ function updateHUD() {
   if(s.phase==='intro')announcement=`<strong>ACTE ${s.round}</strong><span>${s.introRemaining>.6?'EN PLACE…':'EN SCÈNE !'}</span>`;
   if(s.phase==='roundOver'){
     const draw=!Number.isInteger(s.roundWinner)||s.roundWinner<0;
-    announcement=`<strong>${draw?'ÉGALITÉ':escapeHTML(active.fighters[s.roundWinner].name).toUpperCase()}</strong><span>${draw?'ON REJOUE CET ACTE':'REMPORTE LA MANCHE'}</span>`;
+    announcement=`<strong>${draw?'ÉGALITÉ':escapeHTML(appearanceName(active.fighters[s.roundWinner])).toUpperCase()}</strong><span>${draw?'ON REJOUE CET ACTE':'REMPORTE LA MANCHE'}</span>`;
   }
-  if(s.phase==='matchOver'){const draw=!Number.isInteger(s.winner)||s.winner<0;announcement=`<strong>${draw?'ÉGALITÉ':escapeHTML(active.fighters[s.winner].name).toUpperCase()}</strong><span>${draw?'LE PUBLIC SALUE LES DEUX ARTISTES':'REMPORTE LE DUEL'}</span>`;}
+  if(s.phase==='matchOver'){const draw=!Number.isInteger(s.winner)||s.winner<0;announcement=`<strong>${draw?'ÉGALITÉ':escapeHTML(appearanceName(active.fighters[s.winner])).toUpperCase()}</strong><span>${draw?'LE PUBLIC SALUE LES DEUX ARTISTES':'REMPORTE LE DUEL'}</span>`;}
   if(active.finisher&&!active.resultPresented)announcement='';
   if(announcement!==active.announcement && active.ready){$('#announcement').innerHTML=announcement;active.announcement=announcement;}
   if(active.training)updateTrainingHUD();
@@ -1024,7 +1039,7 @@ function renderMatchResult() {
   }
   const visit = active.visit;
   const visitEnding = visit && won ? `<section class="visit-result" aria-label="Épilogue de l’escale"><img class="visit-art" src="${visitIllustration(visit.world, 'ending')}" alt="Épilogue illustré de ${escapeHTML(visit.title)}"><h3>${escapeHTML(visit.title)} · Épilogue</h3><p>${escapeHTML(visit.ending)}</p></section>` : '';
-  const titleText = active.mode==='local' ? (active.engine.state.winner>=0?`${active.fighters[active.engine.state.winner].name} remporte le duel`:'Le duel se termine sur une égalité') : won ? 'Le public en redemande.' : 'Un autre numéro t’attend.';
+  const titleText = active.mode==='local' ? (active.engine.state.winner>=0?`${appearanceName(active.fighters[active.engine.state.winner])} remporte le duel`:'Le duel se termine sur une égalité') : won ? 'Le public en redemande.' : 'Un autre numéro t’attend.';
   const ending = completed && active.mode==='story' ? `<section class="story-ending"><h3>Épilogue · ${escapeHTML(getStoryRoute(run.playerId).title)}</h3><p>${escapeHTML(getStoryEnding(run.playerId))}</p><span class="small-note">${escapeHTML(STORY_NOTICE)}</span><button class="secondary" data-action="story-ending-result">Relire les trois tableaux</button></section>` : completed && active.mode==='tournament' ? tournamentEndingMarkup(run.playerId) : '';
   showDialog(`<span class="ticket-label">${won?'RAPPEL !':'FIN DE L’ACTE'}</span><h2 id="modal-title">${escapeHTML(titleText)}</h2>
     <p class="result-copy">${run?`${run.index+1}/${run.opponents.length} rencontres. `:''}${continuing?'La prochaine scène est prête et sauvegardée.':completed?'Le programme est terminé. Une médaille a été ajoutée au profil.':run&&['tournament','survival'].includes(active.mode)?'Ce parcours est terminé. Rejouer démarre une nouvelle tentative.':active.replaySaved?'Le duel a été enregistré dans les replays locaux.':'Le duel est terminé. Son replay n’a pas pu être conservé.'}${continuing&&active.mode==='survival'?` Santé au prochain duel : ${number(next.health)}.`:''}</p>
@@ -1051,7 +1066,7 @@ function pauseGame(reason = '', focusAction = 'resume') {
   if (reason && modal.open) { syncAudio(); return; }
   const mode = active.replay ? 'Replay' : MODES.find(item => item.id === active.mode)?.name;
   showDialog(`<span class="ticket-label">${escapeHTML(mode)} · Manche ${active.engine.state.round}</span><h2 id="modal-title">Entracte</h2>
-    <p class="pause-bill">${active.fighters.map(f => escapeHTML(f.name)).join(' <i>×</i> ')}<small>${escapeHTML(active.stage.name)}</small></p>
+    <p class="pause-bill">${active.fighters.map(f => escapeHTML(appearanceName(f))).join(' <i>×</i> ')}<small>${escapeHTML(active.stage.name)}</small></p>
     ${reason ? `<p class="small-note">${escapeHTML(reason)}</p>` : ''}
     <div class="pause-menu" data-menu-group><button class="primary" data-action="resume">${active.replay ? 'Reprendre la lecture' : 'Reprendre le combat'} <span aria-hidden="true">→</span></button>
     ${pauseMenuButton('movelist','Liste des coups')}${pauseMenuButton('controls','Commandes')}${active.training ? pauseMenuButton('training-tools','Laboratoire d’entraînement') : ''}${active.run?.mode === 'tournament' ? pauseMenuButton('bracket','Tableau du tournoi') : ''}
@@ -1083,8 +1098,8 @@ function showMoveList(side = 0) {
   const fighter = active.fighters[side], label = moveSideLabel(side);
   const appearance = COMBAT_COSTUMES.find(item => item.id === fighter.costume);
   showDialog(`<span class="ticket-label">Pause · ${escapeHTML(active.stage.name)}</span><h2 id="modal-title">Liste des coups</h2>
-    <div class="pause-artists" data-menu-group aria-label="Techniques du combattant">${active.fighters.map((artist,i) => `<button data-move-side="${i}" aria-pressed="${side === i}"><small>${moveSideLabel(i)}</small><b>${escapeHTML(artist.name)}</b></button>`).join('')}</div>
-    <p class="pause-kit"><strong>${escapeHTML(fighter.name)}</strong> · ${escapeHTML(appearance?.name || 'Apparence originale')}</p>
+    <div class="pause-artists" data-menu-group aria-label="Techniques du combattant">${active.fighters.map((artist,i) => `<button data-move-side="${i}" aria-pressed="${side === i}"><small>${moveSideLabel(i)}</small><b>${escapeHTML(appearanceName(artist))}</b></button>`).join('')}</div>
+    <p class="pause-kit"><strong>${escapeHTML(appearanceName(fighter))}</strong> · ${escapeHTML(appearance?.name || 'Apparence originale')}</p>
     ${moveTable(fighter,side,label)}
     <p class="small-note">Avant et arrière suivent l’orientation du combattant. Accroupis-toi pour garder les coups bas. Une saisie traverse la garde.</p>${pauseFooter()}`, {pauseView:'movelist'});
   modal.querySelector(`[data-move-side="${side}"]`).focus({preventScroll:true});

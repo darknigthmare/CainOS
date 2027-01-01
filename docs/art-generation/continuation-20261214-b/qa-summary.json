@@ -1,0 +1,138 @@
+{
+  "schema": "encore-continuation-qa/1",
+  "asOf": "2026-12-14",
+  "completedAt": "2026-12-14T13:12:10.083028+00:00",
+  "pass": true,
+  "scope": "Four native character pairs, three interiors, corrected existing guest presentation, historical catalogue and save preservation.",
+  "command": "CAINOS_QA_PLAN=<snapshot> ENCORE_BUILD_OUTPUT=<fresh standalone QA directory> CAINOS_BUILD_OUTPUT=<fresh CainOS QA directory> NODE_OPTIONS=--require=<temporary preload.cjs> npm run qa",
+  "exitCode": 0,
+  "node": {
+    "tests": 503,
+    "passed": 503,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "durationMs": 17600.61777,
+    "log": "qa.log"
+  },
+  "targetedNode": {
+    "tests": 120,
+    "passed": 120,
+    "failed": 0,
+    "scope": "Subset executed before full QA; not added to the 503 tests.",
+    "log": "targeted-tests.log"
+  },
+  "browser": {
+    "checks": 11,
+    "passed": 11,
+    "javascriptErrors": 0,
+    "browserVersion": "158.0.8127.0",
+    "sourceHashesMatched": true,
+    "report": "browser/browser-report.json"
+  },
+  "builtEntryPaths": {
+    "checks": 5,
+    "passed": 5,
+    "javascriptErrors": 0,
+    "httpErrors": 0,
+    "nativeFilesDecoded": 11,
+    "paths": [
+      "standalone root redirect to combat",
+      "CainOS actual boot and desktop launcher to embedded combat"
+    ],
+    "pauseReturnResumePassed": true,
+    "sourceHashesMatched": true,
+    "serversStopped": true,
+    "report": "browser-builds/browser-builds-report.json"
+  },
+  "build": {
+    "passed": true,
+    "originalProductScriptsUnchanged": true,
+    "sourceFilesRehashed": 6459,
+    "builds": {
+      "standalone": {
+        "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-b/standalone",
+        "files": 6446,
+        "directories": 919,
+        "bytes": 3699963719,
+        "linkedAssets": 6338,
+        "independentCodeFiles": 108,
+        "everyFileRehashed": true,
+        "outputHashesSHA256": "2bacabcec7c3fb5e636fba4000a9d500e52dd8b06afef5de56393256a8fcc03b",
+        "copyReceipt": "/tmp/cainos-continuation-build-tools/before.json.standalone-copy.json",
+        "pass": true
+      },
+      "full": {
+        "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-b/full",
+        "files": 6454,
+        "directories": 919,
+        "bytes": 3708599854,
+        "linkedAssets": 6342,
+        "independentCodeFiles": 112,
+        "everyFileRehashed": true,
+        "outputHashesSHA256": "54f6a63c52596a31889019af662e96875ec6e4e3312a75ec85e412b74f1555e1",
+        "copyReceipt": "/tmp/cainos-continuation-build-tools/before.json.full-copy.json",
+        "pass": true
+      }
+    },
+    "method": "The unchanged production scripts ran with a temporary Node preload that replaced only asset-copy operations by exclusive hard links. Runtime code and generated HTML are independent copies. Every source and output file was rehashed and inventories, modes and asset inodes checked.",
+    "limitation": "Images in QA products share source inodes; the test does not establish independent physical copies of those image bytes. No production script or product flow was changed to obtain this storage mode.",
+    "report": "build/build-verification.json"
+  },
+  "catalogue": {
+    "fighters": 64,
+    "freeFighters": 110,
+    "costumes": 580,
+    "freeCostumes": 596,
+    "arenas": 32,
+    "staticFamilies": 100,
+    "artFiles": 6338,
+    "artBytes": 3695767581,
+    "artVersion": "56330c38f8faf3f0",
+    "offlineVersion": "0.7.0-1b58a38efb46",
+    "historicalImagesPreserved": 6327,
+    "recomputedHistoricalDigest": "5aaa6429843d1bce",
+    "newNativeFiles": 11,
+    "newNativeBytes": 17525915,
+    "report": "catalogue-check.json"
+  },
+  "previousAttempts": [
+    {
+      "kind": "full QA",
+      "exitCode": 1,
+      "tests": 503,
+      "passed": 500,
+      "failed": 3,
+      "cause": "The isolated illustration-loader fixture copied its old dependencies only; three tests could not import the new continuation module. The fixture now copies the four real continuation/Sideshow dependencies, with no production behavior stub.",
+      "resolution": "The three isolated tests pass and the full 503-test suite was rerun successfully.",
+      "log": "qa-first-attempt-fixture-imports.log"
+    },
+    {
+      "kind": "build verification called before the first failed QA had produced outputs",
+      "passed": false,
+      "cause": "The two output directories did not yet exist.",
+      "resolution": "Both outputs were subsequently built by the successful full QA and the final full verification passed.",
+      "report": "build/premature-verification-attempt.json"
+    }
+  ],
+  "evidenceSHA256": {
+    "native-files.json": "a28fa8ab60e80481c642017e468709ccf25d5639eb060c552880694b70349d7d",
+    "sources.json": "93f6d518b35eea485b3b5fdc4d8bd8c1828d55fe17e81fb47ff872cd33fc30c7",
+    "visual-review.md": "bbb8c544a3b82f1922fcaa088c75d5e33c27af7561223f9dbb3bb25113fedd28",
+    "catalogue-check.json": "6070850643ed1ac0ec06eb48739c2d2eca508bc340004f147fa1f605e34b2c82",
+    "qa.log": "692e36949f897e6303c4fca55f25ae798d0939ade74653f35669b7e36112cd4f",
+    "qa-first-attempt-fixture-imports.log": "77e65d5462ea6b5f94077ea049245b60ce0579a02f2940d3d556accd2dd3ea63",
+    "targeted-tests.log": "82c7bb03b03abf75a1f8935b4304d24107f5827e59b56a4d813d173716459b59",
+    "browser/browser-report.json": "6719d0bc033982b4ef246b3b86625e00d1a82bbfffec14d18e20725971713fa3",
+    "browser-builds/browser-builds-report.json": "f98034507e7ef6a18717fbff02789f89220dc3388e370b8d00155a72af8f48bf",
+    "build/build-verification.json": "1d8b6c1d814dd3fbafbb7c0b3bc5d267f2892a42a341b4f7efd4a9fd913605e7",
+    "build/source-snapshot.json": "d0c6af6b979021000b65bcd41150b687502b9e60122dd7e06e616f29b291cf72",
+    "build/preload.cjs": "62ec3540906264fc21f846b265fefbb58b3560d7ad2a0c11a76b9b71521bf57f",
+    "build/verify-builds.mjs": "a1a125553940a74f77cbdb34a68e926e992f0e5fdb4386f53dfc420e2a7a9258"
+  },
+  "limits": [
+    "Desktop headless Chromium; no physical device session or whole-pack offline download in this continuation.",
+    "Static bases reuse their stance for states without dedicated art; no new animation cycle.",
+    "Visual reference comparison is partial and is not a global canonical 1:1 certification."
+  ]
+}

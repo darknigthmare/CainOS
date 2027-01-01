@@ -1,4 +1,7 @@
 import { CROSSOVER_STAGES } from './crossover-stages.mjs';
+import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from './continuation-stages-20261214-c.mjs';
 import { createLegacyCrossoverCostumes, createNpcCrossoverCostumes } from './crossovers.mjs';
 import { COSTUME_ADDITIONS } from './costume-additions.mjs';
 import { orderCostumeExtensions } from './costume-order.mjs';
@@ -271,6 +274,12 @@ export const STAGES = [
   stage('softballfield', 'Le stade de softball', 'Le terrain des Big Tops sous les tribunes et les projecteurs de l’épisode 5.', { sky: '#123c6b', back: '#304a60', accent: '#e4efff', floor: '#b9804c', grid: '#56852d' }, 'ep5'),
   stage('memoryfracture', 'Le chapiteau des souvenirs brisés', 'Une création Encore : arches de cirque disjointes et miroir fracturé au-dessus d’une piste dégagée.', { sky: '#12112c', back: '#49355c', accent: '#b6e6ee', floor: '#343147', grid: '#806283' }, 'adaptation', { provenance: 'Lieu original Encore', sourceStatus: 'Création originale, aucun lieu officiel revendiqué' }),
   stage('abstractionthreshold', 'Le seuil de l’abstraction', 'Une création Encore : faille d’obsidienne, yeux lointains et passerelle minérale horizontale.', { sky: '#080c19', back: '#172637', accent: '#91e7ee', floor: '#263749', grid: '#526479' }, 'adaptation', { provenance: 'Lieu original Encore', sourceStatus: 'Création originale, aucun lieu officiel revendiqué' }),
+  ...SIDESHOW_STAGES.map(({ id, name, description, palette, sourceId }) =>
+    stage(id, name, description, palette, sourceId, { provenance: 'Décor Sideshow adapté pour Encore' })),
+  ...CONTINUATION_20261214_STAGES.map(({ id, name, description, palette, sourceId }) =>
+    stage(id, name, description, palette, sourceId, { provenance: 'Intérieur de la série adapté pour Encore' })),
+  ...CONTINUATION_20261214_C_STAGES.map(({ id, name, description, palette, sourceId }) =>
+    stage(id, name, description, palette, sourceId, { provenance: 'Lieu de la série adapté pour Encore' })),
 ];
 
 // One dedicated arrangement per playable artist, next to the shared
@@ -442,7 +451,31 @@ const guests = createGuestRoster(ARCHIVE, COSTUMES, def => {
   });
 });
 export const COMBAT_FIGHTERS = Object.freeze([...FIGHTERS, ...guests.fighters]);
-export const COMBAT_COSTUMES = Object.freeze([...COSTUMES, ...guests.costumes]);
+// Some documented appearances belong to existing exhibition guests. Reuse
+// those guests as owners without inserting them into campaign opponent pools.
+export const BASE_SPRITE_GUEST_COSTUMES = createBaseSpriteCostumes(guests.fighters);
+// The first guest release followed the 575 published campaign appearances.
+// Later campaign additions must also follow those twelve guest appearances
+// in free play, preserving the complete 587-appearance published prefix.
+const PRE_GUEST_CAMPAIGN_COSTUME_COUNT = 575;
+// The first Sideshow lot published four campaign appearances, then Bazooble.
+// Future campaign additions must follow that guest too: all 592 IDs stay put.
+const INITIAL_SIDESHOW_CAMPAIGN_COSTUME_COUNT = 579;
+const INITIAL_SIDESHOW_GUEST_COSTUME_IDS = new Set(['sideshow-bazooble']);
+// Continuation B then published Kinger and three guest appearances. Preserve
+// all 596 free-match entries before appending the next campaign or guest lot.
+const CONTINUATION_B_CAMPAIGN_COSTUME_COUNT = 580;
+const CONTINUATION_B_GUEST_COSTUME_IDS = new Set(['sideshow-eviljax', 'sideshow-evilragatha', 'sideshow-evilragatharifle']);
+export const COMBAT_COSTUMES = Object.freeze([
+  ...COSTUMES.slice(0, PRE_GUEST_CAMPAIGN_COSTUME_COUNT), ...guests.costumes,
+  ...COSTUMES.slice(PRE_GUEST_CAMPAIGN_COSTUME_COUNT, INITIAL_SIDESHOW_CAMPAIGN_COSTUME_COUNT),
+  ...BASE_SPRITE_GUEST_COSTUMES.filter(item => INITIAL_SIDESHOW_GUEST_COSTUME_IDS.has(item.id)),
+  ...COSTUMES.slice(INITIAL_SIDESHOW_CAMPAIGN_COSTUME_COUNT, CONTINUATION_B_CAMPAIGN_COSTUME_COUNT),
+  ...BASE_SPRITE_GUEST_COSTUMES.filter(item => CONTINUATION_B_GUEST_COSTUME_IDS.has(item.id)),
+  ...COSTUMES.slice(CONTINUATION_B_CAMPAIGN_COSTUME_COUNT),
+  ...BASE_SPRITE_GUEST_COSTUMES.filter(item => !INITIAL_SIDESHOW_GUEST_COSTUME_IDS.has(item.id)
+    && !CONTINUATION_B_GUEST_COSTUME_IDS.has(item.id)),
+]);
 const freeModes = new Set(['versus', 'local', 'training']);
 export const rosterForMode = mode => freeModes.has(mode) ? COMBAT_FIGHTERS : FIGHTERS;
 export const costumesForMode = mode => freeModes.has(mode) ? COMBAT_COSTUMES : COSTUMES;

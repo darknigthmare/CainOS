@@ -71,4 +71,8 @@ export function createGuestRoster(archive, costumeCatalogue, buildFighter) {
 
 // These two archive cards refer to the same Evil Pomni. The reviewed Pendantz
 // drawing already used in the wardrobe supplies her guest stance and portrait.
-export const GUEST_ARCHIVE_ALIASES = Object.freeze({ rivalbaseballpomni: 'evilpomni' });
+// Bazooble names the documented appearance of the existing evilzooble guest;
+// the alias resolves only when the complete Sideshow pair is published.
+export const GUEST_ARCHIVE_ALIASES = Object.freeze({
+  rivalbaseballpomni: 'evilpomni', bazooble: 'sideshow-bazooble',
+});

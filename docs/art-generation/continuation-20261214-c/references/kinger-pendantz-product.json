@@ -1,0 +1,378 @@
+{
+  "id": 14935231627629,
+  "title": "Kinger Pendantz Blindbox",
+  "handle": "kinger-animiniz-pendantz",
+  "description": "<p class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Who asked for all these Kingers? Why asked for all these Kingers? And most importantly,\u00a0<u>how</u> asked for all these Kingers??</p>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Anyway, inside this box is a randomly picked keychain pendant featuring Kinger from the Amazing Digital Circus in one of his iconic costumes. Will you get the evil Kinger? Or the even more mysterious Super Rare (if only we could remember its name...)</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><br></div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><strong>How it works:</strong></div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Each single box contains a pendant of a random costume, with a chance of finding the rare (or better) costume.</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><br></div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Each Common has a 1/5 chance of appearing, the Rare pendant has a 1/14 chance of appearing, and the Super Rare pendant has a 1/42 chance.</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><br></div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">The set pack contains 6 boxes with no double-ups and a guaranteed rare (or better) pendant if bought online (it randomly replaces one of the others).</div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><br></div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><strong>Featuring:</strong></div>\n<ul class=\"RichTextList-bulleted\">\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Iconic Kinger</div>\n</li>\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Anime Kinger</div>\n</li>\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Beach Kinger</div>\n</li>\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Noir Kinger</div>\n</li>\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Bucket Kinger</div>\n</li>\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Rare: Evil Kinger</div>\n</li>\n<li>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">And a Super Rare: ???</div>\n</li>\n</ul>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\"><br></div>\n<div class=\"TypographyPresentation TypographyPresentation--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol HighlightSol--buildingBlock\">Designed by: Courtney Brenek and Dylanwildo</div>",
+  "published_at": "2026-03-21T08:55:53+11:00",
+  "created_at": "2026-03-16T08:44:08+11:00",
+  "vendor": "Digital Circus",
+  "type": "Pendantz",
+  "tags": [
+    "Animiniz",
+    "BF2026_GLOBAL_20",
+    "BF2026_MXBR_10",
+    "DC Episode 8",
+    "Digital Circus",
+    "Kinger",
+    "Pendants",
+    "Pendantz"
+  ],
+  "price": 1600,
+  "price_min": 1600,
+  "price_max": 9600,
+  "available": true,
+  "price_varies": true,
+  "compare_at_price": 2000,
+  "compare_at_price_min": 2000,
+  "compare_at_price_max": 12000,
+  "compare_at_price_varies": true,
+  "variants": [
+    {
+      "id": 53132444172653,
+      "title": "Single Box",
+      "option1": "Single Box",
+      "option2": null,
+      "option3": null,
+      "sku": "AZ-PEND-0002-00",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 55556174643565,
+        "product_id": 14935231627629,
+        "position": 3,
+        "created_at": "2026-03-17T08:34:39+11:00",
+        "updated_at": "2026-03-20T14:40:05+11:00",
+        "alt": null,
+        "width": 2000,
+        "height": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_single.png?v=1773978005",
+        "variant_ids": [
+          53132444172653
+        ]
+      },
+      "available": true,
+      "name": "Kinger Pendantz Blindbox - Single Box",
+      "public_title": "Single Box",
+      "options": [
+        "Single Box"
+      ],
+      "price": 1600,
+      "weight": 390,
+      "compare_at_price": 2000,
+      "inventory_management": "shopify",
+      "barcode": "9361452006363",
+      "featured_media": {
+        "alt": null,
+        "id": 53395017957741,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_single.png?v=1773978005"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 53132444205421,
+      "title": "Set Box",
+      "option1": "Set Box",
+      "option2": null,
+      "option3": null,
+      "sku": "AZ-PEND-0002-99",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 55567604220269,
+        "product_id": 14935231627629,
+        "position": 2,
+        "created_at": "2026-03-18T11:59:23+11:00",
+        "updated_at": "2026-03-20T14:40:05+11:00",
+        "alt": null,
+        "width": 2000,
+        "height": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_box_af5e5037-b7b6-45db-9ec9-af5dd3f44986.png?v=1773978005",
+        "variant_ids": [
+          53132444205421
+        ]
+      },
+      "available": true,
+      "name": "Kinger Pendantz Blindbox - Set Box",
+      "public_title": "Set Box",
+      "options": [
+        "Set Box"
+      ],
+      "price": 9600,
+      "weight": 1200,
+      "compare_at_price": 12000,
+      "inventory_management": "shopify",
+      "barcode": "9361452006370",
+      "featured_media": {
+        "alt": null,
+        "id": 53406383931757,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_box_af5e5037-b7b6-45db-9ec9-af5dd3f44986.png?v=1773978005"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Default.png?v=1773698207",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_box_af5e5037-b7b6-45db-9ec9-af5dd3f44986.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_single.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4988_568c57df-50e5-498f-8aef-fadb233f68f6.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4987_f38f0305-256c-422b-a08a-c5b38926a054.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4986_7ab9a3a6-2ab5-45cb-8555-9376e3e9a5cd.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4985_db2a66da-29b7-499c-af7a-d0c43a381bc6.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Evil_Rare.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Anime.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Beach.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Bucket.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Noir.png?v=1773978005",
+    "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Queenie_Super_Rare_-_Glitch_D2C.png?v=1773978005"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Default.png?v=1773698207",
+  "options": [
+    {
+      "name": "Variant",
+      "position": 1,
+      "values": [
+        "Single Box",
+        "Set Box"
+      ]
+    }
+  ],
+  "url": "/products/kinger-animiniz-pendantz",
+  "media": [
+    {
+      "alt": null,
+      "id": 53395017761133,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Default.png?v=1773698207"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Default.png?v=1773698207",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53406383931757,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_box_af5e5037-b7b6-45db-9ec9-af5dd3f44986.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_box_af5e5037-b7b6-45db-9ec9-af5dd3f44986.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53395017957741,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_single.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_single.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53450322444653,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1080,
+        "width": 1080,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4988_568c57df-50e5-498f-8aef-fadb233f68f6.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1080,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4988_568c57df-50e5-498f-8aef-fadb233f68f6.png?v=1773978005",
+      "width": 1080
+    },
+    {
+      "alt": null,
+      "id": 53450322411885,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1080,
+        "width": 1080,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4987_f38f0305-256c-422b-a08a-c5b38926a054.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1080,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4987_f38f0305-256c-422b-a08a-c5b38926a054.png?v=1773978005",
+      "width": 1080
+    },
+    {
+      "alt": null,
+      "id": 53450322379117,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1080,
+        "width": 1080,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4986_7ab9a3a6-2ab5-45cb-8555-9376e3e9a5cd.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1080,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4986_7ab9a3a6-2ab5-45cb-8555-9376e3e9a5cd.png?v=1773978005",
+      "width": 1080
+    },
+    {
+      "alt": null,
+      "id": 53450322346349,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1080,
+        "width": 1080,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4985_db2a66da-29b7-499c-af7a-d0c43a381bc6.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1080,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/IMG_4985_db2a66da-29b7-499c-af7a-d0c43a381bc6.png?v=1773978005",
+      "width": 1080
+    },
+    {
+      "alt": null,
+      "id": 53395018056045,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Evil_Rare.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Evil_Rare.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53395017859437,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Anime.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Anime.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53395017793901,
+      "position": 10,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Beach.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Beach.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53395017924973,
+      "position": 11,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Bucket.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Bucket.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53395017728365,
+      "position": 12,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Noir.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Noir.png?v=1773978005",
+      "width": 2000
+    },
+    {
+      "alt": null,
+      "id": 53395017630061,
+      "position": 13,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Queenie_Super_Rare_-_Glitch_D2C.png?v=1773978005"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Queenie_Super_Rare_-_Glitch_D2C.png?v=1773978005",
+      "width": 2000
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

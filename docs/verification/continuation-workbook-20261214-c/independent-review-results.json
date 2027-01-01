@@ -1,0 +1,504 @@
+{
+  "schema": "cainos-independent-synthesis-formulas/1",
+  "asOf": "2026-12-14",
+  "method": "Read-only XLSX ZIP/XML and complete baseline JSON, plus packet rows. No Artifact Tool, spreadsheet importer, source-code execution or runtime tests. Formula evaluator supports only the exact COUNTA/COUNTIFS, references, numeric addition and text concatenation observed in these 42 cells.",
+  "inputs": {
+    "xlsx": {
+      "path": "/workspace/scratch/5febf2385680/CainOS/docs/DIGITAL_CIRCUS_COMBAT_TRACKER.xlsx",
+      "bytes": 966813,
+      "sha256": "74803b10a2a11dce17192f46b9d5c85e48f3d83ea0053bd56fd9b5b9e4509477"
+    },
+    "data": {
+      "path": "/workspace/scratch/5febf2385680/CainOS/docs/combat-tracker-data.json",
+      "bytes": 8899352,
+      "sha256": "cab0e7b6411893ef8c025c665d175b24cb04286b1594ec0bfedadb65a5b6ed20"
+    },
+    "packet": {
+      "path": "/workspace/scratch/5febf2385680/CainOS/docs/art-generation/continuation-20261214-c/tracker-continuation.json",
+      "bytes": 71340,
+      "sha256": "9d5c704c8cef59c8506ec11ac0957a31d38dea8ddb299ae67977fa2591f9141c"
+    }
+  },
+  "snapshotFiles": {
+    "xlsx": "/tmp/cainos-c-independent-baseline.xlsx",
+    "jsonAndPacket": "/tmp/cainos-c-independent-inputs.json"
+  },
+  "formulaCount": 42,
+  "baselineFormulaCachesMatched": true,
+  "xmlAndJsonFormulaResultsMatched": true,
+  "baselineDependencyCellsCompared": 24306,
+  "baselineDependencyDifferences": 0,
+  "appendPlan": {
+    "Arènes": {
+      "baselineRows": 32,
+      "addedRows": 3,
+      "firstAddedRow": 38,
+      "lastDataRow": 40
+    },
+    "Production": {
+      "baselineRows": 4114,
+      "addedRows": 23,
+      "firstAddedRow": 4120,
+      "lastDataRow": 4142
+    },
+    "QA": {
+      "baselineRows": 2562,
+      "addedRows": 10,
+      "firstAddedRow": 2568,
+      "lastDataRow": 2577
+    }
+  },
+  "statusCountsExpected": {
+    "Fonctionnalités": {
+      "Implémenté": 86,
+      "Prévu": 12,
+      "Partiel": 7,
+      "À vérifier": 2
+    },
+    "Production": {
+      "Implémenté": 2901,
+      "Partiel": 1013,
+      "Prévu": 54,
+      "À vérifier": 169
+    },
+    "Scénarios": {
+      "Implémenté": 403,
+      "Prévu": 4,
+      "À vérifier": 1
+    },
+    "Atlas": {
+      "Implémenté": 116,
+      "Partiel": 68
+    },
+    "QA": {
+      "Réussi": 2536,
+      "Non exécuté": 24,
+      "À vérifier": 2,
+      "Partiel": 8,
+      "Échec": 2
+    }
+  },
+  "results": [
+    {
+      "cell": "B7",
+      "formulaBefore": "COUNTA('Combattants'!A6:A69)",
+      "formulaExpected": "COUNTA('Combattants'!A6:A69)",
+      "baselineCached": 64,
+      "baselineRecomputed": 64,
+      "expected": 64,
+      "jsonExpected": 64,
+      "changed": false
+    },
+    {
+      "cell": "B8",
+      "formulaBefore": "COUNTA('Techniques'!A6:A645)",
+      "formulaExpected": "COUNTA('Techniques'!A6:A645)",
+      "baselineCached": 640,
+      "baselineRecomputed": 640,
+      "expected": 640,
+      "jsonExpected": 640,
+      "changed": false
+    },
+    {
+      "cell": "B9",
+      "formulaBefore": "COUNTA('Arènes'!A6:A37)",
+      "formulaExpected": "COUNTA('Arènes'!A6:A40)",
+      "baselineCached": 32,
+      "baselineRecomputed": 32,
+      "expected": 35,
+      "jsonExpected": 35,
+      "changed": true
+    },
+    {
+      "cell": "B10",
+      "formulaBefore": "COUNTA('Atlas'!A6:A189)",
+      "formulaExpected": "COUNTA('Atlas'!A6:A189)",
+      "baselineCached": 184,
+      "baselineRecomputed": 184,
+      "expected": 184,
+      "jsonExpected": 184,
+      "changed": false
+    },
+    {
+      "cell": "B11",
+      "formulaBefore": "COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Costume crossover\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")",
+      "formulaExpected": "COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4142,\"Costume crossover\")+COUNTIFS('Production'!B6:B4142,\"Tenue Circus\")",
+      "baselineCached": 580,
+      "baselineRecomputed": 580,
+      "expected": 581,
+      "jsonExpected": 581,
+      "changed": true
+    },
+    {
+      "cell": "B12",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Arrangement d’arène\")",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Arrangement d’arène\")",
+      "baselineCached": 64,
+      "baselineRecomputed": 64,
+      "expected": 64,
+      "jsonExpected": 64,
+      "changed": false
+    },
+    {
+      "cell": "B15",
+      "formulaBefore": "COUNTIFS('Fonctionnalités'!D$6:D$112,B$14)",
+      "formulaExpected": "COUNTIFS('Fonctionnalités'!D$6:D$112,B$14)",
+      "baselineCached": 86,
+      "baselineRecomputed": 86,
+      "expected": 86,
+      "jsonExpected": 86,
+      "changed": false
+    },
+    {
+      "cell": "C15",
+      "formulaBefore": "COUNTIFS('Fonctionnalités'!D$6:D$112,C$14)",
+      "formulaExpected": "COUNTIFS('Fonctionnalités'!D$6:D$112,C$14)",
+      "baselineCached": 7,
+      "baselineRecomputed": 7,
+      "expected": 7,
+      "jsonExpected": 7,
+      "changed": false
+    },
+    {
+      "cell": "D15",
+      "formulaBefore": "COUNTIFS('Fonctionnalités'!D$6:D$112,D$14)",
+      "formulaExpected": "COUNTIFS('Fonctionnalités'!D$6:D$112,D$14)",
+      "baselineCached": 12,
+      "baselineRecomputed": 12,
+      "expected": 12,
+      "jsonExpected": 12,
+      "changed": false
+    },
+    {
+      "cell": "E15",
+      "formulaBefore": "COUNTIFS('Fonctionnalités'!D$6:D$112,E$14)",
+      "formulaExpected": "COUNTIFS('Fonctionnalités'!D$6:D$112,E$14)",
+      "baselineCached": 2,
+      "baselineRecomputed": 2,
+      "expected": 2,
+      "jsonExpected": 2,
+      "changed": false
+    },
+    {
+      "cell": "F15",
+      "formulaBefore": "COUNTA('Fonctionnalités'!A6:A112)",
+      "formulaExpected": "COUNTA('Fonctionnalités'!A6:A112)",
+      "baselineCached": 107,
+      "baselineRecomputed": 107,
+      "expected": 107,
+      "jsonExpected": 107,
+      "changed": false
+    },
+    {
+      "cell": "B16",
+      "formulaBefore": "COUNTIFS('Production'!E$6:E$4119,B$14)",
+      "formulaExpected": "COUNTIFS('Production'!E$6:E$4142,B$14)",
+      "baselineCached": 2878,
+      "baselineRecomputed": 2878,
+      "expected": 2901,
+      "jsonExpected": 2901,
+      "changed": true
+    },
+    {
+      "cell": "C16",
+      "formulaBefore": "COUNTIFS('Production'!E$6:E$4119,C$14)",
+      "formulaExpected": "COUNTIFS('Production'!E$6:E$4142,C$14)",
+      "baselineCached": 1013,
+      "baselineRecomputed": 1013,
+      "expected": 1013,
+      "jsonExpected": 1013,
+      "changed": false
+    },
+    {
+      "cell": "D16",
+      "formulaBefore": "COUNTIFS('Production'!E$6:E$4119,D$14)",
+      "formulaExpected": "COUNTIFS('Production'!E$6:E$4142,D$14)",
+      "baselineCached": 54,
+      "baselineRecomputed": 54,
+      "expected": 54,
+      "jsonExpected": 54,
+      "changed": false
+    },
+    {
+      "cell": "E16",
+      "formulaBefore": "COUNTIFS('Production'!E$6:E$4119,E$14)",
+      "formulaExpected": "COUNTIFS('Production'!E$6:E$4142,E$14)",
+      "baselineCached": 169,
+      "baselineRecomputed": 169,
+      "expected": 169,
+      "jsonExpected": 169,
+      "changed": false
+    },
+    {
+      "cell": "F16",
+      "formulaBefore": "COUNTA('Production'!A6:A4119)",
+      "formulaExpected": "COUNTA('Production'!A6:A4142)",
+      "baselineCached": 4114,
+      "baselineRecomputed": 4114,
+      "expected": 4137,
+      "jsonExpected": 4137,
+      "changed": true
+    },
+    {
+      "cell": "B17",
+      "formulaBefore": "COUNTIFS('Scénarios'!H$6:H$413,B$14)",
+      "formulaExpected": "COUNTIFS('Scénarios'!H$6:H$413,B$14)",
+      "baselineCached": 403,
+      "baselineRecomputed": 403,
+      "expected": 403,
+      "jsonExpected": 403,
+      "changed": false
+    },
+    {
+      "cell": "C17",
+      "formulaBefore": "COUNTIFS('Scénarios'!H$6:H$413,C$14)",
+      "formulaExpected": "COUNTIFS('Scénarios'!H$6:H$413,C$14)",
+      "baselineCached": 0,
+      "baselineRecomputed": 0,
+      "expected": 0,
+      "jsonExpected": 0,
+      "changed": false
+    },
+    {
+      "cell": "D17",
+      "formulaBefore": "COUNTIFS('Scénarios'!H$6:H$413,D$14)",
+      "formulaExpected": "COUNTIFS('Scénarios'!H$6:H$413,D$14)",
+      "baselineCached": 4,
+      "baselineRecomputed": 4,
+      "expected": 4,
+      "jsonExpected": 4,
+      "changed": false
+    },
+    {
+      "cell": "E17",
+      "formulaBefore": "COUNTIFS('Scénarios'!H$6:H$413,E$14)",
+      "formulaExpected": "COUNTIFS('Scénarios'!H$6:H$413,E$14)",
+      "baselineCached": 1,
+      "baselineRecomputed": 1,
+      "expected": 1,
+      "jsonExpected": 1,
+      "changed": false
+    },
+    {
+      "cell": "F17",
+      "formulaBefore": "COUNTA('Scénarios'!A6:A413)",
+      "formulaExpected": "COUNTA('Scénarios'!A6:A413)",
+      "baselineCached": 408,
+      "baselineRecomputed": 408,
+      "expected": 408,
+      "jsonExpected": 408,
+      "changed": false
+    },
+    {
+      "cell": "B18",
+      "formulaBefore": "COUNTIFS('Atlas'!E$6:E$189,B$14)",
+      "formulaExpected": "COUNTIFS('Atlas'!E$6:E$189,B$14)",
+      "baselineCached": 116,
+      "baselineRecomputed": 116,
+      "expected": 116,
+      "jsonExpected": 116,
+      "changed": false
+    },
+    {
+      "cell": "C18",
+      "formulaBefore": "COUNTIFS('Atlas'!E$6:E$189,C$14)",
+      "formulaExpected": "COUNTIFS('Atlas'!E$6:E$189,C$14)",
+      "baselineCached": 68,
+      "baselineRecomputed": 68,
+      "expected": 68,
+      "jsonExpected": 68,
+      "changed": false
+    },
+    {
+      "cell": "D18",
+      "formulaBefore": "COUNTIFS('Atlas'!E$6:E$189,D$14)",
+      "formulaExpected": "COUNTIFS('Atlas'!E$6:E$189,D$14)",
+      "baselineCached": 0,
+      "baselineRecomputed": 0,
+      "expected": 0,
+      "jsonExpected": 0,
+      "changed": false
+    },
+    {
+      "cell": "E18",
+      "formulaBefore": "COUNTIFS('Atlas'!E$6:E$189,E$14)",
+      "formulaExpected": "COUNTIFS('Atlas'!E$6:E$189,E$14)",
+      "baselineCached": 0,
+      "baselineRecomputed": 0,
+      "expected": 0,
+      "jsonExpected": 0,
+      "changed": false
+    },
+    {
+      "cell": "F18",
+      "formulaBefore": "COUNTA('Atlas'!A6:A189)",
+      "formulaExpected": "COUNTA('Atlas'!A6:A189)",
+      "baselineCached": 184,
+      "baselineRecomputed": 184,
+      "expected": 184,
+      "jsonExpected": 184,
+      "changed": false
+    },
+    {
+      "cell": "H19",
+      "formulaBefore": "COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4119,\"Tableau d’histoire\")&\" tableaux\"",
+      "formulaExpected": "COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4142,\"Tableau d’histoire\")&\" tableaux\"",
+      "baselineCached": "64 routes et 384 tableaux",
+      "baselineRecomputed": "64 routes et 384 tableaux",
+      "expected": "64 routes et 384 tableaux",
+      "jsonExpected": "64 routes et 384 tableaux",
+      "changed": false
+    },
+    {
+      "cell": "H20",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Briefing illustré\")&\" briefings de rencontre\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Briefing illustré\")&\" briefings de rencontre\"",
+      "baselineCached": "256 briefings de rencontre",
+      "baselineRecomputed": "256 briefings de rencontre",
+      "expected": "256 briefings de rencontre",
+      "jsonExpected": "256 briefings de rencontre",
+      "changed": false
+    },
+    {
+      "cell": "H21",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Arène\",'Production'!D6:D4142,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\"",
+      "baselineCached": "32 thèmes musicaux d’arènes",
+      "baselineRecomputed": "32 thèmes musicaux d’arènes",
+      "expected": "35 thèmes musicaux d’arènes",
+      "jsonExpected": "35 thèmes musicaux d’arènes",
+      "changed": true
+    },
+    {
+      "cell": "B22",
+      "formulaBefore": "COUNTIFS('QA'!D6:D2567,B21)",
+      "formulaExpected": "COUNTIFS('QA'!D6:D2577,B21)",
+      "baselineCached": 2528,
+      "baselineRecomputed": 2528,
+      "expected": 2536,
+      "jsonExpected": 2536,
+      "changed": true
+    },
+    {
+      "cell": "C22",
+      "formulaBefore": "COUNTIFS('QA'!D6:D2567,C21)",
+      "formulaExpected": "COUNTIFS('QA'!D6:D2577,C21)",
+      "baselineCached": 1,
+      "baselineRecomputed": 1,
+      "expected": 2,
+      "jsonExpected": 2,
+      "changed": true
+    },
+    {
+      "cell": "D22",
+      "formulaBefore": "COUNTIFS('QA'!D6:D2567,D21)",
+      "formulaExpected": "COUNTIFS('QA'!D6:D2577,D21)",
+      "baselineCached": 24,
+      "baselineRecomputed": 24,
+      "expected": 24,
+      "jsonExpected": 24,
+      "changed": false
+    },
+    {
+      "cell": "E22",
+      "formulaBefore": "COUNTIFS('QA'!D6:D2567,E21)",
+      "formulaExpected": "COUNTIFS('QA'!D6:D2577,E21)",
+      "baselineCached": 2,
+      "baselineRecomputed": 2,
+      "expected": 2,
+      "jsonExpected": 2,
+      "changed": false
+    },
+    {
+      "cell": "F22",
+      "formulaBefore": "COUNTA('QA'!A6:A2567)",
+      "formulaExpected": "COUNTA('QA'!A6:A2577)",
+      "baselineCached": 2562,
+      "baselineRecomputed": 2562,
+      "expected": 2572,
+      "jsonExpected": 2572,
+      "changed": true
+    },
+    {
+      "cell": "H22",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Motif sonore\")&\" motifs sonores synthétiques\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Motif sonore\")&\" motifs sonores synthétiques\"",
+      "baselineCached": "26 motifs sonores synthétiques",
+      "baselineRecomputed": "26 motifs sonores synthétiques",
+      "expected": "26 motifs sonores synthétiques",
+      "jsonExpected": "26 motifs sonores synthétiques",
+      "changed": false
+    },
+    {
+      "cell": "B23",
+      "formulaBefore": "COUNTIFS('QA'!D6:D2567,\"Partiel\")",
+      "formulaExpected": "COUNTIFS('QA'!D6:D2577,\"Partiel\")",
+      "baselineCached": 7,
+      "baselineRecomputed": 7,
+      "expected": 8,
+      "jsonExpected": 8,
+      "changed": true
+    },
+    {
+      "cell": "H23",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Présentation individuelle\")&\" séquences de présentation\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Présentation individuelle\")&\" séquences de présentation\"",
+      "baselineCached": "320 séquences de présentation",
+      "baselineRecomputed": "320 séquences de présentation",
+      "expected": "320 séquences de présentation",
+      "jsonExpected": "320 séquences de présentation",
+      "changed": false
+    },
+    {
+      "cell": "H24",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Animation d’arène\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances visuelles procédurales actives\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Animation d’arène\",'Production'!E6:E4142,\"Implémenté\")&\" ambiances visuelles procédurales actives\"",
+      "baselineCached": "14 ambiances visuelles procédurales actives",
+      "baselineRecomputed": "14 ambiances visuelles procédurales actives",
+      "expected": "14 ambiances visuelles procédurales actives",
+      "jsonExpected": "14 ambiances visuelles procédurales actives",
+      "changed": false
+    },
+    {
+      "cell": "H25",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Costume\")&\" costumes historiques redessinés\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Costume\")&\" costumes historiques redessinés\"",
+      "baselineCached": "20 costumes historiques redessinés",
+      "baselineRecomputed": "20 costumes historiques redessinés",
+      "expected": "20 costumes historiques redessinés",
+      "jsonExpected": "20 costumes historiques redessinés",
+      "changed": false
+    },
+    {
+      "cell": "H27",
+      "formulaBefore": "B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")&\" fiches, hors tenues crossover\"",
+      "formulaExpected": "B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4142,\"Tenue Circus\")&\" fiches, hors tenues crossover\"",
+      "baselineCached": "851 fiches, hors tenues crossover",
+      "baselineRecomputed": "851 fiches, hors tenues crossover",
+      "expected": "855 fiches, hors tenues crossover",
+      "jsonExpected": "855 fiches, hors tenues crossover",
+      "changed": true
+    },
+    {
+      "cell": "H31",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Finition visuelle\")&\" présentations de KO\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Finition visuelle\")&\" présentations de KO\"",
+      "baselineCached": "192 présentations de KO",
+      "baselineRecomputed": "192 présentations de KO",
+      "expected": "192 présentations de KO",
+      "jsonExpected": "192 présentations de KO",
+      "changed": false
+    },
+    {
+      "cell": "H32",
+      "formulaBefore": "COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Ambiance sonore\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances sonores originales\"",
+      "formulaExpected": "COUNTIFS('Production'!B6:B4142,\"Arène\",'Production'!D6:D4142,\"Ambiance sonore\",'Production'!E6:E4142,\"Implémenté\")&\" ambiances sonores originales\"",
+      "baselineCached": "32 ambiances sonores originales",
+      "baselineRecomputed": "32 ambiances sonores originales",
+      "expected": "35 ambiances sonores originales",
+      "jsonExpected": "35 ambiances sonores originales",
+      "changed": true
+    }
+  ],
+  "inconsistencies": []
+}

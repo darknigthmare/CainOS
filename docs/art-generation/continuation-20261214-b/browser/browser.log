@@ -1,0 +1,12 @@
+PASS sideshow-eviljax: own portrait, circus filter and wardrobe comparison
+PASS sideshow-evilragatha: own portrait, circus filter and wardrobe comparison
+PASS sideshow-kingerhammerrope: own portrait, circus filter and wardrobe comparison
+PASS sideshow-evilragatharifle: own portrait, circus filter and wardrobe comparison
+PASS Default rivals, their baseball aliases and archive cards use the reviewed corrected pair
+PASS Kinger remains a campaign costume; the Evil appearances stay with existing free-match rivals
+PASS Four native stances keep uniform scale, static states and correct mirroring on both sides
+PASS pomniroom: native thumbnail, complete selector painting and playable training duel
+PASS therapyroom: native thumbnail, complete selector painting and playable training duel
+PASS caoffice: native thumbnail, complete selector painting and playable training duel
+PASS An unavailable interior painting keeps a labelled neutral surface and returns on a normal retry
+ENCORE_CONTINUATION_SUMMARY {"pass":true,"checks":11}

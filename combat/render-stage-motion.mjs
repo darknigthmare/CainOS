@@ -1,9 +1,15 @@
 /** Small stage-specific ambient layers, drawn behind actors above the floor. */
 import { CROSSOVER_STAGES } from './crossover-stages.mjs';
+import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from './continuation-stages-20261214-c.mjs';
 import { SCENERY_ANCHORS } from './render-stage-scenery.mjs';
 export const AMBIENT_FLOOR = 568;
 export const STAGE_AMBIENCES = Object.freeze({
   ...Object.fromEntries(CROSSOVER_STAGES.map(stage => [stage.id, stage.ambience])),
+  ...Object.fromEntries(SIDESHOW_STAGES.map(stage => [stage.id, stage.ambience])),
+  ...Object.fromEntries(CONTINUATION_20261214_STAGES.map(stage => [stage.id, stage.ambience])),
+  ...Object.fromEntries(CONTINUATION_20261214_C_STAGES.map(stage => [stage.id, stage.ambience])),
   falseexit: 'Poussière sous les tubes fluorescents',
   undermap: 'Pulsations bleues sous la carte',
   barnoir: 'Lueurs discrètes des enseignes',
@@ -50,6 +56,22 @@ export function stageMotion(stage, frame = 0, reducedMotion = false, painted = f
       const x = 44 + i * 95 + wave(0.43, i * 1.7) * 5;
       const y = 470 - (i * 39 + t * (3 + i % 3)) % 310;
       shapes.push(circle(x, y, 1 + i % 2, 1.4, color, 0.18));
+    }
+  } else if (['pomniroom', 'therapyroom', 'caoffice', 'pillowfort', 'presidentoffice', 'traincanyon'].includes(id)) {
+    // As with the train, full paintings suppress these unanchored fallback
+    // motes. They do not invent moving architecture or a new parallax layer.
+    const color = { pomniroom: '#f0d7be', therapyroom: '#e3ceb5', caoffice: '#d6e5d7',
+      pillowfort: '#d9c9e6', presidentoffice: '#eee0bd', traincanyon: '#f4d6a5' }[id];
+    for (let i = 0; i < 7; i++) shapes.push(circle(100 + i * 177 + wave(.22, i) * 3,
+      120 + i * 49 % 320, 1, 1.2, color, .06 + .015 * wave(.28, i)));
+  } else if (id === 'sideshowtrain') {
+    // Fallback dust only: full scenic paintings suppress procedural overlays.
+    for (let i = 0; i < 9; i++) shapes.push(circle(95 + i * 135 + wave(.27, i) * 4,
+      100 + i * 43 % 340, 1.1, 1.2, '#f4c985', .10 + .025 * wave(.31, i)));
+  } else if (id === 'sideshowroof') {
+    for (let i = 0; i < 6; i++) {
+      const x = ((i * 223 + t * 38) % 1440) - 80, y = 116 + i * 61;
+      shapes.push(stroke([[x - 34, y], [x, y - 2], [x + 25, y]], '#edddbc', .11, 1.2));
     }
   } else if (id === 'bigtop') {
     for (let i = 0; i < 7; i++) shapes.push(circle(145 + i * 165, 122 + wave(0.35, i) * 5, 8 + wave(0.8, i) * 1.5, 5, '#fff3b3', 0.15 + (wave(0.7, i) + 1) * 0.07));

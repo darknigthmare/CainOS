@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-14",
+  "threshold": 12,
+  "nativeOutputsUnmodified": true,
+  "items": [
+    {
+      "id": "sideshow-magicaljax",
+      "role": "stance",
+      "path": "assets/encore/base-costumes/sideshow-magicaljax/stance.png",
+      "generationFile": "exec-4cab06f4-c994-4fea-83a7-7875e26108b0.png",
+      "sha256": "2ee9f041ef97d65e3053dddd4ec1d27e7640bcf0d1aa4dd994519698be1e75c7",
+      "bytes": 1905379,
+      "width": 1024,
+      "height": 1536,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroFraction": 0.5761763254801432,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        50,
+        19,
+        965,
+        1512
+      ],
+      "marginsAlpha12": {
+        "left": 50,
+        "top": 19,
+        "right": 59,
+        "bottom": 24
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-magicaljax",
+      "role": "selection",
+      "path": "assets/encore/base-costumes/sideshow-magicaljax/selection.png",
+      "generationFile": "exec-dee3dbc3-2701-440b-b2fa-669ba8cee367.png",
+      "sha256": "392f41cc0e6652c12c4beb52fff20ecf072da7b9b19c2a29e8d4813ed5031884",
+      "bytes": 1684509,
+      "width": 1312,
+      "height": 1199,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.34380339815700073,
+      "cornersAlpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "boundsAlpha12": [
+        18,
+        13,
+        1293,
+        1189
+      ],
+      "marginsAlpha12": {
+        "left": 18,
+        "top": 13,
+        "right": 19,
+        "bottom": 10
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-carpomni",
+      "role": "stance",
+      "path": "assets/encore/base-costumes/sideshow-carpomni/stance.png",
+      "generationFile": "exec-52b26c20-bada-4d22-8f3f-bcbd148e745f.png",
+      "sha256": "f1220a9e18afb96d1429cc2a7e95576227663105078bc565d1f5dbd5ccd53e50",
+      "bytes": 1535055,
+      "width": 1254,
+      "height": 1254,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.39273495468408587,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        18,
+        42,
+        1200,
+        1240
+      ],
+      "marginsAlpha12": {
+        "left": 18,
+        "top": 42,
+        "right": 54,
+        "bottom": 14
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-carpomni",
+      "role": "selection",
+      "path": "assets/encore/base-costumes/sideshow-carpomni/selection.png",
+      "generationFile": "exec-72ba6787-bba7-45fb-b109-e7d33219f57d.png",
+      "sha256": "c032b3e556b56dbac22a91843d3fd992415a1111b47cf22ba212b20f621f8313",
+      "bytes": 1622618,
+      "width": 1402,
+      "height": 1122,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.34207371186057095,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        24,
+        8,
+        1379,
+        1117
+      ],
+      "marginsAlpha12": {
+        "left": 24,
+        "top": 8,
+        "right": 23,
+        "bottom": 5
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-balloongangle",
+      "role": "stance",
+      "path": "assets/encore/base-costumes/sideshow-balloongangle/stance.png",
+      "generationFile": "exec-7462b1e2-378e-4f0b-b8dd-837731f8b008.png",
+      "sha256": "6466ef0801bf870c1bd9617776bd3e03fc7e23450f0443db3202f4bf07c180ef",
+      "bytes": 1747944,
+      "width": 1024,
+      "height": 1536,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroFraction": 0.41503143310546875,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        45,
+        91,
+        992,
+        1465
+      ],
+      "marginsAlpha12": {
+        "left": 45,
+        "top": 91,
+        "right": 32,
+        "bottom": 71
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-balloongangle",
+      "role": "selection",
+      "path": "assets/encore/base-costumes/sideshow-balloongangle/selection.png",
+      "generationFile": "exec-0094810a-f8ae-4eb6-838d-23fd73b18a9f.png",
+      "sha256": "443692c67e87348dfb21bdffb986cccbbc6f14b59718ad21f60ff70145dafbc5",
+      "bytes": 1362785,
+      "width": 1122,
+      "height": 1402,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.44517763012350575,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        124,
+        31,
+        1000,
+        1385
+      ],
+      "marginsAlpha12": {
+        "left": 124,
+        "top": 31,
+        "right": 122,
+        "bottom": 17
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-bazooble",
+      "role": "stance",
+      "path": "assets/encore/base-costumes/sideshow-bazooble/stance.png",
+      "generationFile": "exec-13fdc508-63af-4c09-9fb2-93e8f54b5050.png",
+      "sha256": "a4192d6d2a6338d7760eb08f36e564c147939ba988c0aabed27c8806499f0cd2",
+      "bytes": 1167138,
+      "width": 1199,
+      "height": 1312,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.575560934925446,
+      "cornersAlpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "boundsAlpha12": [
+        44,
+        14,
+        1157,
+        1293
+      ],
+      "marginsAlpha12": {
+        "left": 44,
+        "top": 14,
+        "right": 42,
+        "bottom": 19
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-bazooble",
+      "role": "selection",
+      "path": "assets/encore/base-costumes/sideshow-bazooble/selection.png",
+      "generationFile": "exec-c074ff78-eefc-44f3-9162-01a1f02d2ae8.png",
+      "sha256": "a7ecf599fbcb18c41136bcf8312c688b0b89a4ee8cb5942df5b8d46160b9fbcc",
+      "bytes": 1271623,
+      "width": 1312,
+      "height": 1199,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.5224342185561138,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        33,
+        16,
+        1283,
+        1181
+      ],
+      "marginsAlpha12": {
+        "left": 33,
+        "top": 16,
+        "right": 29,
+        "bottom": 18
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-horsewhispererragatha",
+      "role": "stance",
+      "path": "assets/encore/base-costumes/sideshow-horsewhispererragatha/stance.png",
+      "generationFile": "exec-b7284a3c-629b-4691-80a0-7c11a9c58f81.png",
+      "sha256": "06aebd501198bce5fd66a9fa5e81b69fa394727a462e5a21736f9dbbdc827953",
+      "bytes": 1233069,
+      "width": 1312,
+      "height": 1199,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.6324083585915092,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        196,
+        30,
+        1091,
+        1164
+      ],
+      "marginsAlpha12": {
+        "left": 196,
+        "top": 30,
+        "right": 221,
+        "bottom": 35
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshow-horsewhispererragatha",
+      "role": "selection",
+      "path": "assets/encore/base-costumes/sideshow-horsewhispererragatha/selection.png",
+      "generationFile": "exec-fc00e00b-1fb0-4a1e-8664-099e964b8a70.png",
+      "sha256": "4fa06772a8d06fca7ec764460577ee65d0446439ed69ffe0b245fd8968dd2fe1",
+      "bytes": 2005490,
+      "width": 1237,
+      "height": 1272,
+      "nativeMode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaZeroFraction": 0.3562540992358262,
+      "cornersAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundsAlpha12": [
+        24,
+        7,
+        1208,
+        1265
+      ],
+      "marginsAlpha12": {
+        "left": 24,
+        "top": 7,
+        "right": 29,
+        "bottom": 7
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshowtrain",
+      "role": "scene",
+      "path": "assets/encore/stages/sideshowtrain/scene-20261214.png",
+      "generationFile": "exec-0d9a1307-7064-4d69-9b44-c0cf74315883.png",
+      "sha256": "f7984671332406f98ac2211b2de67939656f0079aedd62cce729c17eb0d477f2",
+      "bytes": 2129700,
+      "width": 1672,
+      "height": 941,
+      "nativeMode": "RGB",
+      "alphaRange": [
+        255,
+        255
+      ],
+      "alphaZeroFraction": 0.0,
+      "cornersAlpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "boundsAlpha12": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "marginsAlpha12": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "copyMatchesNative": true
+    },
+    {
+      "id": "sideshowroof",
+      "role": "scene",
+      "path": "assets/encore/stages/sideshowroof/scene-20261214.png",
+      "generationFile": "exec-9423bdd9-3a6e-43f3-9836-f3a371d163fd.png",
+      "sha256": "325202239ffef6df45f434f65483db030671331785fc5d36007891acc4a8388f",
+      "bytes": 1731632,
+      "width": 1672,
+      "height": 941,
+      "nativeMode": "RGB",
+      "alphaRange": [
+        255,
+        255
+      ],
+      "alphaZeroFraction": 0.0,
+      "cornersAlpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "boundsAlpha12": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "marginsAlpha12": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "copyMatchesNative": true
+    }
+  ],
+  "totalBytes": 19396942
+}

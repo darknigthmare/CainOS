@@ -1,0 +1,37 @@
+{
+  "schema": "encore-sideshow-qa/1",
+  "createdAt": "2026-12-14T10:44:25.472Z",
+  "pass": true,
+  "command": "CAINOS_BUILD_OUTPUT=/tmp/cainos-sideshow-build ENCORE_BUILD_OUTPUT=/tmp/cainos-sideshow-build npm run qa",
+  "exitCode": 0,
+  "node": {
+    "tests": 495,
+    "passed": 495,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browser": {
+    "checks": 10,
+    "passed": 10,
+    "javascriptErrors": 0,
+    "evidence": "docs/art-generation/sideshow-20261214/browser/browser-report.json"
+  },
+  "builds": {
+    "standalone": {
+      "pass": true,
+      "artFiles": 6327
+    },
+    "cainos": {
+      "pass": true,
+      "artFiles": 6327,
+      "artBytes": 3678241666,
+      "artVersion": "5aaa6429843d1bce",
+      "allBuiltArtHashed": true,
+      "coreFilesCompared": 102
+    }
+  },
+  "offlineVersion": "0.7.0-3ea305fa4d70",
+  "log": "docs/art-generation/sideshow-20261214/qa.log",
+  "scope": "Local Node validation, both complete builds, and targeted desktop Chromium checks. Canonical visual comparison remains separately scoped.",
+  "previousAttempt": "docs/art-generation/sideshow-20261214/qa-node-495-and-build-attempt.log"
+}

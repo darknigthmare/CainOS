@@ -1,0 +1,530 @@
+{
+  "schema": "encore-continuation-20261214-c-storyboard-index/v1",
+  "asOf": "2026-12-14",
+  "createdAt": "2026-12-14T14:10:48.212321+00:00",
+  "scope": "Read-only aggregation of three unchanged primary-source retrieval receipts. Original record paths and metadata are retained verbatim as data. A repository copy is identified only when its bytes are present and match the original SHA-256. Receipt-only records do not claim that every retrieved board is archived or visually used in production.",
+  "receipts": [
+    {
+      "file": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "sha256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "bytes": 7378,
+      "recordCount": 11
+    },
+    {
+      "file": "docs/art-generation/continuation-20261214-c/references/episode8-storyboard-sources.json",
+      "sha256": "f689a3988f64ff43527337992cfdcae34912c98265817ef8cd9fea6b9190f235",
+      "bytes": 765,
+      "recordCount": 1
+    },
+    {
+      "file": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "sha256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "bytes": 9362,
+      "recordCount": 14
+    }
+  ],
+  "recordCount": 26,
+  "archivedRecordCount": 11,
+  "records": [
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 0,
+      "record": {
+        "page": 3,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M3.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 270,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 56463,
+        "sha256": "fa631a612140c210cf53d12aa4d3fb92e23a2c4ae9c66f84b9bef35f13324387"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/episode5-L3-M3.jpg",
+      "archivedSHA256": "fa631a612140c210cf53d12aa4d3fb92e23a2c4ae9c66f84b9bef35f13324387",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 1,
+      "record": {
+        "page": 4,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M4.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 360,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 62641,
+        "sha256": "9afddcb3ff43d18cde545c17b022b8b0cc25d62c885386daa73b9287119ad97f"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/episode5-L3-M4.jpg",
+      "archivedSHA256": "9afddcb3ff43d18cde545c17b022b8b0cc25d62c885386daa73b9287119ad97f",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 2,
+      "record": {
+        "page": 9,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M9.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M9.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 810,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 56146,
+        "sha256": "a24aee30dbd9aff6469251f4d55e393db14381950bf50458f21f672b0e1615b7"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 3,
+      "record": {
+        "page": 10,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M10.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M10.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 900,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 57754,
+        "sha256": "6a7fa1d3c4d1f6656c720053e46a073c290d0619eaee1785617e7e2bc8ac287f"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 4,
+      "record": {
+        "page": 11,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M11.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M11.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 990,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 60673,
+        "sha256": "def97ccad574da19c3d7a08fe8c1f934509575c1eb7a8a1eca3578c749872877"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 5,
+      "record": {
+        "page": 12,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M12.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M12.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 1080,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 60587,
+        "sha256": "497b0548a2ecb43c771414c28171ce889560c8830d89932ec7671069816090b5"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 6,
+      "record": {
+        "page": 13,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M13.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M13.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 1170,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 65005,
+        "sha256": "d091c57ff597c33b3c7d4b5db05b0f254ba5f2338aa814e27e8ddc4b85771409"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 7,
+      "record": {
+        "page": 14,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M14.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M14.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 1260,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 52567,
+        "sha256": "444860514ac6b78caecee59897d501356b6bbfb5baa5d068da79d2ffef62df4d"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 8,
+      "record": {
+        "page": 15,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M15.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M15.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 1350,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 65175,
+        "sha256": "60f8b505c2dc00dbdf2c3f1312a706d9a1090682995a3e3ce6d9f987e0184a7a"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/episode5-L3-M15.jpg",
+      "archivedSHA256": "60f8b505c2dc00dbdf2c3f1312a706d9a1090682995a3e3ce6d9f987e0184a7a",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 9,
+      "record": {
+        "page": 16,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M16.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M16.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 1440,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 63127,
+        "sha256": "700bdae64302339bbf47aa89c6b9c73cce5c9713bc0156a3e9bd0eeb17dff757"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode5-storyboard-sources.json",
+      "receiptSHA256": "bd05125dac662a5d8d266faab842a607bcca3a1839c01e75480517c6e73de20d",
+      "recordIndex": 10,
+      "record": {
+        "page": 17,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M17.jpg",
+        "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M17.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+        "firstTimestampSeconds": 1530,
+        "intervalSeconds": 10,
+        "width": 320,
+        "height": 180,
+        "bytes": 999,
+        "sha256": "37585f037df2f606bd66e21642f9c04e763bb825c7a966a2e8efe32298116f28"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/episode8-storyboard-sources.json",
+      "receiptSHA256": "f689a3988f64ff43527337992cfdcae34912c98265817ef8cd9fea6b9190f235",
+      "recordIndex": 0,
+      "record": {
+        "episode": 8,
+        "page": 17,
+        "url": "https://i.ytimg.com/sb/DMNlzf8PiEM/storyboard3_L3/M17.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJK27c0G&sigh=rs$AOn4CLDjlm8VVxs4gR25NLXq0v9viTntww",
+        "firstTimestampSeconds": 1530.0,
+        "intervalSeconds": 10.0,
+        "file": "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M17.jpg",
+        "bytes": 57250,
+        "sha256": "88362c48efdd8ea4ec3546d0613393f0805a463b5d033944ad5673085595865c",
+        "status": "ok",
+        "scope": "Official YouTube storyboard samples 320x180; not full resolution video frames"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/episode8-L3-M17.jpg",
+      "archivedSHA256": "88362c48efdd8ea4ec3546d0613393f0805a463b5d033944ad5673085595865c",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 0,
+      "record": {
+        "page": 0,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M0.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 0,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 48240,
+        "sha256": "9010f2c81a09cae28611185615f2f8d0f09a13b28bce2f7969562bfae10aba86"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M0.jpg",
+      "archivedSHA256": "9010f2c81a09cae28611185615f2f8d0f09a13b28bce2f7969562bfae10aba86",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 1,
+      "record": {
+        "page": 1,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M1.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 45,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 84277,
+        "sha256": "a00575f15a9ca1bed101b1b8df9ff71c23ac6143268ed88f88ac87dfe3872b88"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 2,
+      "record": {
+        "page": 2,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M2.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M2.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 90,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 57365,
+        "sha256": "ce17804150cb70f9c3a1f2fb81a9fada555b115acf707e8fad9bb41ee37fc99d"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M2.jpg",
+      "archivedSHA256": "ce17804150cb70f9c3a1f2fb81a9fada555b115acf707e8fad9bb41ee37fc99d",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 3,
+      "record": {
+        "page": 3,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M3.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 135,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 58537,
+        "sha256": "24ac2ed4751c4056b9d1cea3c49a1c1f698fdbcbbf77d13f6ac1dbb86143310c"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 4,
+      "record": {
+        "page": 4,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M4.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 180,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 60820,
+        "sha256": "e4b55b07db431dfabca113c89bfc18506272796f0f2f652a1c6ea4683dc6d050"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 5,
+      "record": {
+        "page": 5,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M5.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M5.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 225,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 46830,
+        "sha256": "66f4e0e6d04d69357357f4d9ea26a4a6b77ad7f5fa1e841b975c74458a75a969"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M5.jpg",
+      "archivedSHA256": "66f4e0e6d04d69357357f4d9ea26a4a6b77ad7f5fa1e841b975c74458a75a969",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 6,
+      "record": {
+        "page": 6,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M6.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M6.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 270,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 53302,
+        "sha256": "e241e704b6eb0d26623e10ef5ef9487eaea40653fa731e935418aaadaedff5c6"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 7,
+      "record": {
+        "page": 7,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M7.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M7.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 315,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 52064,
+        "sha256": "be0b6a9d93fcb93c0fc4a127be6ad7ad3b65af76e473d6428dbbabe0c0e6d785"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M7.jpg",
+      "archivedSHA256": "be0b6a9d93fcb93c0fc4a127be6ad7ad3b65af76e473d6428dbbabe0c0e6d785",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 8,
+      "record": {
+        "page": 8,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M8.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M8.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 360,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 53957,
+        "sha256": "a6be55c237a58b1a0608d0e70d98daabd47ccf086262daa7fb3ad98e68f0cc95"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M8.jpg",
+      "archivedSHA256": "a6be55c237a58b1a0608d0e70d98daabd47ccf086262daa7fb3ad98e68f0cc95",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 9,
+      "record": {
+        "page": 9,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M9.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M9.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 405,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 54644,
+        "sha256": "44b1c35b8526f48de7171430842e4cc086ce870b0b8266ccee29e8dd6e38902f"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 10,
+      "record": {
+        "page": 10,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M10.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M10.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 450,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 57267,
+        "sha256": "12331f0cacfdf12bc93b4623eeec14a574ce1e1efe3cd54373094573caf7584b"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 11,
+      "record": {
+        "page": 11,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M11.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M11.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 495,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 51786,
+        "sha256": "84c9a6d11cf8c82a40390072f9445a274dd324a1517bb1b90ca98dabbe952c80"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M11.jpg",
+      "archivedSHA256": "84c9a6d11cf8c82a40390072f9445a274dd324a1517bb1b90ca98dabbe952c80",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 12,
+      "record": {
+        "page": 12,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M12.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M12.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 540,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 53596,
+        "sha256": "6a6a68dba0277de5c6230339e597219078183778673b555c79017fc2cf29fff0"
+      },
+      "archivedFile": "docs/art-generation/continuation-20261214-c/references/sideshow1-L3-M12.jpg",
+      "archivedSHA256": "6a6a68dba0277de5c6230339e597219078183778673b555c79017fc2cf29fff0",
+      "repositoryCopyVerified": true
+    },
+    {
+      "receipt": "docs/art-generation/continuation-20261214-c/references/sideshow1-storyboard-sources.json",
+      "receiptSHA256": "cbf082c302cc4dc5a73a37554fe968c74d879b329effa7e102c6463f108381ec",
+      "recordIndex": 13,
+      "record": {
+        "page": 13,
+        "path": "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M13.jpg",
+        "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M13.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+        "firstTimestampSeconds": 585,
+        "intervalSeconds": 5,
+        "width": 320,
+        "height": 180,
+        "bytes": 59943,
+        "sha256": "d309c4e3f83e3af23ecc2fb3866b9aa6de6294ed0c9fc8a3441bdd3079a41279"
+      },
+      "archivedFile": null,
+      "archivedSHA256": null,
+      "repositoryCopyVerified": false
+    }
+  ],
+  "limitations": [
+    "Official preview tiles are 320 × 180 pixels; intervals are five seconds for Sideshow 1 and ten seconds for episodes 5 and 8.",
+    "These preview boards establish visible features, not full-resolution moving footage, exact dimensions, complete anatomy or unseen geometry.",
+    "This index is provenance evidence only; it reports no new image generation, workbook import or game test."
+  ]
+}

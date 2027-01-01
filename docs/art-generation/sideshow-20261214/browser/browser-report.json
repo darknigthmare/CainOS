@@ -1,0 +1,562 @@
+{
+  "schema": "encore-sideshow-browser/1",
+  "createdAt": "2026-12-14T10:17:54.829Z",
+  "base": "http://127.0.0.1:36867",
+  "scope": "Five reviewed selection portraits and static stances, two full train paintings, free/campaign ownership, native mirroring and width limits.",
+  "limitations": [
+    "Desktop headless Chromium; no physical device session.",
+    "Static drawings and composition checks do not certify every canonical view or action."
+  ],
+  "sourceHashes": {
+    "combat/app.mjs": "37899155ef93bf0f9f653b324d98d0ae3f0be98b71c1919a9984d86f4b5f129a",
+    "combat/data.mjs": "dc0ad8104a528cc1c3582aca4abc16232a3a3dea922fbc11a2aa4a56d59047b8",
+    "combat/base-sprite-content.mjs": "398a9faa292ea999584111b08b028ea4d252b164ba830ca24e56520be3e502ae",
+    "combat/sideshow-base-content-20261214.mjs": "2d5e72a720edd5733c5f5ee0a5aaa04bc80a5418a8a4362e3bf523c650c58780",
+    "combat/sideshow-stages-20261214.mjs": "64c7fef0b5fc21836a31d55e0ad1cefb2b4446f5807da8a80a662ffc6ebab444",
+    "combat/sideshow-art-reviews-20261214.mjs": "532b9c16b2070d8e6d8b71232ea27a727bbd5a8a8d74ac4126b15423536cdd81",
+    "combat/render.mjs": "d6da6bbc9baff65381a322a55e5d8328405adf9d63359d8b2de5c16c7ad9ff6b",
+    "combat/render-stage-scenery.mjs": "1b16c039e3f94a87222ccfdf2debda23b16ca55df29aaa21633fcf128c71d7ad",
+    "combat/render-stage-motion.mjs": "85122c3a942dc68a28a01b7f1b365c3218425cbd6223d04f1306033db73464bd",
+    "combat/render-poses.mjs": "487045e3518b9c7d80cf9242186313ce0917d980bf66e308bb6d7df81386b202",
+    "combat/illustrations.mjs": "9d19a78b42fd26239becc4c1452fd0e181babd2860cdcbc423bc46a01200ae57",
+    "combat/stage-parallax.mjs": "22dfae75cf842c484d1de9189ce56f23b0018e9d7620450304ae6bc5fb882b0f",
+    "combat/stage-scenes-20261127.mjs": "9d65d92637da17ce2b57842d4286aa7a4120ce451d2e728c6025ee8a18c52df2",
+    "combat/selection-show.css": "3bba0b46ed1a848be226f8672dca1488234a9a93cad536ed218219a54805a4c9",
+    "combat/offline-manifest.mjs": "155f9e82b0e3e7055f9a5572ab282d0b0a064b2fa89b4a240665dca558d41170",
+    "tests/combat-sideshow-browser.mjs": "d3456840a7fde5fc773193713cf8d778e0c023d71d953906d08466d5a0d56378"
+  },
+  "checks": [
+    {
+      "name": "sideshow-magicaljax: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-carpomni: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-balloongangle: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-bazooble: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-horsewhispererragatha: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "The four hero appearances remain in campaign; Bazooble stays with the existing free-match rival",
+      "pass": true
+    },
+    {
+      "name": "Five native stances keep uniform scale, static states and correct mirroring on both sides",
+      "pass": true,
+      "detail": [
+        {
+          "id": "sideshow-magicaljax",
+          "width": 159.67845249176025,
+          "height": 259.9999933242798
+        },
+        {
+          "id": "sideshow-carpomni",
+          "width": 140.00000198185444,
+          "height": 142.08955425024033
+        },
+        {
+          "id": "sideshow-balloongangle",
+          "width": 100.00000104308128,
+          "height": 145.31645721197128
+        },
+        {
+          "id": "sideshow-bazooble",
+          "width": 188.00640487670898,
+          "height": 216.0000056028366
+        },
+        {
+          "id": "sideshow-horsewhispererragatha",
+          "width": 185.03602993488312,
+          "height": 234.99999225139618
+        }
+      ]
+    },
+    {
+      "name": "sideshowtrain: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "sideshowroof: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "An unavailable train painting keeps a labelled neutral surface and returns on a normal retry",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "appearances": [
+    {
+      "id": "sideshow-magicaljax",
+      "nativeFacing": -1,
+      "width": 159.67845249176025,
+      "height": 259.9999933242798,
+      "maxWidth": 250,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            0.41800642013549805,
+            0,
+            0,
+            0.41800642013549805,
+            551.3826389312744,
+            304.65595531463623
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            0.41800642013549805,
+            0,
+            0,
+            0.41800642013549805,
+            551.3826389312744,
+            304.65595531463623
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            0.41800642013549805,
+            0,
+            0,
+            0.41800642013549805,
+            551.3826389312744,
+            304.65595531463623
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            -0.41800642013549805,
+            0,
+            0,
+            0.41800642013549805,
+            728.6173610687256,
+            304.65595531463623
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            -0.41800642013549805,
+            0,
+            0,
+            0.41800642013549805,
+            728.6173610687256,
+            304.65595531463623
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            -0.41800642013549805,
+            0,
+            0,
+            0.41800642013549805,
+            728.6173610687256,
+            304.65595531463623
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-carpomni",
+      "nativeFacing": -1,
+      "width": 140.00000198185444,
+      "height": 142.08955425024033,
+      "maxWidth": 140,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            0.23217247426509857,
+            0,
+            0,
+            0.23217247426509857,
+            567.9104467406869,
+            421.0348237901926
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            0.23217247426509857,
+            0,
+            0,
+            0.23217247426509857,
+            567.9104467406869,
+            421.0348237901926
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            0.23217247426509857,
+            0,
+            0,
+            0.23217247426509857,
+            567.9104467406869,
+            421.0348237901926
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            -0.23217247426509857,
+            0,
+            0,
+            0.23217247426509857,
+            712.0895532593131,
+            421.0348237901926
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            -0.23217247426509857,
+            0,
+            0,
+            0.23217247426509857,
+            712.0895532593131,
+            421.0348237901926
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            -0.23217247426509857,
+            0,
+            0,
+            0.23217247426509857,
+            712.0895532593131,
+            421.0348237901926
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-balloongangle",
+      "nativeFacing": -1,
+      "width": 100.00000104308128,
+      "height": 145.31645721197128,
+      "maxWidth": 100,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            0.2531645596027374,
+            0,
+            0,
+            0.2531645596027374,
+            585.1898728460073,
+            413.31645408272743
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            0.2531645596027374,
+            0,
+            0,
+            0.2531645596027374,
+            585.1898728460073,
+            413.31645408272743
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            0.2531645596027374,
+            0,
+            0,
+            0.2531645596027374,
+            585.1898728460073,
+            413.31645408272743
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            -0.2531645596027374,
+            0,
+            0,
+            0.2531645596027374,
+            694.8101271539927,
+            413.31645408272743
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            -0.2531645596027374,
+            0,
+            0,
+            0.2531645596027374,
+            694.8101271539927,
+            413.31645408272743
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            -0.2531645596027374,
+            0,
+            0,
+            0.2531645596027374,
+            694.8101271539927,
+            413.31645408272743
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-bazooble",
+      "nativeFacing": -1,
+      "width": 188.00640487670898,
+      "height": 216.0000056028366,
+      "maxWidth": 290,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            0.3456000089645386,
+            0,
+            0,
+            0.3456000089645386,
+            538.7391973733902,
+            349.92639434337616
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            0.3456000089645386,
+            0,
+            0,
+            0.3456000089645386,
+            538.7391973733902,
+            349.92639434337616
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            0.3456000089645386,
+            0,
+            0,
+            0.3456000089645386,
+            538.7391973733902,
+            349.92639434337616
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            -0.3456000089645386,
+            0,
+            0,
+            0.3456000089645386,
+            741.2608026266098,
+            349.92639434337616
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            -0.3456000089645386,
+            0,
+            0,
+            0.3456000089645386,
+            741.2608026266098,
+            349.92639434337616
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            -0.3456000089645386,
+            0,
+            0,
+            0.3456000089645386,
+            741.2608026266098,
+            349.92639434337616
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-horsewhispererragatha",
+      "nativeFacing": -1,
+      "width": 185.03602993488312,
+      "height": 234.99999225139618,
+      "maxWidth": 290,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            0.4234234094619751,
+            0,
+            0,
+            0.4234234094619751,
+            507.2567611336708,
+            327.07208001613617
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            0.4234234094619751,
+            0,
+            0,
+            0.4234234094619751,
+            507.2567611336708,
+            327.07208001613617
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            0.4234234094619751,
+            0,
+            0,
+            0.4234234094619751,
+            507.2567611336708,
+            327.07208001613617
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            -0.4234234094619751,
+            0,
+            0,
+            0.4234234094619751,
+            772.7432388663292,
+            327.07208001613617
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            -0.4234234094619751,
+            0,
+            0,
+            0.4234234094619751,
+            772.7432388663292,
+            327.07208001613617
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            -0.4234234094619751,
+            0,
+            0,
+            0.4234234094619751,
+            772.7432388663292,
+            327.07208001613617
+          ],
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "sideshowtrain",
+      "fullScene": true,
+      "playable": true
+    },
+    {
+      "id": "sideshowroof",
+      "fullScene": true,
+      "playable": true
+    }
+  ],
+  "pass": true,
+  "browserVersion": "158.0.8127.0",
+  "artRequests": [
+    "/assets/encore/base-costumes/sideshow-balloongangle/selection.png",
+    "/assets/encore/base-costumes/sideshow-balloongangle/stance.png",
+    "/assets/encore/base-costumes/sideshow-bazooble/selection.png",
+    "/assets/encore/base-costumes/sideshow-bazooble/stance.png",
+    "/assets/encore/base-costumes/sideshow-carpomni/selection.png",
+    "/assets/encore/base-costumes/sideshow-carpomni/stance.png",
+    "/assets/encore/base-costumes/sideshow-horsewhispererragatha/selection.png",
+    "/assets/encore/base-costumes/sideshow-horsewhispererragatha/stance.png",
+    "/assets/encore/base-costumes/sideshow-magicaljax/selection.png",
+    "/assets/encore/base-costumes/sideshow-magicaljax/stance.png"
+  ],
+  "completedAt": "2026-12-14T10:18:08.785Z"
+}

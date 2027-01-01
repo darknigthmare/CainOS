@@ -3,6 +3,9 @@
  * These textures describe the game's spaces; they are not canonical sound cues.
  * Each cycle is finite and uses at most four voices. There is no engine RNG.
  */
+import { SIDESHOW_STAGES } from './sideshow-stages-20261214.mjs';
+import { CONTINUATION_20261214_STAGES } from './continuation-stages-20261214-b.mjs';
+import { CONTINUATION_20261214_C_STAGES } from './continuation-stages-20261214-c.mjs';
 const freeze = value => {
   if (value && typeof value === 'object') {
     Object.values(value).forEach(freeze);
@@ -20,6 +23,39 @@ const ambience = (id, title, description, periodSeconds, layers) => ({
   id, title, description, periodSeconds, layers,
   provenance: 'Ambiance procédurale originale Encore ; aucun enregistrement de la série.',
 });
+const sideshowAmbiences = {
+  sideshowtrain: ambience('sideshowtrain', 'Boiseries en mouvement', 'Un roulement sourd et deux petits chocs de rail dans le wagon ; création sonore Encore.', 6.6, [
+    air(195, 175, 2.4, 0, 'lowpass', .016), tone(135, 75, .10, 2.7, 'triangle', .009),
+    tone(158, 89, .10, 3.02, 'triangle', .007), air(320, 260, 1.6, 4.2, 'lowpass', .011),
+  ]),
+  sideshowroof: ambience('sideshowroof', 'Vent sur les wagons', 'Deux passages de vent et une vibration métallique espacée au-dessus du convoi ; création sonore Encore.', 8.6, [
+    air(780, 1650, 2.2, 0, 'bandpass', .017, .5), tone(185, 97, .24, 2.8, 'triangle', .009),
+    air(1700, 920, 2.1, 4.5, 'bandpass', .014, .5),
+  ]),
+};
+const continuationAmbiences = {
+  pomniroom: ambience('pomniroom', 'Chambre silencieuse', 'Un souffle feutré et un léger craquement du bois ; création sonore Encore.', 10.7, [
+    air(310, 260, 2.0, 0, 'lowpass', .009), tone(157, 111, .24, 4.7, 'triangle', .006),
+  ]),
+  therapyroom: ambience('therapyroom', 'Entre deux questions', 'Un souffle doux sous les pauses de la mélodie ; création sonore Encore.', 11.6, [
+    air(420, 350, 2.7, 0, 'lowpass', .008), tone(196, 194, 1.1, 5.2, 'sine', .005),
+  ]),
+  caoffice: ambience('caoffice', 'Ventilateurs des terminaux', 'Ronflement électrique faible et ventilation des postes ; création sonore Encore.', 9.9, [
+    tone(120, 121, 2.0, 0, 'sine', .008), air(510, 420, 2.6, 2.4, 'lowpass', .011), tone(182, 180, .8, 6.7, 'sine', .005),
+  ]),
+};
+const continuationCAmbiences = {
+  pillowfort: ambience('pillowfort', 'Un refuge de tissu', 'Souffle amorti par les coussins et faible ronflement synthétique du terminal ; création sonore Encore.', 11.9, [
+    air(240, 190, 2.8, 0, 'lowpass', .007), tone(120, 122, 1.8, 5.3, 'sine', .005),
+  ]),
+  presidentoffice: ambience('presidentoffice', 'Parquet et rideaux', 'Air feutré et léger craquement du bois ; création sonore Encore, sans voix ni enregistrement de l’épisode.', 10.9, [
+    air(350, 290, 2.4, 0, 'lowpass', .008), tone(168, 93, .26, 4.9, 'triangle', .006),
+  ]),
+  traincanyon: ambience('traincanyon', 'Brise sous la charpente', 'Deux passages de vent sec et une résonance métallique lointaine ; création sonore Encore.', 9.6, [
+    air(780, 1350, 2.0, 0, 'bandpass', .014, .5), tone(143, 101, .32, 3.2, 'triangle', .006),
+    air(1210, 690, 1.8, 5.9, 'bandpass', .011, .5),
+  ]),
+};
 export const AUDIO_AMBIENCES = freeze({
   bigtop: ambience('bigtop', 'Toile et charpente', 'Un souffle sous la toile et un léger grincement de charpente.', 7.4, [
     air(340, 570, 1.9, 0, 'lowpass', .020), tone(116, 83, .38, 2.2, 'triangle', .014), air(720, 390, 1.3, 4.5, 'bandpass', .016, .6),
@@ -102,5 +138,8 @@ export const AUDIO_AMBIENCES = freeze({
   abstractionthreshold: ambience('abstractionthreshold', 'Résonance de la faille', 'Deux oscillations graves espacées et un souffle faible ; création sonore originale Encore.', 11.9, [
     tone(64, 62, 2.6, 0, 'sine', .009), air(310, 190, 2.0, 4.3, 'lowpass', .009), tone(96, 94, 1.7, 8.0, 'triangle', .005),
   ]),
+  ...Object.fromEntries(SIDESHOW_STAGES.map(({ id }) => [id, sideshowAmbiences[id]])),
+  ...Object.fromEntries(CONTINUATION_20261214_STAGES.map(({ id }) => [id, continuationAmbiences[id]])),
+  ...Object.fromEntries(CONTINUATION_20261214_C_STAGES.map(({ id }) => [id, continuationCAmbiences[id]])),
 });
 export const AMBIENCE_STAGE_IDS = Object.freeze(Object.keys(AUDIO_AMBIENCES));

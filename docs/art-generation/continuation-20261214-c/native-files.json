@@ -1,0 +1,289 @@
+{
+  "schema": "encore-native-files/1",
+  "asOf": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "policy": "Native files copied byte-for-byte; no resize, crop, recolor or alpha postprocessing. Alpha>=12 and alpha>=128 bounds measured read-only for rendering.",
+  "files": [
+    {
+      "promptId": "coach-selection-c",
+      "id": "series-20261214-coachdictatorer",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-6df390ec-8eb3-4852-950e-f1a6a4127357.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+      "sha256": "a14e3838ec5de82372e08a12a7a486884102451638dda98cff10df5ddaad6b2b",
+      "bytes": 1467625,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        211,
+        51,
+        838,
+        1506
+      ],
+      "alpha128Bounds": [
+        212,
+        52,
+        837,
+        1505
+      ],
+      "alphaZeroPixels": 1046634,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "coach-stance-c",
+      "id": "series-20261214-coachdictatorer",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-299335af-68ad-4558-b4c1-47d03d7fe83b.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png",
+      "sha256": "a1d0b12fc69e0531e00f5ae7a4c9e1b4d6670bab9b4cd8eefda72df2cd147e15",
+      "bytes": 1417317,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        226,
+        39,
+        904,
+        1483
+      ],
+      "alpha128Bounds": [
+        226,
+        40,
+        904,
+        1482
+      ],
+      "alphaZeroPixels": 1054740,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "evilorbsman-selection-c",
+      "id": "series-20261214-evilorbsman",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-af0623f3-f883-44c8-a8e4-7945161bc3fa.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+      "sha256": "f790d0263cb6624c9f0f9194a068dbd3eb630de61258ba64e418ef78c23b4da7",
+      "bytes": 1018812,
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        121,
+        28,
+        1190,
+        1169
+      ],
+      "alpha128Bounds": [
+        122,
+        28,
+        1189,
+        1168
+      ],
+      "alphaZeroPixels": 933626,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "evilorbsman-stance-c",
+      "id": "series-20261214-evilorbsman",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-99adf10b-da4d-4a78-8833-14bf641c36d8.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png",
+      "sha256": "a2dfde3143728e2dadc8989c1ab8e1a1cfbab0771718fc275694f4566a18c3fd",
+      "bytes": 1036735,
+      "dimensions": [
+        1206,
+        1305
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        158,
+        35,
+        1044,
+        1267
+      ],
+      "alpha128Bounds": [
+        159,
+        36,
+        1043,
+        1266
+      ],
+      "alphaZeroPixels": 893673,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "gangle-selection-clean-c",
+      "id": "sideshow-ganglebroom",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-973ebe46-407f-4d48-be8a-784be7207320.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-ganglebroom/selection.png",
+      "sha256": "4aea0b6c058e2396ebb3b65a2ecc23c06cc172c7e0c78db9c1e052259e892f8f",
+      "bytes": 1388597,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        260,
+        105,
+        859,
+        1480
+      ],
+      "alpha128Bounds": [
+        260,
+        106,
+        858,
+        1479
+      ],
+      "alphaZeroPixels": 1263979,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "gangle-stance-c",
+      "id": "sideshow-ganglebroom",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-ea946c49-55e0-4036-8cd6-f3bc1f739ab0.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-ganglebroom/stance.png",
+      "sha256": "c0b89bb9fdf9f6a1d3979a77b83bce69c2eb649504e6a255a5282d2ac6f32e88",
+      "bytes": 1497910,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        78,
+        164,
+        989,
+        1424
+      ],
+      "alpha128Bounds": [
+        79,
+        165,
+        988,
+        1424
+      ],
+      "alphaZeroPixels": 1233600,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "presidentoffice-clean-c",
+      "id": "presidentoffice",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-f509ed3a-a3e6-4e90-a93d-262f022487c5.png",
+      "projectPath": "assets/encore/stages/presidentoffice/scene-20261214-c.png",
+      "sha256": "6fe50fed7b889ce2cbcfdcc36e92eb9c338b0bd526e6aea5eea47726b7237f3a",
+      "bytes": 1902197,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1671,
+        941
+      ],
+      "alpha128Bounds": [
+        0,
+        0,
+        1671,
+        941
+      ],
+      "alphaZeroPixels": 0,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "pillowfort-scene-c",
+      "id": "pillowfort",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-01bfb48b-9f8a-4870-b274-af7683535962.png",
+      "projectPath": "assets/encore/stages/pillowfort/scene-20261214-c.png",
+      "sha256": "6de6885302f507bd0e3b87888db69696a2628490c68e18e5cb0e6b5f581baae3",
+      "bytes": 2150422,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alphaZeroPixels": 0,
+      "nativeCopyExact": true
+    },
+    {
+      "promptId": "traincanyon-scene-c",
+      "id": "traincanyon",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-292a0b60-9ab4-44e0-a816-b92a2c12f8eb.png",
+      "projectPath": "assets/encore/stages/traincanyon/scene-20261214-c.png",
+      "sha256": "b2dc4859214d5044a41e2843ea582d2c7dcb612a890ec3d915b68a9da9e27e06",
+      "bytes": 2065394,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alphaZeroPixels": 0,
+      "nativeCopyExact": true
+    }
+  ],
+  "fileCount": 9,
+  "totalBytes": 13945009
+}

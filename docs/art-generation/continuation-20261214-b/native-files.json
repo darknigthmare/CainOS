@@ -1,0 +1,341 @@
+{
+  "schema": "encore-native-files/1",
+  "asOf": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "policy": "Native files copied byte-for-byte; no resize, crop, recolor, synthetic frame extraction or alpha postprocessing. Alpha>=12 bounds measured for rendering only.",
+  "files": [
+    {
+      "promptId": "eviljax-selection-clean",
+      "id": "sideshow-eviljax",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-e6e73c0b-90da-4ecb-b49c-d1ef28672c64.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-eviljax/selection.png",
+      "sha256": "0bebc566def4fc39ad525e7256102e39b422915e5ea28dd348326641436bf09e",
+      "bytes": 1420669,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        222,
+        37,
+        726,
+        1515
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        223,
+        38,
+        725,
+        1515
+      ]
+    },
+    {
+      "promptId": "eviljax-stance",
+      "id": "sideshow-eviljax",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-71dc837c-dd19-4aef-b80c-490e2a3cf7d6.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-eviljax/stance.png",
+      "sha256": "6d748c013ea281a7d2385945884ccc647501e79dd1d8e6018884934f0fd80569",
+      "bytes": 1478540,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        78,
+        63,
+        930,
+        1462
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        79,
+        63,
+        929,
+        1461
+      ]
+    },
+    {
+      "promptId": "evilragatha-selection",
+      "id": "sideshow-evilragatha",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-f50d78f5-ccb6-426b-939d-4317a3303678.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+      "sha256": "71fc277f6d54c892a5e2383a04c1f88d2582f59a5cc33aab4fbfac80a15f1a99",
+      "bytes": 1325260,
+      "dimensions": [
+        1095,
+        1437
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        191,
+        31,
+        897,
+        1406
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        192,
+        32,
+        896,
+        1405
+      ]
+    },
+    {
+      "promptId": "evilragatha-stance",
+      "id": "sideshow-evilragatha",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-546387ae-33e6-47ef-8c1f-c8e2449de9df.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+      "sha256": "78347f94abba7291f919ea32bc2f5b5d978a880fc869476afcebe86c0ba1071d",
+      "bytes": 1504590,
+      "dimensions": [
+        1094,
+        1437
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        141,
+        33,
+        962,
+        1404
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        142,
+        33,
+        961,
+        1404
+      ]
+    },
+    {
+      "promptId": "kinger-selection",
+      "id": "sideshow-kingerhammerrope",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-735c0046-cc9c-4c0f-a12e-e2b6dd051972.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+      "sha256": "cff5d9756912b5f31e450e4de13645a11664c521a9dbfc9861307a8ff126f7e0",
+      "bytes": 1220039,
+      "dimensions": [
+        1039,
+        1514
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        73,
+        43,
+        945,
+        1479
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        74,
+        44,
+        944,
+        1478
+      ]
+    },
+    {
+      "promptId": "kinger-stance",
+      "id": "sideshow-kingerhammerrope",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-4191551f-52dd-4c0b-af80-b3c4d6522a7a.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png",
+      "sha256": "2b098a6618a014f9854c7e91261439ab1e3b6d97a5fd2f746c5e98f77706a4a9",
+      "bytes": 1162766,
+      "dimensions": [
+        1039,
+        1514
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        60,
+        77,
+        1008,
+        1466
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        61,
+        78,
+        1008,
+        1465
+      ]
+    },
+    {
+      "promptId": "pomniroom-scene",
+      "id": "pomniroom",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-5b18ab62-a815-47f2-b4a5-bdcae8ef3b71.png",
+      "projectPath": "assets/encore/stages/pomniroom/scene-20261214-b.png",
+      "sha256": "8376e4410818957a170c304e82df314983d17999f21a43517cd7c78b3c97c404",
+      "bytes": 1937029,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "promptId": "therapyroom-scene",
+      "id": "therapyroom",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-dd2230e1-4754-40d9-9173-8543fb7e2234.png",
+      "projectPath": "assets/encore/stages/therapyroom/scene-20261214-b.png",
+      "sha256": "62240427b3d65e2f491dbc3aeeb1e0dfaf385df9af07541fb637e89541d936f8",
+      "bytes": 1615890,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "promptId": "caoffice-scene",
+      "id": "caoffice",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-c723ea98-d3e0-4a6f-8dd5-b81eb6a1403d.png",
+      "projectPath": "assets/encore/stages/caoffice/scene-20261214-b.png",
+      "sha256": "a356593752fc070a9709e6001a16842b1492c9aa0a4a551e7a8f38860e24e4a8",
+      "bytes": 2227493,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "promptId": "evilragatharifle-selection-corrected",
+      "id": "sideshow-evilragatharifle",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-f0de56b8-0951-4a38-a889-27ed84712c04.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+      "sha256": "e62569d8ee9c04470f5bae7d3ee90e383489aef4b1f3e3a09ab9d60d4810afee",
+      "bytes": 1798892,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        127,
+        6,
+        1495,
+        1018
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        128,
+        7,
+        1494,
+        1017
+      ]
+    },
+    {
+      "promptId": "evilragatharifle-stance-clean",
+      "id": "sideshow-evilragatharifle",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-7961a2e7-fffa-45ab-907c-ed940f231215.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+      "sha256": "ee866056d5435592cf124e3b2fac07e156fa50504103e1e59f23ff014a72bc4e",
+      "bytes": 1834747,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        125,
+        0,
+        1432,
+        1016
+      ],
+      "nativeCopyExact": true,
+      "alpha128Bounds": [
+        126,
+        5,
+        1431,
+        1015
+      ],
+      "alphaNote": "Low-opacity fringe reaches top edge (maximum alpha 21 on row 0); opaque body including bow remains inset at y5. Cleaned under-hem haze reviewed on dark and cream composites."
+    }
+  ],
+  "fileCount": 11,
+  "totalBytes": 17525915
+}

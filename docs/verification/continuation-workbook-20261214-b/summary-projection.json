@@ -1,0 +1,4299 @@
+{
+  "sourceWorkbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+  "scope": "Native cached values and effective styles projected into small Artifact Tool sheets for rendering; this is not a full-workbook reimport.",
+  "summary": {
+    "name": "Synthèse",
+    "widths": {
+      "1": 37,
+      "2": 18,
+      "3": 18,
+      "4": 18,
+      "5": 18,
+      "6": 18,
+      "7": 3,
+      "8": 55
+    },
+    "heights": {
+      "1": 26,
+      "2": 33,
+      "3": 26,
+      "4": 26,
+      "5": 26,
+      "6": 31,
+      "7": 26,
+      "8": 26,
+      "9": 26,
+      "10": 26,
+      "11": 26,
+      "12": 26,
+      "13": 26,
+      "14": 31,
+      "15": 26,
+      "16": 26,
+      "17": 26,
+      "18": 26,
+      "19": 26,
+      "20": 26,
+      "21": 31,
+      "22": 26,
+      "23": 26,
+      "24": 26,
+      "25": 26,
+      "26": 26,
+      "27": 26,
+      "28": 26,
+      "29": 26,
+      "30": 26,
+      "31": 26,
+      "32": 26,
+      "33": 26,
+      "34": 54
+    },
+    "gridLines": false,
+    "freeze": {
+      "rows": 0,
+      "columns": 0
+    },
+    "tabColor": "#5B3D86",
+    "tables": [],
+    "validations": [],
+    "rules": [
+      {
+        "range": "C7:D11",
+        "text": "Implémenté",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 1
+      },
+      {
+        "range": "C7:D11",
+        "text": "Partiel",
+        "format": {
+          "font": {
+            "color": "#79501D"
+          },
+          "fill": "#FCEED8"
+        },
+        "priority": 2
+      },
+      {
+        "range": "C7:D11",
+        "text": "Prévu",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 3
+      },
+      {
+        "range": "C7:D11",
+        "text": "À vérifier",
+        "format": {
+          "font": {
+            "color": "#805B00"
+          },
+          "fill": "#FFF1C9"
+        },
+        "priority": 4
+      },
+      {
+        "range": "C7:D11",
+        "text": "Réussi",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 5
+      },
+      {
+        "range": "C7:D11",
+        "text": "Échec",
+        "format": {
+          "font": {
+            "color": "#A12A2A"
+          },
+          "fill": "#FBE0E0"
+        },
+        "priority": 6
+      },
+      {
+        "range": "C7:D11",
+        "text": "Non exécuté",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 7
+      },
+      {
+        "range": "C7:D11",
+        "text": "Implémenté",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 8
+      },
+      {
+        "range": "C7:D11",
+        "text": "Partiel",
+        "format": {
+          "font": {
+            "color": "#79501D"
+          },
+          "fill": "#FCEED8"
+        },
+        "priority": 9
+      },
+      {
+        "range": "C7:D11",
+        "text": "Prévu",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 10
+      },
+      {
+        "range": "C7:D11",
+        "text": "À vérifier",
+        "format": {
+          "font": {
+            "color": "#805B00"
+          },
+          "fill": "#FFF1C9"
+        },
+        "priority": 11
+      },
+      {
+        "range": "C7:D11",
+        "text": "Réussi",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 12
+      },
+      {
+        "range": "C7:D11",
+        "text": "Échec",
+        "format": {
+          "font": {
+            "color": "#A12A2A"
+          },
+          "fill": "#FBE0E0"
+        },
+        "priority": 13
+      },
+      {
+        "range": "C7:D11",
+        "text": "Non exécuté",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 14
+      },
+      {
+        "range": "C7:D11",
+        "text": "Implémenté",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 15
+      },
+      {
+        "range": "C7:D11",
+        "text": "Partiel",
+        "format": {
+          "font": {
+            "color": "#79501D"
+          },
+          "fill": "#FCEED8"
+        },
+        "priority": 16
+      },
+      {
+        "range": "C7:D11",
+        "text": "Prévu",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 17
+      },
+      {
+        "range": "C7:D11",
+        "text": "À vérifier",
+        "format": {
+          "font": {
+            "color": "#805B00"
+          },
+          "fill": "#FFF1C9"
+        },
+        "priority": 18
+      },
+      {
+        "range": "C7:D11",
+        "text": "Réussi",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 19
+      },
+      {
+        "range": "C7:D11",
+        "text": "Échec",
+        "format": {
+          "font": {
+            "color": "#A12A2A"
+          },
+          "fill": "#FBE0E0"
+        },
+        "priority": 20
+      },
+      {
+        "range": "C7:D11",
+        "text": "Non exécuté",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 21
+      },
+      {
+        "range": "C7:D11",
+        "text": "Implémenté",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 22
+      },
+      {
+        "range": "C7:D11",
+        "text": "Partiel",
+        "format": {
+          "font": {
+            "color": "#79501D"
+          },
+          "fill": "#FCEED8"
+        },
+        "priority": 23
+      },
+      {
+        "range": "C7:D11",
+        "text": "Prévu",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 24
+      },
+      {
+        "range": "C7:D11",
+        "text": "À vérifier",
+        "format": {
+          "font": {
+            "color": "#805B00"
+          },
+          "fill": "#FFF1C9"
+        },
+        "priority": 25
+      },
+      {
+        "range": "C7:D11",
+        "text": "Réussi",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 26
+      },
+      {
+        "range": "C7:D11",
+        "text": "Échec",
+        "format": {
+          "font": {
+            "color": "#A12A2A"
+          },
+          "fill": "#FBE0E0"
+        },
+        "priority": 27
+      },
+      {
+        "range": "C7:D11",
+        "text": "Non exécuté",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 28
+      },
+      {
+        "range": "C7:D11",
+        "text": "Implémenté",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 29
+      },
+      {
+        "range": "C7:D11",
+        "text": "Partiel",
+        "format": {
+          "font": {
+            "color": "#79501D"
+          },
+          "fill": "#FCEED8"
+        },
+        "priority": 30
+      },
+      {
+        "range": "C7:D11",
+        "text": "Prévu",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 31
+      },
+      {
+        "range": "C7:D11",
+        "text": "À vérifier",
+        "format": {
+          "font": {
+            "color": "#805B00"
+          },
+          "fill": "#FFF1C9"
+        },
+        "priority": 32
+      },
+      {
+        "range": "C7:D11",
+        "text": "Réussi",
+        "format": {
+          "font": {
+            "color": "#23513D"
+          },
+          "fill": "#E4F1E9"
+        },
+        "priority": 33
+      },
+      {
+        "range": "C7:D11",
+        "text": "Échec",
+        "format": {
+          "font": {
+            "color": "#A12A2A"
+          },
+          "fill": "#FBE0E0"
+        },
+        "priority": 34
+      },
+      {
+        "range": "C7:D11",
+        "text": "Non exécuté",
+        "format": {
+          "font": {
+            "color": "#56496D"
+          },
+          "fill": "#EAE7F1"
+        },
+        "priority": 35
+      }
+    ],
+    "cells": [
+      [
+        1,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        1,
+        8,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        1,
+        "string",
+        "Digital Circus — Encore",
+        null,
+        4
+      ],
+      [
+        2,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        2,
+        8,
+        "string",
+        "Version 0.7.0 · continuation B · 14 décembre 2026",
+        null,
+        2
+      ],
+      [
+        3,
+        1,
+        "string",
+        "Suivi du combat intégré à CainOS et du standalone · 9 modes jouables",
+        null,
+        6
+      ],
+      [
+        3,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        3,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        3,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        3,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        3,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        3,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        3,
+        8,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        4,
+        1,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        2,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        3,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        4,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        5,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        6,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        7,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        4,
+        8,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        5,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        5,
+        8,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        6,
+        1,
+        "string",
+        "Contenu livré",
+        null,
+        10
+      ],
+      [
+        6,
+        2,
+        "string",
+        "Nombre",
+        null,
+        10
+      ],
+      [
+        6,
+        3,
+        "string",
+        "Art final",
+        null,
+        10
+      ],
+      [
+        6,
+        4,
+        "string",
+        "Équilibrage",
+        null,
+        10
+      ],
+      [
+        6,
+        5,
+        "string",
+        "Source",
+        null,
+        10
+      ],
+      [
+        6,
+        6,
+        "string",
+        "",
+        null,
+        10
+      ],
+      [
+        6,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        6,
+        8,
+        "string",
+        "Priorités de finition",
+        null,
+        12
+      ],
+      [
+        7,
+        1,
+        "string",
+        "Combattants jouables",
+        null,
+        2
+      ],
+      [
+        7,
+        2,
+        "number",
+        64,
+        "=COUNTA('Combattants'!A6:A69)",
+        14
+      ],
+      [
+        7,
+        3,
+        "string",
+        "Partiel",
+        null,
+        2
+      ],
+      [
+        7,
+        4,
+        "string",
+        "À vérifier",
+        null,
+        2
+      ],
+      [
+        7,
+        5,
+        "string",
+        "Combattants",
+        null,
+        2
+      ],
+      [
+        7,
+        6,
+        "string",
+        "",
+        null,
+        2
+      ],
+      [
+        7,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        7,
+        8,
+        "string",
+        "Sélection statique intégrée · gestes à produire",
+        null,
+        2
+      ],
+      [
+        8,
+        1,
+        "string",
+        "Techniques définies",
+        null,
+        2
+      ],
+      [
+        8,
+        2,
+        "number",
+        640,
+        "=COUNTA('Techniques'!A6:A645)",
+        14
+      ],
+      [
+        8,
+        3,
+        "string",
+        "Partiel",
+        null,
+        2
+      ],
+      [
+        8,
+        4,
+        "string",
+        "À vérifier",
+        null,
+        2
+      ],
+      [
+        8,
+        5,
+        "string",
+        "Techniques",
+        null,
+        2
+      ],
+      [
+        8,
+        6,
+        "string",
+        "",
+        null,
+        2
+      ],
+      [
+        8,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        8,
+        8,
+        "string",
+        "254 fiches de conception associées",
+        null,
+        2
+      ],
+      [
+        9,
+        1,
+        "string",
+        "Arènes communes",
+        null,
+        2
+      ],
+      [
+        9,
+        2,
+        "number",
+        32,
+        "=COUNTA('Arènes'!A6:A37)",
+        14
+      ],
+      [
+        9,
+        3,
+        "string",
+        "Partiel",
+        null,
+        2
+      ],
+      [
+        9,
+        4,
+        "string",
+        "À vérifier",
+        null,
+        2
+      ],
+      [
+        9,
+        5,
+        "string",
+        "Arènes",
+        null,
+        2
+      ],
+      [
+        9,
+        6,
+        "string",
+        "",
+        null,
+        2
+      ],
+      [
+        9,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        9,
+        8,
+        "string",
+        "32 arènes : 23 partagées et 9 crossovers",
+        null,
+        2
+      ],
+      [
+        10,
+        1,
+        "string",
+        "Apparences inventoriées",
+        null,
+        2
+      ],
+      [
+        10,
+        2,
+        "number",
+        184,
+        "=COUNTA('Atlas'!A6:A189)",
+        14
+      ],
+      [
+        10,
+        3,
+        "string",
+        "Existant",
+        null,
+        2
+      ],
+      [
+        10,
+        4,
+        "string",
+        "n.a.",
+        null,
+        2
+      ],
+      [
+        10,
+        5,
+        "string",
+        "Atlas",
+        null,
+        2
+      ],
+      [
+        10,
+        6,
+        "string",
+        "",
+        null,
+        2
+      ],
+      [
+        10,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        10,
+        8,
+        "string",
+        "Essais tactiles et manettes réels",
+        null,
+        2
+      ],
+      [
+        11,
+        1,
+        "string",
+        "Costumes équipables",
+        null,
+        17
+      ],
+      [
+        11,
+        2,
+        "number",
+        580,
+        "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Costume crossover\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")",
+        18
+      ],
+      [
+        11,
+        3,
+        "string",
+        "Existant",
+        null,
+        17
+      ],
+      [
+        11,
+        4,
+        "string",
+        "n.a.",
+        null,
+        17
+      ],
+      [
+        11,
+        5,
+        "string",
+        "Atlas et Production",
+        null,
+        17
+      ],
+      [
+        11,
+        6,
+        "string",
+        "",
+        null,
+        17
+      ],
+      [
+        11,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        11,
+        8,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        12,
+        1,
+        "string",
+        "Arrangements par combattant",
+        null,
+        17
+      ],
+      [
+        12,
+        2,
+        "number",
+        64,
+        "=COUNTIFS('Production'!B6:B4119,\"Arrangement d’arène\")",
+        18
+      ],
+      [
+        12,
+        3,
+        "string",
+        "Décors partagés",
+        null,
+        17
+      ],
+      [
+        12,
+        4,
+        "string",
+        "À vérifier",
+        null,
+        17
+      ],
+      [
+        12,
+        5,
+        "string",
+        "Production",
+        null,
+        17
+      ],
+      [
+        12,
+        6,
+        "blank",
+        null,
+        null,
+        17
+      ],
+      [
+        12,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        12,
+        8,
+        "string",
+        "Preuves disponibles",
+        null,
+        12
+      ],
+      [
+        13,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        13,
+        8,
+        "string",
+        "503 tests Node · 2 builds vérifiés, images liées",
+        null,
+        2
+      ],
+      [
+        14,
+        1,
+        "string",
+        "Suivi par domaine",
+        null,
+        10
+      ],
+      [
+        14,
+        2,
+        "string",
+        "Implémenté",
+        null,
+        10
+      ],
+      [
+        14,
+        3,
+        "string",
+        "Partiel",
+        null,
+        10
+      ],
+      [
+        14,
+        4,
+        "string",
+        "Prévu",
+        null,
+        10
+      ],
+      [
+        14,
+        5,
+        "string",
+        "À vérifier",
+        null,
+        10
+      ],
+      [
+        14,
+        6,
+        "string",
+        "Total",
+        null,
+        10
+      ],
+      [
+        14,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        14,
+        8,
+        "string",
+        "Chromium : 11 contrôles + 5 lancements de builds",
+        null,
+        2
+      ],
+      [
+        15,
+        1,
+        "string",
+        "Fonctionnalités",
+        null,
+        2
+      ],
+      [
+        15,
+        2,
+        "number",
+        86,
+        "=COUNTIFS('Fonctionnalités'!D$6:D$112,B$14)",
+        14
+      ],
+      [
+        15,
+        3,
+        "number",
+        7,
+        "=COUNTIFS('Fonctionnalités'!D$6:D$112,C$14)",
+        14
+      ],
+      [
+        15,
+        4,
+        "number",
+        12,
+        "=COUNTIFS('Fonctionnalités'!D$6:D$112,D$14)",
+        14
+      ],
+      [
+        15,
+        5,
+        "number",
+        2,
+        "=COUNTIFS('Fonctionnalités'!D$6:D$112,E$14)",
+        14
+      ],
+      [
+        15,
+        6,
+        "number",
+        107,
+        "=COUNTA('Fonctionnalités'!A6:A112)",
+        14
+      ],
+      [
+        15,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        15,
+        8,
+        "string",
+        "104 tableaux illustrés · 280 composés",
+        null,
+        2
+      ],
+      [
+        16,
+        1,
+        "string",
+        "Production d’assets",
+        null,
+        2
+      ],
+      [
+        16,
+        2,
+        "number",
+        2878,
+        "=COUNTIFS('Production'!E$6:E$4119,B$14)",
+        14
+      ],
+      [
+        16,
+        3,
+        "number",
+        1013,
+        "=COUNTIFS('Production'!E$6:E$4119,C$14)",
+        14
+      ],
+      [
+        16,
+        4,
+        "number",
+        54,
+        "=COUNTIFS('Production'!E$6:E$4119,D$14)",
+        14
+      ],
+      [
+        16,
+        5,
+        "number",
+        169,
+        "=COUNTIFS('Production'!E$6:E$4119,E$14)",
+        14
+      ],
+      [
+        16,
+        6,
+        "number",
+        4114,
+        "=COUNTA('Production'!A6:A4119)",
+        14
+      ],
+      [
+        16,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        16,
+        8,
+        "string",
+        "8 dessins de personnage · 3 nouveaux lieux",
+        null,
+        2
+      ],
+      [
+        17,
+        1,
+        "string",
+        "Scénarios et parcours",
+        null,
+        2
+      ],
+      [
+        17,
+        2,
+        "number",
+        403,
+        "=COUNTIFS('Scénarios'!H$6:H$413,B$14)",
+        14
+      ],
+      [
+        17,
+        3,
+        "number",
+        0,
+        "=COUNTIFS('Scénarios'!H$6:H$413,C$14)",
+        14
+      ],
+      [
+        17,
+        4,
+        "number",
+        4,
+        "=COUNTIFS('Scénarios'!H$6:H$413,D$14)",
+        14
+      ],
+      [
+        17,
+        5,
+        "number",
+        1,
+        "=COUNTIFS('Scénarios'!H$6:H$413,E$14)",
+        14
+      ],
+      [
+        17,
+        6,
+        "number",
+        408,
+        "=COUNTA('Scénarios'!A6:A413)",
+        14
+      ],
+      [
+        17,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        17,
+        8,
+        "string",
+        "1 tenue de campagne + 3 tenues pour invités existants",
+        null,
+        2
+      ],
+      [
+        18,
+        1,
+        "string",
+        "Intégration des apparences",
+        null,
+        17
+      ],
+      [
+        18,
+        2,
+        "number",
+        116,
+        "=COUNTIFS('Atlas'!E$6:E$189,B$14)",
+        18
+      ],
+      [
+        18,
+        3,
+        "number",
+        68,
+        "=COUNTIFS('Atlas'!E$6:E$189,C$14)",
+        18
+      ],
+      [
+        18,
+        4,
+        "number",
+        0,
+        "=COUNTIFS('Atlas'!E$6:E$189,D$14)",
+        18
+      ],
+      [
+        18,
+        5,
+        "number",
+        0,
+        "=COUNTIFS('Atlas'!E$6:E$189,E$14)",
+        18
+      ],
+      [
+        18,
+        6,
+        "number",
+        184,
+        "=COUNTA('Atlas'!A6:A189)",
+        18
+      ],
+      [
+        18,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        18,
+        8,
+        "string",
+        "Contenu de cette version",
+        null,
+        12
+      ],
+      [
+        19,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        19,
+        8,
+        "string",
+        "64 routes et 384 tableaux",
+        "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4119,\"Tableau d’histoire\")&\" tableaux\"",
+        2
+      ],
+      [
+        20,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        20,
+        8,
+        "string",
+        "256 briefings de rencontre",
+        "=COUNTIFS('Production'!B6:B4119,\"Briefing illustré\")&\" briefings de rencontre\"",
+        2
+      ],
+      [
+        21,
+        1,
+        "string",
+        "Validation",
+        null,
+        10
+      ],
+      [
+        21,
+        2,
+        "string",
+        "Réussi",
+        null,
+        10
+      ],
+      [
+        21,
+        3,
+        "string",
+        "Échec",
+        null,
+        10
+      ],
+      [
+        21,
+        4,
+        "string",
+        "Non exécuté",
+        null,
+        10
+      ],
+      [
+        21,
+        5,
+        "string",
+        "À vérifier",
+        null,
+        10
+      ],
+      [
+        21,
+        6,
+        "string",
+        "Total",
+        null,
+        10
+      ],
+      [
+        21,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        21,
+        8,
+        "string",
+        "32 thèmes musicaux d’arènes",
+        "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\"",
+        2
+      ],
+      [
+        22,
+        1,
+        "string",
+        "Historique et contrôles datés",
+        null,
+        17
+      ],
+      [
+        22,
+        2,
+        "number",
+        2528,
+        "=COUNTIFS('QA'!D6:D2567,B21)",
+        18
+      ],
+      [
+        22,
+        3,
+        "number",
+        1,
+        "=COUNTIFS('QA'!D6:D2567,C21)",
+        18
+      ],
+      [
+        22,
+        4,
+        "number",
+        24,
+        "=COUNTIFS('QA'!D6:D2567,D21)",
+        18
+      ],
+      [
+        22,
+        5,
+        "number",
+        2,
+        "=COUNTIFS('QA'!D6:D2567,E21)",
+        18
+      ],
+      [
+        22,
+        6,
+        "number",
+        2562,
+        "=COUNTA('QA'!A6:A2567)",
+        18
+      ],
+      [
+        22,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        22,
+        8,
+        "string",
+        "26 motifs sonores synthétiques",
+        "=COUNTIFS('Production'!B6:B4119,\"Motif sonore\")&\" motifs sonores synthétiques\"",
+        2
+      ],
+      [
+        23,
+        1,
+        "string",
+        "Contrôles partiels datés",
+        null,
+        2
+      ],
+      [
+        23,
+        2,
+        "number",
+        7,
+        "=COUNTIFS('QA'!D6:D2567,\"Partiel\")",
+        2
+      ],
+      [
+        23,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        23,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        23,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        23,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        23,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        23,
+        8,
+        "string",
+        "320 séquences de présentation",
+        "=COUNTIFS('Production'!B6:B4119,\"Présentation individuelle\")&\" séquences de présentation\"",
+        2
+      ],
+      [
+        24,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        24,
+        8,
+        "string",
+        "14 ambiances visuelles procédurales actives",
+        "=COUNTIFS('Production'!B6:B4119,\"Animation d’arène\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances visuelles procédurales actives\"",
+        2
+      ],
+      [
+        25,
+        1,
+        "string",
+        "Prochaine revue",
+        null,
+        12
+      ],
+      [
+        25,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        25,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        25,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        25,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        25,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        25,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        25,
+        8,
+        "string",
+        "20 costumes historiques redessinés",
+        "=COUNTIFS('Production'!B6:B4119,\"Costume\")&\" costumes historiques redessinés\"",
+        2
+      ],
+      [
+        26,
+        1,
+        "string",
+        "Filtrer Fonctionnalités sur P0 puis sur les statuts incomplets.",
+        null,
+        2
+      ],
+      [
+        26,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        26,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        26,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        26,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        26,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        26,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        26,
+        8,
+        "string",
+        "Fidélité aux références",
+        null,
+        12
+      ],
+      [
+        27,
+        1,
+        "string",
+        "Filtrer Production par personnage et par contrat de dessins.",
+        null,
+        2
+      ],
+      [
+        27,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        27,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        27,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        27,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        27,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        27,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        27,
+        8,
+        "string",
+        "851 fiches, hors tenues crossover",
+        "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")&\" fiches, hors tenues crossover\"",
+        2
+      ],
+      [
+        28,
+        1,
+        "string",
+        "Reporter les essais effectivement exécutés dans QA avec une preuve.",
+        null,
+        2
+      ],
+      [
+        28,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        28,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        28,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        28,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        28,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        28,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        28,
+        8,
+        "string",
+        "Revue technique et canon séparés",
+        null,
+        2
+      ],
+      [
+        29,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        29,
+        8,
+        "string",
+        "64 combattants · 52 variantes d’archive",
+        null,
+        2
+      ],
+      [
+        30,
+        1,
+        "string",
+        "Les nombres décrivent le contenu du jeu, pas une certification de finition commerciale.",
+        null,
+        6
+      ],
+      [
+        30,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        30,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        30,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        30,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        30,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        30,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        30,
+        8,
+        "string",
+        "96 familles campagne + 4 invités · bases statiques",
+        null,
+        2
+      ],
+      [
+        31,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        31,
+        8,
+        "string",
+        "192 présentations de KO",
+        "=COUNTIFS('Production'!B6:B4119,\"Finition visuelle\")&\" présentations de KO\"",
+        2
+      ],
+      [
+        32,
+        1,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        2,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        32,
+        8,
+        "string",
+        "32 ambiances sonores originales",
+        "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Ambiance sonore\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances sonores originales\"",
+        2
+      ],
+      [
+        33,
+        1,
+        "string",
+        "Extension PNJ — 17 novembre 2026",
+        null,
+        2
+      ],
+      [
+        33,
+        2,
+        "string",
+        "40 PNJ promus",
+        null,
+        2
+      ],
+      [
+        33,
+        3,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        33,
+        4,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        33,
+        5,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        33,
+        6,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        33,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        33,
+        8,
+        "string",
+        "64 combattants · 640 techniques · 192 finales",
+        null,
+        2
+      ],
+      [
+        34,
+        1,
+        "string",
+        "Chaque PNJ : dix techniques, trois finales et quatre rencontres. Kits et textes dérivés d’un modèle de rôle. Animations dédiées et comparaison canonique à poursuivre.",
+        null,
+        16
+      ],
+      [
+        34,
+        2,
+        "blank",
+        null,
+        null,
+        16
+      ],
+      [
+        34,
+        3,
+        "blank",
+        null,
+        null,
+        16
+      ],
+      [
+        34,
+        4,
+        "blank",
+        null,
+        null,
+        16
+      ],
+      [
+        34,
+        5,
+        "blank",
+        null,
+        null,
+        16
+      ],
+      [
+        34,
+        6,
+        "blank",
+        null,
+        null,
+        16
+      ],
+      [
+        34,
+        7,
+        "blank",
+        null,
+        null,
+        2
+      ],
+      [
+        34,
+        8,
+        "string",
+        "32 arènes : 18 peintures complètes · 64 arrangements",
+        null,
+        2
+      ]
+    ],
+    "margins": {
+      "left": 0.7,
+      "right": 0.7,
+      "top": 0.75,
+      "bottom": 0.75,
+      "header": 0.3,
+      "footer": 0.3
+    }
+  },
+  "qaRows": [
+    [
+      2561,
+      1,
+      "string",
+      "CONT14B-ALIASES",
+      null,
+      97
+    ],
+    [
+      2561,
+      2,
+      "string",
+      "Présentation",
+      null,
+      97
+    ],
+    [
+      2561,
+      3,
+      "string",
+      "Rivaux par défaut et alias d’archives",
+      null,
+      97
+    ],
+    [
+      2561,
+      4,
+      "string",
+      "Réussi",
+      null,
+      97
+    ],
+    [
+      2561,
+      5,
+      "string",
+      "Haute",
+      null,
+      97
+    ],
+    [
+      2561,
+      6,
+      "string",
+      "Sept identifiants historiques et alias utilisent les paires revues d’Evil Jax, Evil Ragatha et Bazooble. Le plafond de largeur reste identique entre dessin par défaut et tenue sélectionnée.",
+      null,
+      97
+    ],
+    [
+      2561,
+      7,
+      "string",
+      "docs/art-generation/continuation-20261214-b/catalogue-check.json",
+      null,
+      97
+    ],
+    [
+      2561,
+      8,
+      "string",
+      "Les contrôles navigateur confirment les trois présentations par défaut, leurs archives, les miroirs et les tailles. Bazooble réutilise la paire précédente.",
+      null,
+      97
+    ],
+    [
+      2561,
+      9,
+      "string",
+      "Propriétaires, techniques, statistiques et corps de simulation conservés.",
+      null,
+      29
+    ],
+    [
+      2562,
+      1,
+      "string",
+      "CONT14B-SOURCES",
+      null,
+      98
+    ],
+    [
+      2562,
+      2,
+      "string",
+      "Provenance",
+      null,
+      98
+    ],
+    [
+      2562,
+      3,
+      "string",
+      "Sept sources officielles et limites des plans",
+      null,
+      98
+    ],
+    [
+      2562,
+      4,
+      "string",
+      "Réussi",
+      null,
+      98
+    ],
+    [
+      2562,
+      5,
+      "string",
+      "Haute",
+      null,
+      98
+    ],
+    [
+      2562,
+      6,
+      "string",
+      "Quatre familles et trois lieux reliés aux sources officielles effectivement consultées : produits GLITCH, photogrammes de l’annonce et six planches d’épisodes.",
+      null,
+      98
+    ],
+    [
+      2562,
+      7,
+      "string",
+      "docs/art-generation/continuation-20261214-b/sources.json",
+      null,
+      98
+    ],
+    [
+      2562,
+      8,
+      "string",
+      "Les vignettes officielles font 320 × 180 pixels par case, toutes les dix secondes. Les produits dérivés ne sont pas des feuilles de mesures du modèle animé.",
+      null,
+      98
+    ],
+    [
+      2562,
+      9,
+      "string",
+      "Publication de The Train One vérifiée ; aucun visionnage intégral de cet épisode dans cette passe, aucun contenu supposé pour les épisodes 2 à 7.",
+      null,
+      29
+    ]
+  ],
+  "styles": [
+    {
+      "font": {
+        "name": "Carlito",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": null
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 16,
+        "bold": true,
+        "italic": false,
+        "color": "#5B3D86"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 16,
+        "bold": true,
+        "italic": false,
+        "color": "#5B3D86"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": true,
+        "color": "#717184"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": true,
+        "color": "#717184"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Carlito",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": null
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#5B3D86"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#5B3D86"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {
+        "bottom": {
+          "style": "thin",
+          "color": "#D5CBDD"
+        }
+      },
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": null,
+      "borders": {
+        "bottom": {
+          "style": "thin",
+          "color": "#D5CBDD"
+        }
+      },
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Carlito",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": null
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Carlito",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": null
+      },
+      "fill": "#FFF1C9",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFF1C9",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFF1C9",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFF1C9",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Carlito",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": null
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {
+        "right": {
+          "style": "thin",
+          "color": "#FFFFFF"
+        }
+      },
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {
+        "left": {
+          "style": "thin",
+          "color": "#FFFFFF"
+        },
+        "right": {
+          "style": "thin",
+          "color": "#FFFFFF"
+        }
+      },
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#44335F",
+      "borders": {
+        "left": {
+          "style": "thin",
+          "color": "#FFFFFF"
+        }
+      },
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "0.00",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": true,
+        "italic": false,
+        "color": "#5B3D86"
+      },
+      "fill": "#F4F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 16,
+        "bold": true,
+        "italic": false,
+        "color": "#302048"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#FFF2CC",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "#,##0",
+      "horizontalAlignment": "right",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 16,
+        "bold": true,
+        "italic": false,
+        "color": "#604399"
+      },
+      "fill": null,
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": false
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "bottom",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": true,
+        "italic": false,
+        "color": "#FFFFFF"
+      },
+      "fill": "#47315E",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "center",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#FFF2CC",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 11,
+        "bold": false,
+        "italic": false,
+        "color": "#17233A"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "top",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#FFFFFF",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    },
+    {
+      "font": {
+        "name": "Arial",
+        "size": 10,
+        "bold": false,
+        "italic": false,
+        "color": "#23243B"
+      },
+      "fill": "#F3F0F8",
+      "borders": {},
+      "numberFormat": "General",
+      "horizontalAlignment": "general",
+      "verticalAlignment": "center",
+      "wrapText": true
+    }
+  ],
+  "correctedAddress": "Synthèse!H14",
+  "before": "Chromium : 11 contrôles + 5 lancements de builds",
+  "after": "Chromium : 11 contrôles art · 5 contrôles builds"
+}

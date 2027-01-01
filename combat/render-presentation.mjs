@@ -1,5 +1,6 @@
 import { ABSTRACTION_IDS } from './abstractions-content.mjs';
-import { FIGHTERS } from './data.mjs';
+import { FIGHTERS, COMBAT_FIGHTERS } from './data.mjs';
+import { GUEST_PROJECTILE_ART } from './guest-projectile-motifs.mjs';
 import { EXPANSION_IDS } from './roster-expansion.mjs';
 
 /** Presentation only: these choices never change the simulation or move data. */
@@ -86,6 +87,7 @@ export function applySpritePalette(data, width, height, paletteSwap) {
 }
 
 const projectileShapes = Object.freeze({
+  ...Object.fromEntries(Object.entries(GUEST_PROJECTILE_ART).map(([id, motif]) => [id, { special: motif }])),
   ...Object.fromEntries(ABSTRACTION_IDS.map(id => [id, { special: 'corruption', super: 'corruption' }])),
   pomni: { special: 'juggle' },
   jax: { special: 'key', super: 'trick-box' },
@@ -115,9 +117,9 @@ const trapShapes = Object.freeze({
 // read from the actual catalog so an editorial rename cannot break the link.
 const projectileMoves = new Map();
 const trapMoves = new Map();
-for (const fighter of FIGHTERS) {
+for (const fighter of COMBAT_FIGHTERS) {
   for (const [slot, move] of Object.entries(fighter.moves)) {
-    if (move.kind === 'projectile' && projectileShapes[fighter.id]?.[slot]) projectileMoves.set(move.name, projectileShapes[fighter.id][slot]);
+    if (move.kind === 'projectile' && projectileShapes[fighter.id]?.[slot]) { if (!projectileMoves.has(move.name) || FIGHTERS.includes(fighter)) projectileMoves.set(move.name, projectileShapes[fighter.id][slot]); }
     if (move.kind === 'trap' && trapShapes[fighter.id]) trapMoves.set(move.name, trapShapes[fighter.id]);
   }
 }

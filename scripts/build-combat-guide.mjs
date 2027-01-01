@@ -386,7 +386,8 @@ ${table(['Document', 'Rôle'], [
   ['[La Répétition impossible](CAMPAGNE_GLOBALE.md)', 'Campagne commune originale : 3 actes, 12 chapitres, 36 scènes fixes écrites, non intégrées.'],
   ['[Arènes, connexions et boss](ARENES_TRANSITIONS_BOSS.md)', 'Quatre axes de stage, 6 liaisons proposées et 4 contrats de boss.'],
   ['[Direction artistique et Derniers Actes](DIRECTION_ARTISTIQUE_ET_DERNIERS_ACTES.md)', 'Anatomie, fidélité, conclusions après verdict, cibles compatibles et production statique.'],
-  ['[Fiches A–J et critères](MODELES_ET_CRITERES.md)', 'Modèles associés au projet et définition de terminé pour chaque étape.']
+  ['[Fiches A–J et critères](MODELES_ET_CRITERES.md)', 'Modèles associés au projet et définition de terminé pour chaque étape.'],
+  ['[Sideshow : périmètre et fidélité](SIDESHOW_ET_FIDELITE.md)', 'Mini-série officielle, cinq familles statiques suivies, deux lieux du train, sources de produits et identités distinguées.']
 ])}
 
 ## Périmètre de cette intégration
@@ -394,6 +395,8 @@ ${table(['Document', 'Rôle'], [
 Les ${FIGHTERS.length} combattants, ${MOVES.length} techniques, ${COSTUMES.length} costumes et ${STAGES.length} arènes sont ceux du runtime existant ; les ${CROSSOVER_STAGES.length} crossovers sont inclus dans les arènes. La campagne globale, les six connexions et les nouvelles phases de boss sont des propositions de conception. Cette passe produit de la documentation et du suivi, **zéro image, zéro nouvelle animation et zéro mode jouable supplémentaire**.
 
 Le [focus Pomni, Caine et abstractions du 27 novembre](../art-generation/focus-20261127/README.md) est une production distincte : deux nouvelles familles statiques, dix motifs de projectile et vingt tableaux peints. Le dossier expose les références, les adaptations et les vérifications de cette tranche ; les 36 scènes proposées pour la campagne globale gardent leur propre statut de conception.
+
+La [reprise Sideshow du 14 décembre](../art-generation/sideshow-20261214/README.md) ajoute un suivi distinct de la mini-série et de ses références officielles. Elle ne transforme pas les anciens constats de cette bible en validations courantes ; son état de production, ses compteurs et ses preuves sont consignés dans son propre dossier.
 
 Le récit s’inspire du ton du Circus, tout en identifiant ses créations Encore. La fidélité canonique 1:1 n’est pas certifiée globalement. Les anciennes preuves de tests restent datées ; seuls les contrôles réellement exécutés dans cette passe sont rapportés comme courants.
 

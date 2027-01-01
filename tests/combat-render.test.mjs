@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { FIGHTERS } from '../combat/data.mjs';
+import { FIGHTERS, COMBAT_FIGHTERS } from '../combat/data.mjs';
 import { removeAtlasMatte, projectilePresentation, trapPresentation, PRESENTATION_FIGHTERS } from '../combat/render-presentation.mjs';
 
 function cell(width, height, background) {
@@ -76,15 +76,15 @@ test('invalid image buffers are rejected before mutation', () => {
   }
 });
 
-test('all fourteen existing fighter kits have a specific projectile presentation', () => {
-  const before = JSON.stringify(FIGHTERS);
-  assert.deepEqual(new Set(PRESENTATION_FIGHTERS), new Set(FIGHTERS.map(fighter => fighter.id)));
-  for (const fighter of FIGHTERS) {
+test('all playable fighter kits have a specific projectile presentation', () => {
+  const before = JSON.stringify(COMBAT_FIGHTERS);
+  assert.deepEqual(new Set(PRESENTATION_FIGHTERS), new Set(COMBAT_FIGHTERS.map(fighter => fighter.id)));
+  for (const fighter of COMBAT_FIGHTERS) {
     for (const move of Object.values(fighter.moves).filter(move => move.kind === 'projectile')) {
       assert.notEqual(projectilePresentation({ def: move }, { f: fighter }), 'signal', `${fighter.id}: ${move.name}`);
     }
   }
-  assert.equal(JSON.stringify(FIGHTERS), before, 'presentation never edits move data');
+  assert.equal(JSON.stringify(COMBAT_FIGHTERS), before, 'presentation never edits move data');
 });
 
 test('a reflected key keeps its original object despite a new owner and cloned move data', () => {

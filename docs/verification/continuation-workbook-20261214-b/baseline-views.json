@@ -1,0 +1,38 @@
+{
+  "workbookSHA256": "2a0c02b9a2c0c5105afefaeaab3d9c30ad5019507ba09d1a8248501ff3d0127f",
+  "views": [
+    "baseline-summary.png",
+    "baseline-production.png",
+    "baseline-stages.png"
+  ],
+  "mode": "verified-prior-renders-of-identical-workbook",
+  "canonicalReviewSHA256": "f89ea88dad897610d48701cec93acffeef7c38ca56b64393a55103472a208ea8",
+  "sourceReview": "docs/combat-sideshow-workbook-verification.json",
+  "sourceReviewSHA256": "be70746a1bfc0c64a89c6e6f54d67f7a69b98673e0d7779e7c72f9240ba1802c",
+  "records": [
+    {
+      "name": "baseline-summary.png",
+      "source": "docs/verification/sideshow-workbook-20261214/sideshow-summary.png",
+      "sha256": "6753bbcbdf1af56038ee559235a702d69e89d3511a31a7ac9bf4478ca60b7aed",
+      "workbookSHA256": "2a0c02b9a2c0c5105afefaeaab3d9c30ad5019507ba09d1a8248501ff3d0127f",
+      "sheetName": "Synthèse",
+      "range": "A1:H18"
+    },
+    {
+      "name": "baseline-production.png",
+      "source": "docs/verification/sideshow-workbook-20261214/production-guest.png",
+      "sha256": "38beebe0620aa55a732301b0b0b50f55c23f9e2b684794b8c0f26c2990967bc0",
+      "workbookSHA256": "2a0c02b9a2c0c5105afefaeaab3d9c30ad5019507ba09d1a8248501ff3d0127f",
+      "sheetName": "Production",
+      "range": "A4079:F4084"
+    },
+    {
+      "name": "baseline-stages.png",
+      "source": "docs/verification/sideshow-workbook-20261214/stages-added.png",
+      "sha256": "35e7fcc7c8cb9e2d7da56ce6d022d6538f24ecfdb1f088302a8cd46a776b6655",
+      "workbookSHA256": "2a0c02b9a2c0c5105afefaeaab3d9c30ad5019507ba09d1a8248501ff3d0127f",
+      "sheetName": "Arènes",
+      "range": "A33:F34"
+    }
+  ]
+}

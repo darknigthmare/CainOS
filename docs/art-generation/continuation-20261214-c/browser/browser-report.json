@@ -1,0 +1,1081 @@
+{
+  "schema": "encore-continuation-browser/1",
+  "createdAt": "2026-12-14T14:22:39.488Z",
+  "base": "http://127.0.0.1:42963",
+  "scope": "Three reviewed portrait/stance pairs, three full location paintings, corrected rival defaults and archives, stable ownership, native mirroring and width limits.",
+  "limitations": [
+    "Desktop headless Chromium; no physical device session.",
+    "Static drawings and composition checks do not certify every canonical view or action."
+  ],
+  "sourceHashes": {
+    "combat/app.mjs": "df70836575c37522d6ffaf7eca8afb437134f042943c717b6339f6f6f54898f4",
+    "combat/data.mjs": "22892c0233da56b0e9dea1244c6de7949e0badad1dd5d186cbba571725bd00af",
+    "combat/base-sprite-content.mjs": "3cfea70233e48f212491aa4ce82a7a0e2b2127fc272433b09a28086134ad5676",
+    "combat/continuation-base-content-20261214-c.mjs": "1bb58710ebc96dd3784713496833ceddb9a1b516cc7e0491a8303db7f797629e",
+    "combat/continuation-stages-20261214-c.mjs": "f3514bf5d362374d88407745ee1c58c75f3ff872c498aef84042c6044285ce5f",
+    "combat/continuation-art-reviews-20261214-c.mjs": "b08bd87e8817bbdd516a3bd22ffff9444fff8bef6eaf7dfc02991d077673335d",
+    "combat/render.mjs": "d6da6bbc9baff65381a322a55e5d8328405adf9d63359d8b2de5c16c7ad9ff6b",
+    "combat/render-stage-scenery.mjs": "0d8f56a9817db538bf18f5df9c2ac08c557e154cecfce3e588440b0a5b890827",
+    "combat/render-stage-motion.mjs": "53b3e8173da26867bd74940fef8aacd16cff104c34f3c845d5c8c92ac2ef6319",
+    "combat/render-poses.mjs": "f8952fb14fb222b1879b5502f9c93a54ee0e251c3fabe58b44c3be717617b09b",
+    "combat/illustrations.mjs": "055395d1e7ff2b586fe2af6137f1c37cba62a357552feb853962541cda7b1747",
+    "combat/selection-thumbnails.mjs": "808937b098f934459dcd1e23a0ce6a45240a26720fbeee84c7eae9b3d80ae76d",
+    "combat/sideshow-base-content-20261214.mjs": "2d5e72a720edd5733c5f5ee0a5aaa04bc80a5418a8a4362e3bf523c650c58780",
+    "combat/sideshow-art-reviews-20261214.mjs": "532b9c16b2070d8e6d8b71232ea27a727bbd5a8a8d74ac4126b15423536cdd81",
+    "combat/stage-parallax.mjs": "22dfae75cf842c484d1de9189ce56f23b0018e9d7620450304ae6bc5fb882b0f",
+    "combat/stage-scenes-20261127.mjs": "6c6bcc748403c7c83eb956c0504774daed9be038aa572b796ab54a201c5fca7b",
+    "combat/selection-show.css": "98b7913500f0e1061e5f48f1b8449c67904ad053c2dd9b50c8044795b836d7ee",
+    "combat/offline-manifest.mjs": "f1c45c85192fff36a2ed5a28cd6ce65fa782d98373a9b1ae40eb207e73184220",
+    "tests/combat-continuation-20261214-c-browser.mjs": "d0cdcb4dbe3c178f46afa3df5b744d465cc761ba8829483ad818433c0ceea37f"
+  },
+  "checks": [
+    {
+      "name": "series-20261214-coachdictatorer: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "series-20261214-evilorbsman: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-ganglebroom: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "Official identity names and historical IDs remain searchable without changing archive ownership",
+      "pass": true
+    },
+    {
+      "name": "Default rivals, their baseball aliases and archive cards use the reviewed corrected pair",
+      "pass": true,
+      "detail": [
+        {
+          "id": "evilkinger",
+          "appearanceId": "series-20261214-coachdictatorer",
+          "checks": [
+            {
+              "kind": "selection",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            },
+            {
+              "kind": "stance",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            }
+          ],
+          "geometry": [
+            {
+              "face": -1,
+              "matches": true,
+              "width": 101.54152823920266,
+              "height": 216,
+              "maxWidth": 250,
+              "anchor": {
+                "x": 203.238,
+                "y": 618
+              }
+            },
+            {
+              "face": 1,
+              "matches": true,
+              "width": 101.54152823920266,
+              "height": 216,
+              "maxWidth": 250,
+              "anchor": {
+                "x": 203.238,
+                "y": 618
+              }
+            }
+          ]
+        },
+        {
+          "id": "evilorbsman",
+          "appearanceId": "series-20261214-evilorbsman",
+          "checks": [
+            {
+              "kind": "selection",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            },
+            {
+              "kind": "stance",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            }
+          ],
+          "geometry": [
+            {
+              "face": -1,
+              "matches": true,
+              "width": 155.30578512396693,
+              "height": 216,
+              "maxWidth": 310,
+              "anchor": {
+                "x": 282.97249999999997,
+                "y": 622
+              }
+            },
+            {
+              "face": 1,
+              "matches": true,
+              "width": 155.30578512396693,
+              "height": 216,
+              "maxWidth": 310,
+              "anchor": {
+                "x": 282.97249999999997,
+                "y": 622
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gangle remains a campaign costume; the Evil appearances stay with existing free-match rivals",
+      "pass": true
+    },
+    {
+      "name": "Three native stances keep uniform scale, static states and correct mirroring on both sides",
+      "pass": true,
+      "detail": [
+        {
+          "id": "series-20261214-coachdictatorer",
+          "width": 101.54152846336365,
+          "height": 216.00000047683716
+        },
+        {
+          "id": "series-20261214-evilorbsman",
+          "width": 155.30578315258026,
+          "height": 215.99999725818634
+        },
+        {
+          "id": "sideshow-ganglebroom",
+          "width": 159.35361126065254,
+          "height": 219.99999874830246
+        }
+      ]
+    },
+    {
+      "name": "pillowfort: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "presidentoffice: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "traincanyon: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "An unavailable location painting keeps a labelled neutral surface and returns on a normal retry",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "appearances": [
+    {
+      "id": "series-20261214-coachdictatorer",
+      "nativeFacing": 1,
+      "width": 101.54152846336365,
+      "height": 216.00000047683716,
+      "maxWidth": 250,
+      "bounds": {
+        "x": 94,
+        "y": 16,
+        "width": 283,
+        "height": 602
+      },
+      "anchorX": 0.386,
+      "bodyX": [
+        {
+          "face": -1,
+          "state": "idle",
+          "x": 640.000002365163
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "x": 640.000002365163
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "x": 640.000002365163
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "x": 639.999997634837
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "x": 639.999997634837
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "x": 639.999997634837
+        }
+      ],
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.35880398750305176,
+            0,
+            0,
+            0.35880398750305176,
+            712.9226071773082,
+            346.259135723114
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.35880398750305176,
+            0,
+            0,
+            0.35880398750305176,
+            712.9226071773082,
+            346.259135723114
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.35880398750305176,
+            0,
+            0,
+            0.35880398750305176,
+            712.9226071773082,
+            346.259135723114
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.35880398750305176,
+            0,
+            0,
+            0.35880398750305176,
+            567.0773928226918,
+            346.259135723114
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.35880398750305176,
+            0,
+            0,
+            0.35880398750305176,
+            567.0773928226918,
+            346.259135723114
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.35880398750305176,
+            0,
+            0,
+            0.35880398750305176,
+            567.0773928226918,
+            346.259135723114
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "series-20261214-evilorbsman",
+      "nativeFacing": 1,
+      "width": 155.30578315258026,
+      "height": 215.99999725818634,
+      "maxWidth": 310,
+      "bounds": {
+        "x": 77,
+        "y": 17,
+        "width": 435,
+        "height": 605
+      },
+      "anchorX": 0.4735,
+      "bodyX": [
+        {
+          "face": -1,
+          "state": "idle",
+          "x": 640.0000013074639
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "x": 640.0000013074639
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "x": 640.0000013074639
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "x": 639.9999986925361
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "x": 639.9999986925361
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "x": 639.9999986925361
+        }
+      ],
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.35702478885650635,
+            0,
+            0,
+            0.35702478885650635,
+            741.0281983721616,
+            345.93058133125305
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.35702478885650635,
+            0,
+            0,
+            0.35702478885650635,
+            741.0281983721616,
+            345.93058133125305
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.35702478885650635,
+            0,
+            0,
+            0.35702478885650635,
+            741.0281983721616,
+            345.93058133125305
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.35702478885650635,
+            0,
+            0,
+            0.35702478885650635,
+            538.9718016278384,
+            345.93058133125305
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.35702478885650635,
+            0,
+            0,
+            0.35702478885650635,
+            538.9718016278384,
+            345.93058133125305
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.35702478885650635,
+            0,
+            0,
+            0.35702478885650635,
+            538.9718016278384,
+            345.93058133125305
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-ganglebroom",
+      "nativeFacing": 1,
+      "width": 159.35361126065254,
+      "height": 219.99999874830246,
+      "maxWidth": 250,
+      "bounds": {
+        "x": 32,
+        "y": 68,
+        "width": 381,
+        "height": 526
+      },
+      "anchorX": 0.28,
+      "bodyX": [
+        {
+          "face": -1,
+          "state": "idle",
+          "x": 639.9999969366386
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "x": 639.9999969366386
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "x": 639.9999969366386
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "x": 640.0000030633614
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "x": 640.0000030633614
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "x": 640.0000030633614
+        }
+      ],
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.4182509481906891,
+            0,
+            0,
+            0.4182509481906891,
+            698.0030384317233,
+            319.5589367747307
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.4182509481906891,
+            0,
+            0,
+            0.4182509481906891,
+            698.0030384317233,
+            319.5589367747307
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.4182509481906891,
+            0,
+            0,
+            0.4182509481906891,
+            698.0030384317233,
+            319.5589367747307
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.4182509481906891,
+            0,
+            0,
+            0.4182509481906891,
+            581.9969615682767,
+            319.5589367747307
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.4182509481906891,
+            0,
+            0,
+            0.4182509481906891,
+            581.9969615682767,
+            319.5589367747307
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.4182509481906891,
+            0,
+            0,
+            0.4182509481906891,
+            581.9969615682767,
+            319.5589367747307
+          ],
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "pillowfort",
+      "fullScene": true,
+      "playable": true,
+      "hudWidths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "presidentoffice",
+      "fullScene": true,
+      "playable": true,
+      "hudWidths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "id": "traincanyon",
+      "fullScene": true,
+      "playable": true,
+      "hudWidths": [
+        1440
+      ]
+    }
+  ],
+  "pass": true,
+  "browserVersion": "158.0.8127.0",
+  "defaultCorrections": [
+    {
+      "id": "evilkinger",
+      "appearanceId": "series-20261214-coachdictatorer",
+      "checks": [
+        {
+          "kind": "selection",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        },
+        {
+          "kind": "stance",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        }
+      ],
+      "geometry": [
+        {
+          "face": -1,
+          "matches": true,
+          "width": 101.54152823920266,
+          "height": 216,
+          "maxWidth": 250,
+          "anchor": {
+            "x": 203.238,
+            "y": 618
+          }
+        },
+        {
+          "face": 1,
+          "matches": true,
+          "width": 101.54152823920266,
+          "height": 216,
+          "maxWidth": 250,
+          "anchor": {
+            "x": 203.238,
+            "y": 618
+          }
+        }
+      ]
+    },
+    {
+      "id": "evilorbsman",
+      "appearanceId": "series-20261214-evilorbsman",
+      "checks": [
+        {
+          "kind": "selection",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        },
+        {
+          "kind": "stance",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        }
+      ],
+      "geometry": [
+        {
+          "face": -1,
+          "matches": true,
+          "width": 155.30578512396693,
+          "height": 216,
+          "maxWidth": 310,
+          "anchor": {
+            "x": 282.97249999999997,
+            "y": 622
+          }
+        },
+        {
+          "face": 1,
+          "matches": true,
+          "width": 155.30578512396693,
+          "height": 216,
+          "maxWidth": 310,
+          "anchor": {
+            "x": 282.97249999999997,
+            "y": 622
+          }
+        }
+      ]
+    }
+  ],
+  "hudSamples": [
+    {
+      "stage": "pillowfort",
+      "samples": [
+        {
+          "viewport": 1440,
+          "hud": {
+            "x": 57.59375,
+            "y": 12,
+            "right": 1382.40625,
+            "bottom": 125,
+            "width": 1324.8125,
+            "height": 113
+          },
+          "timer": {
+            "x": 692,
+            "y": 12,
+            "right": 748,
+            "bottom": 125,
+            "width": 56,
+            "height": 113
+          },
+          "rows": [
+            {
+              "label": "Evil Kinger — Coach Dictatorer",
+              "player": {
+                "x": 57.59375,
+                "y": 12,
+                "right": 666,
+                "bottom": 125,
+                "width": 608.40625,
+                "height": 113
+              },
+              "name": {
+                "x": 57.59375,
+                "y": 12,
+                "right": 372.59375,
+                "bottom": 36,
+                "width": 315,
+                "height": 24
+              },
+              "identity": {
+                "x": 652,
+                "y": 12,
+                "right": 666,
+                "bottom": 36,
+                "width": 14,
+                "height": 24
+              }
+            },
+            {
+              "label": "Evil Orbsman",
+              "player": {
+                "x": 774,
+                "y": 12,
+                "right": 1382.40625,
+                "bottom": 125,
+                "width": 608.40625,
+                "height": 113
+              },
+              "name": {
+                "x": 1245.40625,
+                "y": 12,
+                "right": 1382.40625,
+                "bottom": 36,
+                "width": 137,
+                "height": 24
+              },
+              "identity": {
+                "x": 774,
+                "y": 12,
+                "right": 872,
+                "bottom": 36,
+                "width": 98,
+                "height": 24
+              }
+            }
+          ]
+        },
+        {
+          "viewport": 390,
+          "hud": {
+            "x": 0,
+            "y": 0,
+            "right": 390,
+            "bottom": 96.875,
+            "width": 390,
+            "height": 96.875
+          },
+          "timer": {
+            "x": 171,
+            "y": 16.875,
+            "right": 219,
+            "bottom": 85.875,
+            "width": 48,
+            "height": 69
+          },
+          "rows": [
+            {
+              "label": "Evil Kinger — Coach Dictatorer",
+              "player": {
+                "x": 11,
+                "y": 16.875,
+                "right": 163,
+                "bottom": 85.875,
+                "width": 152,
+                "height": 69
+              },
+              "name": {
+                "x": 11,
+                "y": 16.875,
+                "right": 153,
+                "bottom": 30.875,
+                "width": 142,
+                "height": 14
+              },
+              "identity": {
+                "x": 153,
+                "y": 16.875,
+                "right": 163,
+                "bottom": 30.875,
+                "width": 10,
+                "height": 14
+              }
+            },
+            {
+              "label": "Evil Orbsman",
+              "player": {
+                "x": 227,
+                "y": 16.875,
+                "right": 379,
+                "bottom": 85.875,
+                "width": 152,
+                "height": 69
+              },
+              "name": {
+                "x": 302,
+                "y": 16.875,
+                "right": 379,
+                "bottom": 30.875,
+                "width": 77,
+                "height": 14
+              },
+              "identity": {
+                "x": 227,
+                "y": 16.875,
+                "right": 297,
+                "bottom": 30.875,
+                "width": 70,
+                "height": 14
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "presidentoffice",
+      "samples": [
+        {
+          "viewport": 1440,
+          "hud": {
+            "x": 57.59375,
+            "y": 12,
+            "right": 1382.40625,
+            "bottom": 125,
+            "width": 1324.8125,
+            "height": 113
+          },
+          "timer": {
+            "x": 692,
+            "y": 12,
+            "right": 748,
+            "bottom": 125,
+            "width": 56,
+            "height": 113
+          },
+          "rows": [
+            {
+              "label": "Gangle",
+              "player": {
+                "x": 57.59375,
+                "y": 12,
+                "right": 666,
+                "bottom": 125,
+                "width": 608.40625,
+                "height": 113
+              },
+              "name": {
+                "x": 57.59375,
+                "y": 12,
+                "right": 129.59375,
+                "bottom": 36,
+                "width": 72,
+                "height": 24
+              },
+              "identity": {
+                "x": 652,
+                "y": 12,
+                "right": 666,
+                "bottom": 36,
+                "width": 14,
+                "height": 24
+              }
+            },
+            {
+              "label": "Evil Kinger — Coach Dictatorer",
+              "player": {
+                "x": 774,
+                "y": 12,
+                "right": 1382.40625,
+                "bottom": 125,
+                "width": 608.40625,
+                "height": 113
+              },
+              "name": {
+                "x": 1067.40625,
+                "y": 12,
+                "right": 1382.40625,
+                "bottom": 36,
+                "width": 315,
+                "height": 24
+              },
+              "identity": {
+                "x": 774,
+                "y": 12,
+                "right": 872,
+                "bottom": 36,
+                "width": 98,
+                "height": 24
+              }
+            }
+          ]
+        },
+        {
+          "viewport": 390,
+          "hud": {
+            "x": 0,
+            "y": 0,
+            "right": 390,
+            "bottom": 102.875,
+            "width": 390,
+            "height": 102.875
+          },
+          "timer": {
+            "x": 171,
+            "y": 16.875,
+            "right": 219,
+            "bottom": 91.875,
+            "width": 48,
+            "height": 75
+          },
+          "rows": [
+            {
+              "label": "Gangle",
+              "player": {
+                "x": 11,
+                "y": 16.875,
+                "right": 163,
+                "bottom": 91.875,
+                "width": 152,
+                "height": 75
+              },
+              "name": {
+                "x": 11,
+                "y": 16.875,
+                "right": 51,
+                "bottom": 30.875,
+                "width": 40,
+                "height": 14
+              },
+              "identity": {
+                "x": 153,
+                "y": 16.875,
+                "right": 163,
+                "bottom": 30.875,
+                "width": 10,
+                "height": 14
+              }
+            },
+            {
+              "label": "Evil Kinger — Coach Dictatorer",
+              "player": {
+                "x": 227,
+                "y": 16.875,
+                "right": 379,
+                "bottom": 91.875,
+                "width": 152,
+                "height": 75
+              },
+              "name": {
+                "x": 272,
+                "y": 16.875,
+                "right": 379,
+                "bottom": 36.875,
+                "width": 107,
+                "height": 20
+              },
+              "identity": {
+                "x": 227,
+                "y": 16.875,
+                "right": 272,
+                "bottom": 36.875,
+                "width": 45,
+                "height": 20
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "traincanyon",
+      "samples": [
+        {
+          "viewport": 1440,
+          "hud": {
+            "x": 57.59375,
+            "y": 12,
+            "right": 1382.40625,
+            "bottom": 125,
+            "width": 1324.8125,
+            "height": 113
+          },
+          "timer": {
+            "x": 692,
+            "y": 12,
+            "right": 748,
+            "bottom": 125,
+            "width": 56,
+            "height": 113
+          },
+          "rows": [
+            {
+              "label": "Gangle",
+              "player": {
+                "x": 57.59375,
+                "y": 12,
+                "right": 666,
+                "bottom": 125,
+                "width": 608.40625,
+                "height": 113
+              },
+              "name": {
+                "x": 57.59375,
+                "y": 12,
+                "right": 129.59375,
+                "bottom": 36,
+                "width": 72,
+                "height": 24
+              },
+              "identity": {
+                "x": 652,
+                "y": 12,
+                "right": 666,
+                "bottom": 36,
+                "width": 14,
+                "height": 24
+              }
+            },
+            {
+              "label": "Evil Orbsman",
+              "player": {
+                "x": 774,
+                "y": 12,
+                "right": 1382.40625,
+                "bottom": 125,
+                "width": 608.40625,
+                "height": 113
+              },
+              "name": {
+                "x": 1245.40625,
+                "y": 12,
+                "right": 1382.40625,
+                "bottom": 36,
+                "width": 137,
+                "height": 24
+              },
+              "identity": {
+                "x": 774,
+                "y": 12,
+                "right": 872,
+                "bottom": 36,
+                "width": 98,
+                "height": 24
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "artRequests": [
+    "/assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+    "/assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png",
+    "/assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+    "/assets/encore/base-costumes/series-20261214-evilorbsman/stance.png",
+    "/assets/encore/base-costumes/sideshow-bazooble/selection.png",
+    "/assets/encore/base-costumes/sideshow-eviljax/selection.png",
+    "/assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+    "/assets/encore/base-costumes/sideshow-ganglebroom/selection.png",
+    "/assets/encore/base-costumes/sideshow-ganglebroom/stance.png"
+  ],
+  "completedAt": "2026-12-14T14:22:56.849Z"
+}

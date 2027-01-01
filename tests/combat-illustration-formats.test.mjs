@@ -41,7 +41,12 @@ async function isolatedIllustrations(t, files) {
     await rm(folder, { recursive: true, force: true });
   });
   await writeFile(path.join(folder, 'offline-manifest.mjs'), 'export const ART_FILES = ' + JSON.stringify(files) + ';');
-  for (const file of ['illustrations.mjs', 'costume-resumption-20261120.mjs', 'base-sprite-focus-20261127.mjs']) {
+  // Keep the real loader and its review-gated dependencies. Only the manifest
+  // is isolated, so unpublished corrections exercise the production fallback.
+  for (const file of ['illustrations.mjs', 'costume-resumption-20261120.mjs', 'base-sprite-focus-20261127.mjs',
+    'continuation-base-content-20261214-b.mjs', 'continuation-art-reviews-20261214-b.mjs',
+    'continuation-base-content-20261214-c.mjs', 'continuation-art-reviews-20261214-c.mjs',
+    'sideshow-base-content-20261214.mjs', 'sideshow-art-reviews-20261214.mjs']) {
     await writeFile(path.join(folder, file), await readFile(new URL('../combat/' + file, import.meta.url)));
   }
   globalThis.Image = class {

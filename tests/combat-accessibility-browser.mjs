@@ -181,7 +181,9 @@ try {
     await activate(page, selector);
     await expectFocus(page, selector, fighter.name + ' remains focused after selection');
     assert.equal(await page.locator(selector).getAttribute('aria-pressed'), 'true');
-    assert.equal(await page.locator('[data-selection-artist="0"] h3').textContent(), fighter.name);
+    // The series appearance adds a display alias without renaming the stored fighter.
+    const expectedName = fighter.id === 'evilkinger' ? 'Evil Kinger — Coach Dictatorer' : fighter.name;
+    assert.equal(await page.locator('[data-selection-artist="0"] h3').textContent(), expectedName);
   }
   checked('all fighter choices keep focus and update the selected artist', { fighters: freeRoster.map(item => item.id) });
   await activate(page, '[data-fighter="pomni"]');

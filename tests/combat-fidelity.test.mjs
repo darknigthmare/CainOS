@@ -31,7 +31,12 @@ test('review records keep source scope, observations and invented combat separat
   for (const source of FIDELITY_SOURCES) {
     const url = new URL(source.url);
     assert.equal(url.protocol, 'https:');
-    assert.ok(['www.glitchprod.com', 'static.wixstatic.com', 'steamcommunity.com', 'www.youtube.com', 'glitchproductions.store', 'smg4.store', 'www.tvmaze.com', 'www.comicsbeat.com', 'occ-0-3012-114.1.nflxso.net', 'static.wikia.nocookie.net', 'pbs.twimg.com', 'prtimes.jp'].includes(url.hostname), `Unreviewed source host: ${url.hostname}`);
+    assert.ok(['www.glitchprod.com', 'static.wixstatic.com', 'steamcommunity.com', 'www.youtube.com', 'glitchproductions.store', 'smg4.store', 'www.tvmaze.com', 'www.comicsbeat.com', 'occ-0-3012-114.1.nflxso.net', 'static.wikia.nocookie.net', 'pbs.twimg.com', 'prtimes.jp', 'bsky.app'].includes(url.hostname), `Unreviewed source host: ${url.hostname}`);
+    if (url.hostname === 'bsky.app') {
+      assert.equal(source.id, 'glitch-sideshow-train-teaser-20261209');
+      assert.equal(url.pathname, '/profile/glitchprod.com/post/3n4b5ogs3fg26');
+      assert.equal(source.kind, 'Visuel promotionnel officiel');
+    }
     if (url.hostname === 'smg4.store') {
       // The official store's terms identify Glitch Productions as operator.
       // This product reference supports only these three original crossovers.

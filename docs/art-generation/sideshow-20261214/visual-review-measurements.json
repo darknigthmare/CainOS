@@ -1,0 +1,322 @@
+{
+  "review_date": "2026-12-14",
+  "threshold_rule": "alpha >= 12",
+  "source": "Independent inspection of generation originals; existing measured results consolidated without changing source assets.",
+  "measurement_order": "margins_ltrb means left, top, right, bottom; bbox coordinates use exclusive right/bottom.",
+  "accepted": [
+    {
+      "title": "Magical Jax stance",
+      "file": "exec-4cab06f4-c994-4fea-83a7-7875e26108b0.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bbox_alpha_ge12": [
+        50,
+        19,
+        965,
+        1512
+      ],
+      "margins_ltrb": [
+        50,
+        19,
+        59,
+        24
+      ],
+      "transparent_fraction": 0.5761763254801432,
+      "positive_alpha_median": 253,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Magical Jax select",
+      "file": "exec-dee3dbc3-2701-440b-b2fa-669ba8cee367.png",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "bbox_alpha_ge12": [
+        18,
+        13,
+        1293,
+        1189
+      ],
+      "margins_ltrb": [
+        18,
+        13,
+        19,
+        10
+      ],
+      "transparent_fraction": 0.34380339815700073,
+      "positive_alpha_median": 253,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Car Pomni",
+      "file": "exec-52b26c20-bada-4d22-8f3f-bcbd148e745f.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "bbox_alpha_ge12": [
+        18,
+        42,
+        1200,
+        1240
+      ],
+      "margins_ltrb": [
+        18,
+        42,
+        54,
+        14
+      ],
+      "transparent_fraction": 0.39273495468408587,
+      "positive_alpha_median": 253,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Balloon Gangle",
+      "file": "exec-7462b1e2-378e-4f0b-b8dd-837731f8b008.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bbox_alpha_ge12": [
+        45,
+        91,
+        992,
+        1465
+      ],
+      "margins_ltrb": [
+        45,
+        91,
+        32,
+        71
+      ],
+      "transparent_fraction": 0.41503143310546875,
+      "positive_alpha_median": 253,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Bazooble",
+      "file": "exec-13fdc508-63af-4c09-9fb2-93e8f54b5050.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "bbox_alpha_ge12": [
+        44,
+        14,
+        1157,
+        1293
+      ],
+      "margins_ltrb": [
+        44,
+        14,
+        42,
+        19
+      ],
+      "transparent_fraction": 0.575560934925446,
+      "positive_alpha_median": 253,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Car Pomni selection",
+      "file": "exec-72ba6787-bba7-45fb-b109-e7d33219f57d.png",
+      "dimensions": [
+        1402,
+        1122
+      ],
+      "bbox_alpha_ge12": [
+        24,
+        8,
+        1379,
+        1117
+      ],
+      "margins_ltrb": [
+        24,
+        8,
+        23,
+        5
+      ],
+      "transparent_fraction": 0.34207371186057095,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Balloon Gangle selection",
+      "file": "exec-0094810a-f8ae-4eb6-838d-23fd73b18a9f.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "bbox_alpha_ge12": [
+        124,
+        31,
+        1000,
+        1385
+      ],
+      "margins_ltrb": [
+        124,
+        31,
+        122,
+        17
+      ],
+      "transparent_fraction": 0.44517763012350575,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Bazooble selection",
+      "file": "exec-c074ff78-eefc-44f3-9162-01a1f02d2ae8.png",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "bbox_alpha_ge12": [
+        33,
+        16,
+        1283,
+        1181
+      ],
+      "margins_ltrb": [
+        33,
+        16,
+        29,
+        18
+      ],
+      "transparent_fraction": 0.5224342185561138,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Train interior",
+      "file": "exec-0d9a1307-7064-4d69-9b44-c0cf74315883.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "fully_opaque_fraction": 1.0
+    },
+    {
+      "title": "Train roof",
+      "file": "exec-9423bdd9-3a6e-43f3-9836-f3a371d163fd.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "fully_opaque_fraction": 1.0
+    },
+    {
+      "title": "Corrected Ragatha stance",
+      "file": "exec-b7284a3c-629b-4691-80a0-7c11a9c58f81.png",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "bbox_alpha_ge12": [
+        196,
+        30,
+        1091,
+        1164
+      ],
+      "margins_ltrb": [
+        196,
+        30,
+        221,
+        35
+      ],
+      "transparent_fraction": 0.6324083585915092,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0
+    },
+    {
+      "title": "Corrected Ragatha selection",
+      "file": "exec-fc00e00b-1fb0-4a1e-8664-099e964b8a70.png",
+      "dimensions": [
+        1237,
+        1272
+      ],
+      "bbox_alpha_ge12": [
+        24,
+        7,
+        1208,
+        1265
+      ],
+      "margins_ltrb": [
+        24,
+        7,
+        29,
+        7
+      ],
+      "transparent_fraction": 0.3562540992358262,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0
+    }
+  ],
+  "rejected_superseded": [
+    {
+      "title": "Ragatha stance",
+      "file": "exec-a34759da-8600-42f3-9077-050c092f03cc.png",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "bbox_alpha_ge12": [
+        198,
+        35,
+        1091,
+        1164
+      ],
+      "margins_ltrb": [
+        198,
+        35,
+        221,
+        35
+      ],
+      "transparent_fraction": 0.6311433308244675,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0,
+      "rejection_reason": "Horse has two added upright ears absent from the retained official references."
+    },
+    {
+      "title": "Ragatha selection",
+      "file": "exec-e9df28ca-a9d8-45ea-93c8-bc83c4ab1bb6.png",
+      "dimensions": [
+        1237,
+        1271
+      ],
+      "bbox_alpha_ge12": [
+        26,
+        7,
+        1206,
+        1261
+      ],
+      "margins_ltrb": [
+        26,
+        7,
+        31,
+        10
+      ],
+      "transparent_fraction": 0.35223094375048897,
+      "positive_alpha_median": 253.0,
+      "alpha_max": 255,
+      "border_pixels_alpha_ge12": 0,
+      "rejection_reason": "Horse has two added upright ears absent from the retained official references."
+    }
+  ],
+  "limitations": [
+    "Official merchandise references establish observable design traits, not exact animated-series model proportions.",
+    "Stage images use an adapted side camera and combat layout.",
+    "This record does not verify installed-file copy hashes; see native-files.json."
+  ]
+}

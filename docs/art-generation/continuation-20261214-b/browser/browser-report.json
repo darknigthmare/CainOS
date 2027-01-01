@@ -1,0 +1,693 @@
+{
+  "schema": "encore-continuation-browser/1",
+  "createdAt": "2026-12-14T13:00:45.940Z",
+  "base": "http://127.0.0.1:4178",
+  "scope": "Four reviewed portrait/stance pairs, three full interior paintings, corrected rival defaults and archives, stable ownership, native mirroring and width limits.",
+  "limitations": [
+    "Desktop headless Chromium; no physical device session.",
+    "Static drawings and composition checks do not certify every canonical view or action."
+  ],
+  "sourceHashes": {
+    "combat/app.mjs": "37899155ef93bf0f9f653b324d98d0ae3f0be98b71c1919a9984d86f4b5f129a",
+    "combat/data.mjs": "b56506131101e6f5a938909ef9c046ad0129195b00f3d6233ab1b13a09ae0dfb",
+    "combat/base-sprite-content.mjs": "730ee40b30b82e91b8673a4ae9391cdfaa37e40f866689067cd462ecb8bc3c1c",
+    "combat/continuation-base-content-20261214-b.mjs": "32c4ca27bc3c6e5717f9f312a5c9049f7f0414d6e308fc3ce77f4e55348aea77",
+    "combat/continuation-stages-20261214-b.mjs": "e96bdcea96711e62d3d476b49b50bf7c3c7ffcb766586e0b0af1579de9935515",
+    "combat/continuation-art-reviews-20261214-b.mjs": "6e1ca51df989a2762ec78ebe8a8484f12007a25d5bed7f08702e7e0a8e8a0576",
+    "combat/render.mjs": "d6da6bbc9baff65381a322a55e5d8328405adf9d63359d8b2de5c16c7ad9ff6b",
+    "combat/render-stage-scenery.mjs": "09bc6803ffd7aa7861ed7017b7acb658d73b814635d575171b0dfc9d5e0cad98",
+    "combat/render-stage-motion.mjs": "89ca9e0580df1dff76fd95ad21b821c339d1d937551bcf3a37521babb85119c9",
+    "combat/render-poses.mjs": "e67916fe347c985ff3effa096335beca162e044651a77d33f0cb32b63961891f",
+    "combat/illustrations.mjs": "3cfb68867207ae6f7c886731722b44f8d505e236e18ba8828b50b03c745c0b4e",
+    "combat/selection-thumbnails.mjs": "737914722e586949dd8ca13bec3e3024ea43406bceaca38ee781fe60369bdb66",
+    "combat/sideshow-base-content-20261214.mjs": "2d5e72a720edd5733c5f5ee0a5aaa04bc80a5418a8a4362e3bf523c650c58780",
+    "combat/sideshow-art-reviews-20261214.mjs": "532b9c16b2070d8e6d8b71232ea27a727bbd5a8a8d74ac4126b15423536cdd81",
+    "combat/stage-parallax.mjs": "22dfae75cf842c484d1de9189ce56f23b0018e9d7620450304ae6bc5fb882b0f",
+    "combat/stage-scenes-20261127.mjs": "8b9de790f986e8c4381175dfeb620c9edcb0b704a1ed48cfde56c81faf0ac7aa",
+    "combat/selection-show.css": "98115ead1de7513b4876e8b40fe7856537893dc38c60312271bfb7129efd4c4a",
+    "combat/offline-manifest.mjs": "3d289ed3dcea87d73abf2187e004b36125e07d02f1e735e8b869ce93350124a4",
+    "tests/combat-continuation-20261214-browser.mjs": "e47e613229ffc0c1fb4785f03d3a74a7e750e1a07b40f9fa3506163576fae9f3"
+  },
+  "checks": [
+    {
+      "name": "sideshow-eviljax: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-evilragatha: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-kingerhammerrope: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "sideshow-evilragatharifle: own portrait, circus filter and wardrobe comparison",
+      "pass": true
+    },
+    {
+      "name": "Default rivals, their baseball aliases and archive cards use the reviewed corrected pair",
+      "pass": true,
+      "detail": [
+        {
+          "id": "eviljax",
+          "appearanceId": "sideshow-eviljax",
+          "checks": [
+            {
+              "kind": "selection",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            },
+            {
+              "kind": "stance",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            }
+          ],
+          "geometry": {
+            "matches": true,
+            "width": 131.6712328767123,
+            "height": 216,
+            "maxWidth": 180
+          }
+        },
+        {
+          "id": "evilragatha",
+          "appearanceId": "sideshow-evilragatha",
+          "checks": [
+            {
+              "kind": "selection",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            },
+            {
+              "kind": "stance",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            }
+          ],
+          "geometry": {
+            "matches": true,
+            "width": 129.1764705882353,
+            "height": 216,
+            "maxWidth": 220
+          }
+        },
+        {
+          "id": "evilzooble",
+          "appearanceId": "sideshow-bazooble",
+          "checks": [
+            {
+              "kind": "selection",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            },
+            {
+              "kind": "stance",
+              "default": true,
+              "baseball": true,
+              "archive": true
+            }
+          ],
+          "geometry": {
+            "matches": true,
+            "width": 188.0064,
+            "height": 216,
+            "maxWidth": 290
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kinger remains a campaign costume; the Evil appearances stay with existing free-match rivals",
+      "pass": true
+    },
+    {
+      "name": "Four native stances keep uniform scale, static states and correct mirroring on both sides",
+      "pass": true,
+      "detail": [
+        {
+          "id": "sideshow-eviljax",
+          "width": 131.6712292432785,
+          "height": 215.99999403953552
+        },
+        {
+          "id": "sideshow-evilragatha",
+          "width": 129.17647379636765,
+          "height": 216.00000536441803
+        },
+        {
+          "id": "sideshow-kingerhammerrope",
+          "width": 181.17347484827042,
+          "height": 265.0000079870224
+        },
+        {
+          "id": "sideshow-evilragatharifle",
+          "width": 277.641521692276,
+          "height": 216.00000953674316
+        }
+      ]
+    },
+    {
+      "name": "pomniroom: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "therapyroom: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "caoffice: native thumbnail, complete selector painting and playable training duel",
+      "pass": true
+    },
+    {
+      "name": "An unavailable interior painting keeps a labelled neutral surface and returns on a normal retry",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "appearances": [
+    {
+      "id": "sideshow-eviljax",
+      "nativeFacing": 1,
+      "width": 131.6712292432785,
+      "height": 215.99999403953552,
+      "maxWidth": 180,
+      "bounds": {
+        "x": 32,
+        "y": 26,
+        "width": 356,
+        "height": 584
+      },
+      "anchorX": 0.5,
+      "bodyX": null,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.36986300349235535,
+            0,
+            0,
+            0.36986300349235535,
+            717.6712307333946,
+            342.38356786966324
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.36986300349235535,
+            0,
+            0,
+            0.36986300349235535,
+            717.6712307333946,
+            342.38356786966324
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.36986300349235535,
+            0,
+            0,
+            0.36986300349235535,
+            717.6712307333946,
+            342.38356786966324
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.36986300349235535,
+            0,
+            0,
+            0.36986300349235535,
+            562.3287692666054,
+            342.38356786966324
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.36986300349235535,
+            0,
+            0,
+            0.36986300349235535,
+            562.3287692666054,
+            342.38356786966324
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.36986300349235535,
+            0,
+            0,
+            0.36986300349235535,
+            562.3287692666054,
+            342.38356786966324
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-evilragatha",
+      "nativeFacing": 1,
+      "width": 129.17647379636765,
+      "height": 216.00000536441803,
+      "maxWidth": 220,
+      "bounds": {
+        "x": 63,
+        "y": 14,
+        "width": 366,
+        "height": 612
+      },
+      "anchorX": 0.5,
+      "bodyX": null,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.3529411852359772,
+            0,
+            0,
+            0.3529411852359772,
+            726.8235315680504,
+            347.0588180422783
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.3529411852359772,
+            0,
+            0,
+            0.3529411852359772,
+            726.8235315680504,
+            347.0588180422783
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.3529411852359772,
+            0,
+            0,
+            0.3529411852359772,
+            726.8235315680504,
+            347.0588180422783
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.3529411852359772,
+            0,
+            0,
+            0.3529411852359772,
+            553.1764684319496,
+            347.0588180422783
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.3529411852359772,
+            0,
+            0,
+            0.3529411852359772,
+            553.1764684319496,
+            347.0588180422783
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.3529411852359772,
+            0,
+            0,
+            0.3529411852359772,
+            553.1764684319496,
+            347.0588180422783
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-kingerhammerrope",
+      "nativeFacing": 1,
+      "width": 181.17347484827042,
+      "height": 265.0000079870224,
+      "maxWidth": 245,
+      "bounds": {
+        "x": 25,
+        "y": 32,
+        "width": 402,
+        "height": 588
+      },
+      "anchorX": 0.5,
+      "bodyX": null,
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.45068028569221497,
+            0,
+            0,
+            0.45068028569221497,
+            741.8537445664406,
+            288.5782228708267
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.45068028569221497,
+            0,
+            0,
+            0.45068028569221497,
+            741.8537445664406,
+            288.5782228708267
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.45068028569221497,
+            0,
+            0,
+            0.45068028569221497,
+            741.8537445664406,
+            288.5782228708267
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.45068028569221497,
+            0,
+            0,
+            0.45068028569221497,
+            538.1462554335594,
+            288.5782228708267
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.45068028569221497,
+            0,
+            0,
+            0.45068028569221497,
+            538.1462554335594,
+            288.5782228708267
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.45068028569221497,
+            0,
+            0,
+            0.45068028569221497,
+            538.1462554335594,
+            288.5782228708267
+          ],
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "sideshow-evilragatharifle",
+      "nativeFacing": 1,
+      "width": 277.641521692276,
+      "height": 216.00000953674316,
+      "maxWidth": 440,
+      "bounds": {
+        "x": 52,
+        "y": 0,
+        "width": 545,
+        "height": 424
+      },
+      "anchorX": 0.223,
+      "bodyX": [
+        {
+          "face": -1,
+          "state": "idle",
+          "x": 640.0000018656029
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "x": 640.0000018656029
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "x": 640.0000018656029
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "x": 639.9999981343971
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "x": 639.9999981343971
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "x": 639.9999981343971
+        }
+      ],
+      "cases": [
+        {
+          "face": -1,
+          "state": "idle",
+          "matrix": [
+            -0.5094339847564697,
+            0,
+            0,
+            0.5094339847564697,
+            728.404628410317,
+            351.99999046325684
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "guard",
+          "matrix": [
+            -0.5094339847564697,
+            0,
+            0,
+            0.5094339847564697,
+            728.404628410317,
+            351.99999046325684
+          ],
+          "unchanged": true
+        },
+        {
+          "face": -1,
+          "state": "crouch",
+          "matrix": [
+            -0.5094339847564697,
+            0,
+            0,
+            0.5094339847564697,
+            728.404628410317,
+            351.99999046325684
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "idle",
+          "matrix": [
+            0.5094339847564697,
+            0,
+            0,
+            0.5094339847564697,
+            551.595371589683,
+            351.99999046325684
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "guard",
+          "matrix": [
+            0.5094339847564697,
+            0,
+            0,
+            0.5094339847564697,
+            551.595371589683,
+            351.99999046325684
+          ],
+          "unchanged": true
+        },
+        {
+          "face": 1,
+          "state": "crouch",
+          "matrix": [
+            0.5094339847564697,
+            0,
+            0,
+            0.5094339847564697,
+            551.595371589683,
+            351.99999046325684
+          ],
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "pomniroom",
+      "fullScene": true,
+      "playable": true
+    },
+    {
+      "id": "therapyroom",
+      "fullScene": true,
+      "playable": true
+    },
+    {
+      "id": "caoffice",
+      "fullScene": true,
+      "playable": true
+    }
+  ],
+  "pass": true,
+  "browserVersion": "158.0.8127.0",
+  "defaultCorrections": [
+    {
+      "id": "eviljax",
+      "appearanceId": "sideshow-eviljax",
+      "checks": [
+        {
+          "kind": "selection",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        },
+        {
+          "kind": "stance",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        }
+      ],
+      "geometry": {
+        "matches": true,
+        "width": 131.6712328767123,
+        "height": 216,
+        "maxWidth": 180
+      }
+    },
+    {
+      "id": "evilragatha",
+      "appearanceId": "sideshow-evilragatha",
+      "checks": [
+        {
+          "kind": "selection",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        },
+        {
+          "kind": "stance",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        }
+      ],
+      "geometry": {
+        "matches": true,
+        "width": 129.1764705882353,
+        "height": 216,
+        "maxWidth": 220
+      }
+    },
+    {
+      "id": "evilzooble",
+      "appearanceId": "sideshow-bazooble",
+      "checks": [
+        {
+          "kind": "selection",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        },
+        {
+          "kind": "stance",
+          "default": true,
+          "baseball": true,
+          "archive": true
+        }
+      ],
+      "geometry": {
+        "matches": true,
+        "width": 188.0064,
+        "height": 216,
+        "maxWidth": 290
+      }
+    }
+  ],
+  "artRequests": [
+    "/assets/encore/base-costumes/sideshow-bazooble/selection.png",
+    "/assets/encore/base-costumes/sideshow-bazooble/stance.png",
+    "/assets/encore/base-costumes/sideshow-eviljax/selection.png",
+    "/assets/encore/base-costumes/sideshow-eviljax/stance.png",
+    "/assets/encore/base-costumes/sideshow-evilragatha/selection.png",
+    "/assets/encore/base-costumes/sideshow-evilragatha/stance.png",
+    "/assets/encore/base-costumes/sideshow-evilragatharifle/selection.png",
+    "/assets/encore/base-costumes/sideshow-evilragatharifle/stance.png",
+    "/assets/encore/base-costumes/sideshow-kingerhammerrope/selection.png",
+    "/assets/encore/base-costumes/sideshow-kingerhammerrope/stance.png"
+  ],
+  "completedAt": "2026-12-14T13:00:58.724Z"
+}

@@ -1,0 +1,848 @@
+{
+  "schema": "encore-continuation-c-references/2",
+  "asOf": "2026-12-14",
+  "scope": "Primary references and independent visual observations for continuation C. Reference fidelity is partial; this packet does not certify 1:1 models or complete animated movesets.",
+  "mainEpisode": {
+    "url": "https://www.youtube.com/watch?v=L4p2gN2CzsA",
+    "title": "THE AMAZING DIGITAL CIRCUS - Ep 5: Untitled",
+    "officialChannelId": "UCn_FAXem2-e3HQvmK-mOH4g",
+    "storyboardReceipt": "references/episode5-storyboard-sources.json",
+    "inspectedPages": [
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "tileDimensions": [
+      320,
+      180
+    ],
+    "intervalSeconds": 10,
+    "fullContinuousVideoInspected": false
+  },
+  "sideshowEpisode": {
+    "url": "https://www.youtube.com/watch?v=HiV4mL3h-eg",
+    "title": "DIGITAL CIRCUS: SIDESHOW - Ep 1 - The Train One",
+    "officialChannelId": "UCn_FAXem2-e3HQvmK-mOH4g",
+    "durationSeconds": 618,
+    "storyboardReceipt": "references/sideshow1-storyboard-sources.json",
+    "inspectedPages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "tileDimensions": [
+      320,
+      180
+    ],
+    "intervalSeconds": 5,
+    "fullContinuousVideoInspected": false
+  },
+  "sources": [
+    {
+      "id": "glitch-series-20261214-coachdictatorer-c",
+      "identity": "Coach Dictatorer / Evil Kinger",
+      "owner": "evilkinger",
+      "alias": "rivalbaseballkinger",
+      "page": "https://glitchproductions.store/products/digital-circus-animiniz-costume-adventure-series",
+      "asset": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/80.png?v=1762387272",
+      "file": "references/costume-adventure-8.png",
+      "sha256": "6733da8f98097a8a8dafc26642f0fc129d62548fc5452e4b4f8310704c95eb09",
+      "officialProductLabel": "Evil Kinger",
+      "nameLimit": "Coach Dictatorer is the existing project identity; exact name not established from primary dialogue in this retrieval. Customer reviews on an official page are not publisher metadata.",
+      "observed": [
+        "Lavender/blue-grey elongated chess-piece face/body",
+        "Large protruding white eyeballs with blue irises and black pupils; black arched/angled eyebrows",
+        "Tall purple peaked cap with a gold five-point star, dark teal/petrol band, thin gold braid and purple visor",
+        "Long violet/purple robe with broad gold-yellow collar, front-edge and bottom trim",
+        "Disconnected dark teal/petrol floating hands with gold cuffs; a salute pose in the figure",
+        "No sceptre, legs, human mouth or attached shoulder arms in the inspected model"
+      ],
+      "complementaryOfficialIllustration": {
+        "page": "https://glitchproductions.store/products/evil-big-tops-t-shirt",
+        "file": "references/evil-big-tops-official-shirt.webp",
+        "sha256": "652aa61ac8170c6bec03ef9d8ca8e035e0ea2a32e2650a857da8bc84b1d84c6f",
+        "observed": "Tall long robe and disconnected floating hands; stylized print palette differs from physical merchandise.",
+        "assetUrlLimit": "Existing original image reused from the prior reference pass; page source retained, exact original download URL not retained."
+      },
+      "limitations": [
+        "No full animated character frame accepted in this retrieval",
+        "Animiniz proportions are stylized; exact head/body and robe measurements remain unverified",
+        "The exact spoken name Coach Dictatorer was not verified from primary dialogue; publisher product list labels the figure Evil Kinger"
+      ],
+      "costumeId": "series-20261214-coachdictatorer",
+      "evidencePriority": [
+        "Official Costume Adventure Animiniz photo, index 8: primary palette and accessories",
+        "Official Evil Big Tops shirt: complementary long robe and floating hand silhouette",
+        "Official Kinger Pendantz: corroborating palette only; chibi proportions and keyring excluded"
+      ],
+      "corroboratingPendant": {
+        "page": "https://glitchproductions.store/products/kinger-animiniz-pendantz",
+        "asset": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Evil_Rare.png?v=1773978005",
+        "file": "references/coach-dictatorer-official-pendant.png",
+        "sha256": "baf1ab48f16f60c76309239fa2633acbbfcaeff55d7bdc761cde924c48ad7a9a",
+        "observed": "Chibi purple/gold robe, purple cap and lavender face; merchandising keyring and EVIL cloth tab are excluded from character anatomy."
+      },
+      "referenceStatus": "partial-visual-reference"
+    },
+    {
+      "id": "glitch-series-20261214-evilorbsman-c",
+      "identity": "Evil Orbsman",
+      "owner": "evilorbsman",
+      "alias": "rivalbaseballpinkgiant",
+      "page": "https://www.youtube.com/watch?v=L4p2gN2CzsA",
+      "file": "references/episode5-L3-M15.jpg",
+      "tileRow1Based": 1,
+      "tileColumn1Based": 1,
+      "nominalTimestampSeconds": 1350,
+      "observed": [
+        "Entirely pink/red glossy translucent spherical body",
+        "Large single spherical head with two large dark oval eyes surrounded by a pale rim",
+        "Broad chest and shoulders assembled from connected rounded orbs",
+        "Segmented orbs for arms/hands, legs and large rounded feet",
+        "No wizard hat, robe, clothing or footwear"
+      ],
+      "nameSource": "https://glitchproductions.store/products/evil-big-tops-t-shirt",
+      "sideshowAttribution": "Official merchandise copy jokes about Evil Orbsman not being in the Sideshow episode; this is a main-series correction, not an observed Sideshow appearance.",
+      "limitations": [
+        "320×180 official preview tile; the full figure occupies only part of that tile",
+        "Exact small-orb count, facial brow details and body ratios are not established by this evidence",
+        "Generated broad anatomy can be compared, but exact animated topology is not certified"
+      ],
+      "costumeId": "series-20261214-evilorbsman",
+      "referenceStatus": "partial-visual-reference"
+    },
+    {
+      "id": "glitch-series-20261214-presidentoffice-c",
+      "identity": "Bureau de l’aventure President Pomni",
+      "page": "https://www.youtube.com/watch?v=L4p2gN2CzsA",
+      "files": [
+        "references/episode5-L3-M3.jpg",
+        "references/episode5-L3-M4.jpg"
+      ],
+      "nominalTimestampsSeconds": [
+        330,
+        340,
+        350,
+        360
+      ],
+      "observed": [
+        "Cream wall mouldings",
+        "Large tall white-framed window with golden-brown patterned curtains",
+        "USA flag to right of window in viewed composition",
+        "Dark carved rectangular wooden desk and black leather chair",
+        "Black phone and multicolored wire loops on desk",
+        "Inset white bookshelves with shell-shaped niche top",
+        "Paneled door with triangular pediment to the right",
+        "Framed portraits; specific portrait identities not established",
+        "Brown wooden herringbone floor"
+      ],
+      "limitations": [
+        "Side-duel viewpoint and offscreen spacing are adaptations",
+        "Official reference tiles320x180"
+      ],
+      "stageId": "presidentoffice",
+      "referenceStatus": "partial-visual-reference"
+    },
+    {
+      "id": "glitch-sideshow-20261214-bridgecanyon-c",
+      "identity": "Canyon sous le pont ferroviaire",
+      "page": "https://www.youtube.com/watch?v=HiV4mL3h-eg",
+      "files": [
+        "references/sideshow1-L3-M7.jpg",
+        "references/sideshow1-L3-M8.jpg"
+      ],
+      "nominalTimestampsSeconds": [
+        345,
+        350,
+        355,
+        360,
+        380,
+        385,
+        390,
+        395
+      ],
+      "observed": [
+        "Dark brown-black steel trestle/arch structure overhead",
+        "Golden sand, distant mesas and cactus",
+        "Broad clear ground beneath bridge",
+        "Sunlight from left casts large diagonal bridge shadows",
+        "Sky changes from blue-gold to a late-day orange/pink/cloud palette across shots"
+      ],
+      "limitations": [
+        "Do not blend mutually different shot lighting without labeling adaptation",
+        "Official reference tiles320x180"
+      ],
+      "stageId": "traincanyon",
+      "referenceStatus": "partial-visual-reference"
+    },
+    {
+      "id": "glitch-series-20261214-pillowfort-c",
+      "identity": "Le fort de coussins",
+      "stageId": "pillowfort",
+      "page": "https://www.youtube.com/watch?v=DMNlzf8PiEM&t=1550s",
+      "files": [
+        "references/episode8-L3-M17.jpg"
+      ],
+      "nominalTimestampsSeconds": [
+        1530,
+        1540,
+        1550,
+        1590
+      ],
+      "tileIndexes0Based": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "observed": [
+        "Close interior with Kinger wearing a bucket, seen through an opening framed by pale yellow, green and red/pink cushions",
+        "Dark alcove, small green-lit CRT monitor and keyboard visible beside Kinger",
+        "An exterior view in the circus shows a tall construction of rectangular pale grey/blue and pastel cushions",
+        "Circus checkerboard floor and colorful architectural elements surround the fort"
+      ],
+      "limitations": [
+        "Only a tight opening/interior and partial exterior are resolved by 320×180 preview tiles",
+        "The delivered wide exterior view is recomposed from the opening and exterior evidence; cushion placement, arch geometry and dimensions are not certified",
+        "Do not invent a literal computer interface or legible screen text"
+      ],
+      "referenceStatus": "partial-visual-reference"
+    },
+    {
+      "id": "glitch-sideshow-ganglebroom-20261214-c",
+      "identity": "Gangle avec balai",
+      "owner": "gangle",
+      "page": "https://www.youtube.com/watch?v=HiV4mL3h-eg&t=105s",
+      "files": [
+        "references/sideshow1-L3-M2.jpg",
+        "references/sideshow1-L3-M5.jpg"
+      ],
+      "nominalTimestampSeconds": 105,
+      "tileRow1Based": 2,
+      "tileColumn1Based": 1,
+      "observed": [
+        "White tragedy mask and red ribbon body in the train interior",
+        "Long wooden handle with broad flat grey/purple broom head",
+        "No blue tears established in the held-broom base pose at 105 seconds",
+        "Blue tears appear in a different emotional scene around 230 seconds; they are not a permanent costume element"
+      ],
+      "limitations": [
+        "Broom reference is a small portion of a 320×180 preview tile",
+        "Pose, ribbon curls and full-size prop measurements are adapted for the portrait and guard rendering",
+        "No complete animated sequence is established by a portrait and a single static guard"
+      ],
+      "referenceStatus": "partial-visual-reference"
+    }
+  ],
+  "futureOrUnresolvedCandidates": [
+    {
+      "identity": "Ragatha with wooden board",
+      "episode": "Sideshow1",
+      "seconds": [
+        25,
+        30,
+        35
+      ],
+      "category": "held prop",
+      "files": [
+        "references/sideshow1-L3-M0.jpg"
+      ],
+      "inventoryQualification": "held prop; compare against existing Ragatha base/costumes, not an automatic new fighter",
+      "catalogueComparisonStatus": "not-performed-by-reference-reviewer",
+      "countAsConfirmedMissing": false,
+      "officialSource": "https://www.youtube.com/watch?v=HiV4mL3h-eg"
+    },
+    {
+      "identity": "Blue star-shaped train employee",
+      "episode": "Sideshow1",
+      "seconds": [
+        105
+      ],
+      "category": "partially obscured NPC; no official name established",
+      "files": [
+        "references/sideshow1-L3-M2.jpg"
+      ],
+      "inventoryQualification": "partially obscured NPC; identity/name and full silhouette unresolved",
+      "catalogueComparisonStatus": "not-performed-by-reference-reviewer",
+      "countAsConfirmedMissing": false,
+      "officialSource": "https://www.youtube.com/watch?v=HiV4mL3h-eg"
+    },
+    {
+      "identity": "Zooble with feathered white component",
+      "episode": "Sideshow1",
+      "seconds": [
+        335,
+        340,
+        560
+      ],
+      "category": "modular body variant",
+      "files": [
+        "references/sideshow1-L3-M7.jpg",
+        "references/sideshow1-L3-M11.jpg",
+        "references/sideshow1-L3-M12.jpg"
+      ],
+      "inventoryQualification": "modular body component; compare against current Zooble silhouettes",
+      "catalogueComparisonStatus": "not-performed-by-reference-reviewer",
+      "countAsConfirmedMissing": false,
+      "officialSource": "https://www.youtube.com/watch?v=HiV4mL3h-eg"
+    },
+    {
+      "identity": "Caine with fruit hat",
+      "episode": "Sideshow1",
+      "seconds": [
+        500,
+        505,
+        530,
+        535
+      ],
+      "category": "costume accessory",
+      "files": [
+        "references/sideshow1-L3-M11.jpg"
+      ],
+      "inventoryQualification": "costume/head accessory; compare against current Caine wardrobe",
+      "catalogueComparisonStatus": "not-performed-by-reference-reviewer",
+      "countAsConfirmedMissing": false,
+      "officialSource": "https://www.youtube.com/watch?v=HiV4mL3h-eg"
+    },
+    {
+      "identity": "Kinger with glowing green staff",
+      "episode": "Sideshow1",
+      "seconds": [
+        520
+      ],
+      "category": "held magical prop",
+      "files": [
+        "references/sideshow1-L3-M11.jpg"
+      ],
+      "inventoryQualification": "held prop and emissive effect; compare against current Kinger wardrobe/props",
+      "catalogueComparisonStatus": "not-performed-by-reference-reviewer",
+      "countAsConfirmedMissing": false,
+      "officialSource": "https://www.youtube.com/watch?v=HiV4mL3h-eg"
+    }
+  ],
+  "reviewDocument": "visual-review.md",
+  "officialChannelId": "UCn_FAXem2-e3HQvmK-mOH4g",
+  "pillowFortEpisode": {
+    "url": "https://www.youtube.com/watch?v=DMNlzf8PiEM",
+    "title": "THE AMAZING DIGITAL CIRCUS - Ep 8: hjsakldfhl",
+    "officialChannelId": "UCn_FAXem2-e3HQvmK-mOH4g",
+    "inspectedPages": [
+      17
+    ],
+    "tileDimensions": [
+      320,
+      180
+    ],
+    "intervalSeconds": 10,
+    "fullContinuousVideoInspected": false,
+    "storyboardReceipt": "references/episode8-storyboard-sources.json"
+  },
+  "retrievalLimits": [
+    "Episode pages and public player metadata supplied original YouTube storyboard URLs. Storyboards are sparse preview images, not full-resolution frames or continuous video playback.",
+    "Episode 5 previews are sampled every 10 seconds. The short Coach introduction around 17:10–17:30 is not resolved well enough for an accepted full animated reference.",
+    "A public 17:05–17:40 clip request failed with HTTP 403 from the media host. No video clip from that attempt was usable or visually inspected.",
+    "A public browser player attempt failed with a renderer error. It produced no accepted screenshot and was not counted as evidence.",
+    "Signed storyboard URLs may expire; archived original bytes and SHA-256 values preserve the inspected evidence.",
+    "Official merchandise is primary publisher evidence for identifying colors/accessories, but its stylized figure and print proportions do not establish exact animated-model measurements."
+  ],
+  "referenceArtifacts": [
+    {
+      "file": "references/costume-adventure-8.png",
+      "kind": "official-product-image",
+      "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/80.png?v=1762387272",
+      "bytes": 211051,
+      "sha256": "6733da8f98097a8a8dafc26642f0fc129d62548fc5452e4b4f8310704c95eb09",
+      "dimensions": [
+        2000,
+        2000
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/coach-dictatorer-official-pendant.png",
+      "kind": "official-product-image",
+      "url": "https://cdn.shopify.com/s/files/1/0786/4903/3026/files/Animiniz_Pendantz_Kinger_Evil_Rare.png?v=1773978005",
+      "bytes": 1607528,
+      "sha256": "baf1ab48f16f60c76309239fa2633acbbfcaeff55d7bdc761cde924c48ad7a9a",
+      "dimensions": [
+        2000,
+        2000
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/evil-big-tops-official-shirt.webp",
+      "kind": "official-product-image",
+      "url": null,
+      "bytes": 543121,
+      "sha256": "652aa61ac8170c6bec03ef9d8ca8e035e0ea2a32e2650a857da8bc84b1d84c6f",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/episode5-L3-M3.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+      "bytes": 56463,
+      "sha256": "fa631a612140c210cf53d12aa4d3fb92e23a2c4ae9c66f84b9bef35f13324387",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/episode5-L3-M4.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+      "bytes": 62641,
+      "sha256": "9afddcb3ff43d18cde545c17b022b8b0cc25d62c885386daa73b9287119ad97f",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/episode5-L3-M15.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/L4p2gN2CzsA/storyboard3_L3/M15.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCIzJ0cIG&sigh=rs$AOn4CLBe62PjqkpfouZ09cKwrw1Ge3h_Ow",
+      "bytes": 65175,
+      "sha256": "60f8b505c2dc00dbdf2c3f1312a706d9a1090682995a3e3ce6d9f987e0184a7a",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M2.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M2.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 57365,
+      "sha256": "ce17804150cb70f9c3a1f2fb81a9fada555b115acf707e8fad9bb41ee37fc99d",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M5.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M5.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 46830,
+      "sha256": "66f4e0e6d04d69357357f4d9ea26a4a6b77ad7f5fa1e841b975c74458a75a969",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M7.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M7.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 52064,
+      "sha256": "be0b6a9d93fcb93c0fc4a127be6ad7ad3b65af76e473d6428dbbabe0c0e6d785",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M8.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M8.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 53957,
+      "sha256": "a6be55c237a58b1a0608d0e70d98daabd47ccf086262daa7fb3ad98e68f0cc95",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/episode8-L3-M17.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/DMNlzf8PiEM/storyboard3_L3/M17.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJK27c0G&sigh=rs$AOn4CLDjlm8VVxs4gR25NLXq0v9viTntww",
+      "bytes": 57250,
+      "sha256": "88362c48efdd8ea4ec3546d0613393f0805a463b5d033944ad5673085595865c",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M0.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 48240,
+      "sha256": "9010f2c81a09cae28611185615f2f8d0f09a13b28bce2f7969562bfae10aba86",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M11.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M11.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 51786,
+      "sha256": "84c9a6d11cf8c82a40390072f9445a274dd324a1517bb1b90ca98dabbe952c80",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "file": "references/sideshow1-L3-M12.jpg",
+      "kind": "official-storyboard",
+      "url": "https://i.ytimg.com/sb/HiV4mL3h-eg/storyboard3_L3/M12.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMmC3dgG&sigh=rs$AOn4CLCjWwIiJf3GH7YbBW_oM8j27H-Rkg",
+      "bytes": 53596,
+      "sha256": "6a6a68dba0277de5c6230339e597219078183778673b555c79017fc2cf29fff0",
+      "dimensions": [
+        960,
+        540
+      ],
+      "visuallyInspected": true
+    }
+  ],
+  "copiedReferenceBytes": 2967067,
+  "futureOrUnresolvedCandidatesNote": "Observed candidate list only; inventory and identity review must establish whether each is missing and suitable for a separate item.",
+  "reviewedNativeArtifacts": [
+    {
+      "promptId": "coach-selection-c",
+      "id": "series-20261214-coachdictatorer",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-6df390ec-8eb3-4852-950e-f1a6a4127357.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-coachdictatorer/selection.png",
+      "sha256": "a14e3838ec5de82372e08a12a7a486884102451638dda98cff10df5ddaad6b2b",
+      "bytes": 1467625,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        211,
+        51,
+        838,
+        1506
+      ],
+      "alpha128Bounds": [
+        212,
+        52,
+        837,
+        1505
+      ],
+      "alphaZeroPixels": 1046634,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; long purple robe, gold trim/star, petrol cap band/gloves, protruding blue-iris eyes and floating hands match the primary Animiniz reference; merchandise-to-animation proportions remain partial."
+    },
+    {
+      "promptId": "coach-stance-c",
+      "id": "series-20261214-coachdictatorer",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-299335af-68ad-4558-b4c1-47d03d7fe83b.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-coachdictatorer/stance.png",
+      "sha256": "a1d0b12fc69e0531e00f5ae7a4c9e1b4d6670bab9b4cd8eefda72df2cd147e15",
+      "bytes": 1417317,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        226,
+        39,
+        904,
+        1483
+      ],
+      "alpha128Bounds": [
+        226,
+        40,
+        904,
+        1482
+      ],
+      "alphaZeroPixels": 1054740,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; consistent with selection palette and model, with open-hand guard pose adapted for gameplay."
+    },
+    {
+      "promptId": "evilorbsman-selection-c",
+      "id": "series-20261214-evilorbsman",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-af0623f3-f883-44c8-a8e4-7945161bc3fa.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-evilorbsman/selection.png",
+      "sha256": "f790d0263cb6624c9f0f9194a068dbd3eb630de61258ba64e418ef78c23b4da7",
+      "bytes": 1018812,
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        121,
+        28,
+        1190,
+        1169
+      ],
+      "alpha128Bounds": [
+        122,
+        28,
+        1189,
+        1168
+      ],
+      "alphaZeroPixels": 933626,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; pink translucent orb anatomy and no garments match the broad reference. Exact small-orb count and torso ratios remain unresolved."
+    },
+    {
+      "promptId": "evilorbsman-stance-c",
+      "id": "series-20261214-evilorbsman",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-99adf10b-da4d-4a78-8833-14bf641c36d8.png",
+      "projectPath": "assets/encore/base-costumes/series-20261214-evilorbsman/stance.png",
+      "sha256": "a2dfde3143728e2dadc8989c1ab8e1a1cfbab0771718fc275694f4566a18c3fd",
+      "bytes": 1036735,
+      "dimensions": [
+        1206,
+        1305
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha12Bounds": [
+        158,
+        35,
+        1044,
+        1267
+      ],
+      "alpha128Bounds": [
+        159,
+        36,
+        1043,
+        1266
+      ],
+      "alphaZeroPixels": 893673,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; same pink orb model in a readable raised-fist guard, with no clothing or props; topology remains a partial interpretation."
+    },
+    {
+      "promptId": "gangle-selection-clean-c",
+      "id": "sideshow-ganglebroom",
+      "slot": "selection",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-973ebe46-407f-4d48-be8a-784be7207320.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-ganglebroom/selection.png",
+      "sha256": "4aea0b6c058e2396ebb3b65a2ecc23c06cc172c7e0c78db9c1e052259e892f8f",
+      "bytes": 1388597,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        260,
+        105,
+        859,
+        1480
+      ],
+      "alpha128Bounds": [
+        260,
+        106,
+        858,
+        1479
+      ],
+      "alphaZeroPixels": 1263979,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; blue tears removed; tragedy mask, ribbon body and broom coherent. Read-only alpha samples independently confirm invisible RGB haze at sampled points."
+    },
+    {
+      "promptId": "gangle-stance-c",
+      "id": "sideshow-ganglebroom",
+      "slot": "stance",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-ea946c49-55e0-4036-8cd6-f3bc1f739ab0.png",
+      "projectPath": "assets/encore/base-costumes/sideshow-ganglebroom/stance.png",
+      "sha256": "c0b89bb9fdf9f6a1d3979a77b83bce69c2eb649504e6a255a5282d2ac6f32e88",
+      "bytes": 1497910,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha12Bounds": [
+        78,
+        164,
+        989,
+        1424
+      ],
+      "alpha128Bounds": [
+        79,
+        165,
+        988,
+        1424
+      ],
+      "alphaZeroPixels": 1233600,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; matching tragedy mask, red ribbons and wooden grey-purple broom, with adapted guard pose and no blue tears."
+    },
+    {
+      "promptId": "presidentoffice-clean-c",
+      "id": "presidentoffice",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-f509ed3a-a3e6-4e90-a93d-262f022487c5.png",
+      "projectPath": "assets/encore/stages/presidentoffice/scene-20261214-c.png",
+      "sha256": "6fe50fed7b889ce2cbcfdcc36e92eb9c338b0bd526e6aea5eea47726b7237f3a",
+      "bytes": 1902197,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1671,
+        941
+      ],
+      "alpha128Bounds": [
+        0,
+        0,
+        1671,
+        941
+      ],
+      "alphaZeroPixels": 0,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; flag moved to right of window and portraits made indistinct. Side composition and clear fighting floor are adapted."
+    },
+    {
+      "promptId": "pillowfort-scene-c",
+      "id": "pillowfort",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-01bfb48b-9f8a-4870-b274-af7683535962.png",
+      "projectPath": "assets/encore/stages/pillowfort/scene-20261214-c.png",
+      "sha256": "6de6885302f507bd0e3b87888db69696a2628490c68e18e5cb0e6b5f581baae3",
+      "bytes": 2150422,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alphaZeroPixels": 0,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; pastel cushions, dark opening, green CRT and circus checkerboard are coherent. Wide exterior arch/pile is recomposed from close opening and partial exterior; geometry is not certified."
+    },
+    {
+      "promptId": "traincanyon-scene-c",
+      "id": "traincanyon",
+      "slot": "scene",
+      "nativePath": "/workspace/scratch/c77397fbf738/generated_images/exec-292a0b60-9ab4-44e0-a816-b92a2c12f8eb.png",
+      "projectPath": "assets/encore/stages/traincanyon/scene-20261214-c.png",
+      "sha256": "b2dc4859214d5044a41e2843ea582d2c7dcb612a890ec3d915b68a9da9e27e06",
+      "bytes": 2065394,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alpha12Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alpha128Bounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "alphaZeroPixels": 0,
+      "nativeCopyExact": true,
+      "visuallyInspected": true,
+      "reviewObservation": "Independently viewed; dark bridge, golden sand, mesas, diagonal shadows and sunset lighting coherent. Symmetric arch and wide perspective are adapted."
+    }
+  ],
+  "nativeReview": {
+    "document": "visual-review.md",
+    "nativeFilesDocument": "native-files.json",
+    "visuallyInspectedCount": 9,
+    "renderingAlphaReceipt": "native-files.json",
+    "runtimeReviewPerformedByThisReviewer": false,
+    "nativeReviewStatus": "complete-with-partial-fidelity",
+    "runtimeReviewStatus": "outside-this-reference-review"
+  },
+  "remainingWorkDocument": "remaining-work.md"
+}

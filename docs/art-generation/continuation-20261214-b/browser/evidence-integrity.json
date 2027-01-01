@@ -1,0 +1,29 @@
+{
+  "schema": "encore-browser-evidence-copy/1",
+  "copiedWithoutImageEdits": true,
+  "checks": 11,
+  "sourceHashesMatch": true,
+  "files": {
+    "sideshow-kingerhammerrope-wardrobe.png": "bed53da57c82691b9054e0c1451a8df58570eb1f653c20a3de77e747e7989c56",
+    "browser-report.json": "6719d0bc033982b4ef246b3b86625e00d1a82bbfffec14d18e20725971713fa3",
+    "caoffice-preview.png": "45356d9baea4010082fb7bd8b5ca96b2561571013afb7a31523da5e3f536415f",
+    "therapyroom-unavailable.png": "768113773e009ad17a6b878da6bc63b8cf775e3796d5319cf17d331f0f0bbc36",
+    "sideshow-eviljax-wardrobe.png": "e95033e51d9f62ba529f14fe5b0ce8b319d820848f43933470d63fa84f6a2457",
+    "therapyroom-preview.png": "8429722f0a9a5d3aa3785041f110746a66d9b71ce4e39143f8428a158c4491e1",
+    "pomniroom-duel.png": "3cee58e4c8664f9b32329b5d9fdc36e99036aadbd50c5cfdeca4f44a4a61ff87",
+    "sideshow-evilragatharifle-selection.png": "d2ef737182353c22d83ee8c29ca11fc951e269abfdc91da593618cb65183ced9",
+    "evilzooble-default-selection.png": "f99e9bd8b43fe708a3090c0c47f1185707e4902643fe0a9084d232a5d66bb52c",
+    "sideshow-kingerhammerrope-selection.png": "a388f263402afda175209a715b395ee6c240d335aa19ec34dc883a0bed129d31",
+    "therapyroom-duel.png": "4c1b3946782ccd98539943b718416d9830f78048f82d968ce148cd28c708b611",
+    "static-stances-both-sides.png": "593471880079c15225048b304645f0b1c9bbbf5ed080eecc9b26459b2d58870a",
+    "sideshow-evilragatha-wardrobe.png": "99b3f8fd46a23d15e1bf7392028361c1114ccfbbedf427d120c87844872019b8",
+    "browser.log": "9a2f246241be5db695155ec12f17cfe587c6662639556808a117a4c835a66184",
+    "evilragatha-default-selection.png": "5fec81ca0da143b21db114aa33497d842f0075b6d3a5e261884419f51e200222",
+    "sideshow-evilragatha-selection.png": "f6e7e68deda5f6eaf81877bf6f12ac69cf520a13278fee45a68a729def00fcda",
+    "sideshow-eviljax-selection.png": "eae555a77fea27561794af2000234666632a7e55bc48003170ff466a6c7f7353",
+    "eviljax-default-selection.png": "79520dc48df3188298a2edd05e4ccc2a4d16ab5d8aea1666086d521c87f746d6",
+    "pomniroom-preview.png": "11d653b245fc2f7d3cc13efc01e5c0ffdbb92720582bfb64d8775e9124e2473a",
+    "sideshow-evilragatharifle-wardrobe.png": "6d567157a561ae843792fec5df22f2ad9d6492620261c28d36a2f66adeb208a3",
+    "caoffice-duel.png": "789f4bf8a84771b44a9977ecfbbea5ff427fd96e66d94425384e67dd6a0cefa3"
+  }
+}

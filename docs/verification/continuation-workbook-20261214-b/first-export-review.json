@@ -1,0 +1,1361 @@
+{
+  "schema": "encore-continuation-20261214-b-workbook-export/v1",
+  "asOf": "2026-12-14",
+  "verified": true,
+  "inputWorkbookSHA256": "2a0c02b9a2c0c5105afefaeaab3d9c30ad5019507ba09d1a8248501ff3d0127f",
+  "inputTrackerSHA256": "513416aa45fdd3c2f83b541f8230bdfe8f6c0ab92e9b52b52ead9ee531031efe",
+  "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+  "trackerDataSHA256": "f169e8701151bccc2a627cb1b4f676098dd1f6ad436ef97edebe74e1c9a525d8",
+  "packetSHA256": "4f7e1421914bae0c78ac22ec1eb5b07a7a98b5f741d6eb864d799f8f8faf2d60",
+  "authoringScriptSHA256": "ccd170cae41bfb97020335ad355c04e40d97771816b4f558756a81e2628fba2f",
+  "summaryFormulas": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Combattants'!A6:A69)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Techniques'!A6:A645)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Arènes'!A6:A37)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTA('Atlas'!A6:A189)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Costume crossover\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Arrangement d’arène\")",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,B$14)",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,C$14)",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,D$14)",
+      "=COUNTIFS('Fonctionnalités'!D$6:D$112,E$14)",
+      "=COUNTA('Fonctionnalités'!A6:A112)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Production'!E$6:E$4119,B$14)",
+      "=COUNTIFS('Production'!E$6:E$4119,C$14)",
+      "=COUNTIFS('Production'!E$6:E$4119,D$14)",
+      "=COUNTIFS('Production'!E$6:E$4119,E$14)",
+      "=COUNTA('Production'!A6:A4119)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Scénarios'!H$6:H$413,B$14)",
+      "=COUNTIFS('Scénarios'!H$6:H$413,C$14)",
+      "=COUNTIFS('Scénarios'!H$6:H$413,D$14)",
+      "=COUNTIFS('Scénarios'!H$6:H$413,E$14)",
+      "=COUNTA('Scénarios'!A6:A413)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "=COUNTIFS('Atlas'!E$6:E$189,B$14)",
+      "=COUNTIFS('Atlas'!E$6:E$189,C$14)",
+      "=COUNTIFS('Atlas'!E$6:E$189,D$14)",
+      "=COUNTIFS('Atlas'!E$6:E$189,E$14)",
+      "=COUNTA('Atlas'!A6:A189)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4119,\"Tableau d’histoire\")&\" tableaux\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Briefing illustré\")&\" briefings de rencontre\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\""
+    ],
+    [
+      "",
+      "=COUNTIFS('QA'!D6:D2567,B21)",
+      "=COUNTIFS('QA'!D6:D2567,C21)",
+      "=COUNTIFS('QA'!D6:D2567,D21)",
+      "=COUNTIFS('QA'!D6:D2567,E21)",
+      "=COUNTA('QA'!A6:A2567)",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Motif sonore\")&\" motifs sonores synthétiques\""
+    ],
+    [
+      "",
+      "=COUNTIFS('QA'!D6:D2567,\"Partiel\")",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Présentation individuelle\")&\" séquences de présentation\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Animation d’arène\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances visuelles procédurales actives\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Costume\")&\" costumes historiques redessinés\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")&\" fiches, hors tenues crossover\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Finition visuelle\")&\" présentations de KO\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Ambiance sonore\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances sonores originales\""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "allowedChanges": [
+    {
+      "sheet": "Synthèse",
+      "row": 11,
+      "column": 2,
+      "before": 579,
+      "beforeFormula": "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4092,\"Costume crossover\")+COUNTIFS('Production'!B6:B4092,\"Tenue Circus\")",
+      "after": 580,
+      "afterFormula": "=COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Costume crossover\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 12,
+      "column": 2,
+      "before": 64,
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Arrangement d’arène\")",
+      "after": 64,
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Arrangement d’arène\")"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 2,
+      "before": 2851,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4092,B$14)",
+      "after": 2878,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4119,B$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 3,
+      "before": 1013,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4092,C$14)",
+      "after": 1013,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4119,C$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 4,
+      "before": 54,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4092,D$14)",
+      "after": 54,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4119,D$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 5,
+      "before": 169,
+      "beforeFormula": "=COUNTIFS('Production'!E$6:E$4092,E$14)",
+      "after": 169,
+      "afterFormula": "=COUNTIFS('Production'!E$6:E$4119,E$14)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 6,
+      "before": 4087,
+      "beforeFormula": "=COUNTA('Production'!A6:A4092)",
+      "after": 4114,
+      "afterFormula": "=COUNTA('Production'!A6:A4119)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 19,
+      "column": 8,
+      "before": "64 routes et 384 tableaux",
+      "beforeFormula": "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4092,\"Tableau d’histoire\")&\" tableaux\"",
+      "after": "64 routes et 384 tableaux",
+      "afterFormula": "=COUNTIFS('Scénarios'!B6:B413,\"Route individuelle\")&\" routes et \"&COUNTIFS('Production'!B6:B4119,\"Tableau d’histoire\")&\" tableaux\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 20,
+      "column": 8,
+      "before": "256 briefings de rencontre",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Briefing illustré\")&\" briefings de rencontre\"",
+      "after": "256 briefings de rencontre",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Briefing illustré\")&\" briefings de rencontre\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 21,
+      "column": 8,
+      "before": "29 thèmes musicaux d’arènes",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Arène\",'Production'!D6:D4092,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\"",
+      "after": "32 thèmes musicaux d’arènes",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Musique de l’arène\")&\" thèmes musicaux d’arènes\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 8,
+      "before": "26 motifs sonores synthétiques",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Motif sonore\")&\" motifs sonores synthétiques\"",
+      "after": "26 motifs sonores synthétiques",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Motif sonore\")&\" motifs sonores synthétiques\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 23,
+      "column": 8,
+      "before": "320 séquences de présentation",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Présentation individuelle\")&\" séquences de présentation\"",
+      "after": "320 séquences de présentation",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Présentation individuelle\")&\" séquences de présentation\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 24,
+      "column": 8,
+      "before": "14 ambiances visuelles procédurales actives",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Animation d’arène\",'Production'!E6:E4092,\"Implémenté\")&\" ambiances visuelles procédurales actives\"",
+      "after": "14 ambiances visuelles procédurales actives",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Animation d’arène\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances visuelles procédurales actives\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 25,
+      "column": 8,
+      "before": "20 costumes historiques redessinés",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Costume\")&\" costumes historiques redessinés\"",
+      "after": "20 costumes historiques redessinés",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Costume\")&\" costumes historiques redessinés\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 27,
+      "column": 8,
+      "before": "847 fiches, hors tenues crossover",
+      "beforeFormula": "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4092,\"Tenue Circus\")&\" fiches, hors tenues crossover\"",
+      "after": "851 fiches, hors tenues crossover",
+      "afterFormula": "=B7+B8+B9+COUNTIFS('Atlas'!C6:C189,\"Variante visuelle\")+COUNTIFS('Production'!B6:B4119,\"Tenue Circus\")&\" fiches, hors tenues crossover\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 31,
+      "column": 8,
+      "before": "192 présentations de KO",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Finition visuelle\")&\" présentations de KO\"",
+      "after": "192 présentations de KO",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Finition visuelle\")&\" présentations de KO\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 32,
+      "column": 8,
+      "before": "29 ambiances sonores originales",
+      "beforeFormula": "=COUNTIFS('Production'!B6:B4092,\"Arène\",'Production'!D6:D4092,\"Ambiance sonore\",'Production'!E6:E4092,\"Implémenté\")&\" ambiances sonores originales\"",
+      "after": "32 ambiances sonores originales",
+      "afterFormula": "=COUNTIFS('Production'!B6:B4119,\"Arène\",'Production'!D6:D4119,\"Ambiance sonore\",'Production'!E6:E4119,\"Implémenté\")&\" ambiances sonores originales\""
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 9,
+      "column": 2,
+      "before": 29,
+      "beforeFormula": "=COUNTA('Arènes'!A6:A34)",
+      "after": 32,
+      "afterFormula": "=COUNTA('Arènes'!A6:A37)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 2,
+      "before": 2520,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2557,B21)",
+      "after": 2528,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2567,B21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 3,
+      "before": 0,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2557,C21)",
+      "after": 1,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2567,C21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 4,
+      "before": 24,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2557,D21)",
+      "after": 24,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2567,D21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 5,
+      "before": 2,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2557,E21)",
+      "after": 2,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2567,E21)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 22,
+      "column": 6,
+      "before": 2552,
+      "beforeFormula": "=COUNTA('QA'!A6:A2557)",
+      "after": 2562,
+      "afterFormula": "=COUNTA('QA'!A6:A2567)"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 23,
+      "column": 2,
+      "before": 6,
+      "beforeFormula": "=COUNTIFS('QA'!D6:D2557,\"Partiel\")",
+      "after": 7,
+      "afterFormula": "=COUNTIFS('QA'!D6:D2567,\"Partiel\")"
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 2,
+      "column": 8,
+      "before": "Version 0.7.0 · suivi Sideshow · 14 décembre 2026",
+      "beforeFormula": null,
+      "after": "Version 0.7.0 · continuation B · 14 décembre 2026",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 9,
+      "column": 8,
+      "before": "29 arènes : 20 partagées et 9 crossovers",
+      "beforeFormula": null,
+      "after": "32 arènes : 23 partagées et 9 crossovers",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 13,
+      "column": 8,
+      "before": "495 tests Node · 2 builds complets réussis",
+      "beforeFormula": null,
+      "after": "503 tests Node · 2 builds vérifiés, images liées",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 14,
+      "column": 8,
+      "before": "Chromium : 10 contrôles · 0 erreur JavaScript",
+      "beforeFormula": null,
+      "after": "Chromium : 11 contrôles + 5 lancements de builds",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 16,
+      "column": 8,
+      "before": "10 dessins de personnage · 2 peintures du train",
+      "beforeFormula": null,
+      "after": "8 dessins de personnage · 3 nouveaux lieux",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 17,
+      "column": 8,
+      "before": "4 tenues de campagne + 1 tenue pour invité existant",
+      "beforeFormula": null,
+      "after": "1 tenue de campagne + 3 tenues pour invités existants",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 30,
+      "column": 8,
+      "before": "95 familles campagne + 1 invité · bases statiques",
+      "beforeFormula": null,
+      "after": "96 familles campagne + 4 invités · bases statiques",
+      "afterFormula": null
+    },
+    {
+      "sheet": "Synthèse",
+      "row": 34,
+      "column": 8,
+      "before": "29 arènes : 15 peintures complètes · 64 arrangements",
+      "beforeFormula": null,
+      "after": "32 arènes : 18 peintures complètes · 64 arrangements",
+      "afterFormula": null
+    }
+  ],
+  "appended": {
+    "Production": {
+      "key": "production",
+      "before": 4087,
+      "after": 4114,
+      "rows": 27
+    },
+    "Arènes": {
+      "key": "stages",
+      "before": 29,
+      "after": 32,
+      "rows": 3
+    },
+    "QA": {
+      "key": "qa",
+      "before": 2552,
+      "after": 2562,
+      "rows": 10
+    },
+    "Références": {
+      "key": "sources",
+      "before": 224,
+      "after": 233,
+      "rows": 9,
+      "firstRow": 245,
+      "headerRow": 244,
+      "newTable": true,
+      "tableName": "EncoreContinuationSources20261214B",
+      "tableAddress": "A244:E253",
+      "columns": [
+        "ID",
+        "Référence",
+        "Type",
+        "URL ou fichier",
+        "Périmètre"
+      ]
+    }
+  },
+  "appendedControls": {
+    "Production": {
+      "validations": [
+        {
+          "range": "E4093:E4119",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "range": "E4093:E4119",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "E4093:E4119",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "E4093:E4119",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "E4093:E4119",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "E4093:E4119",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "E4093:E4119",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "E4093:E4119",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        }
+      ]
+    },
+    "Arènes": {
+      "validations": [
+        {
+          "range": "C35:C37",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        },
+        {
+          "range": "D35:D37",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        },
+        {
+          "range": "K35:K37",
+          "values": [
+            "Implémenté",
+            "Partiel",
+            "Prévu",
+            "À vérifier",
+            "Hors périmètre"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "range": "C35:C37",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "C35:C37",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "C35:C37",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "C35:C37",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "C35:C37",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "C35:C37",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "C35:C37",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "D35:D37",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "K35:K37",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        }
+      ]
+    },
+    "QA": {
+      "validations": [
+        {
+          "range": "D2558:D2567",
+          "values": [
+            "Réussi",
+            "Échec",
+            "Non exécuté",
+            "À vérifier",
+            "Partiel"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "range": "D2558:D2567",
+          "text": "Implémenté",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D2558:D2567",
+          "text": "Partiel",
+          "format": {
+            "font": {
+              "color": "#79501D"
+            },
+            "fill": "#FCEED8"
+          }
+        },
+        {
+          "range": "D2558:D2567",
+          "text": "Prévu",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        },
+        {
+          "range": "D2558:D2567",
+          "text": "À vérifier",
+          "format": {
+            "font": {
+              "color": "#805B00"
+            },
+            "fill": "#FFF1C9"
+          }
+        },
+        {
+          "range": "D2558:D2567",
+          "text": "Réussi",
+          "format": {
+            "font": {
+              "color": "#23513D"
+            },
+            "fill": "#E4F1E9"
+          }
+        },
+        {
+          "range": "D2558:D2567",
+          "text": "Échec",
+          "format": {
+            "font": {
+              "color": "#A12A2A"
+            },
+            "fill": "#FBE0E0"
+          }
+        },
+        {
+          "range": "D2558:D2567",
+          "text": "Non exécuté",
+          "format": {
+            "font": {
+              "color": "#56496D"
+            },
+            "fill": "#EAE7F1"
+          }
+        }
+      ]
+    }
+  },
+  "renderRequests": [
+    {
+      "name": "continuation-summary.png",
+      "sheetName": "Synthèse",
+      "range": "A1:H18",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-added.png",
+      "sheetName": "Production",
+      "range": "A4093:F4095",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-detail.png",
+      "sheetName": "Production",
+      "range": "G4093:J4095",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-added.png",
+      "sheetName": "Arènes",
+      "range": "A35:F37",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-geometry.png",
+      "sheetName": "Arènes",
+      "range": "G35:L37",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-sources.png",
+      "sheetName": "Arènes",
+      "range": "M35:P37",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "stages-review.png",
+      "sheetName": "Arènes",
+      "range": "Q35:T37",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-added.png",
+      "sheetName": "QA",
+      "range": "A2558:F2560",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-detail.png",
+      "sheetName": "QA",
+      "range": "G2558:I2560",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "sources-added.png",
+      "sheetName": "Références",
+      "range": "A245:E247",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-guest-fixes.png",
+      "sheetName": "Production",
+      "range": "A4105:F4107",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-guest-fixes-detail.png",
+      "sheetName": "Production",
+      "range": "G4105:J4107",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-kinger.png",
+      "sheetName": "Production",
+      "range": "A4099:F4101",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "production-rifle.png",
+      "sheetName": "Production",
+      "range": "A4102:F4104",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-current.png",
+      "sheetName": "QA",
+      "range": "A2563:F2567",
+      "scale": 1,
+      "format": "png"
+    },
+    {
+      "name": "qa-current-detail.png",
+      "sheetName": "QA",
+      "range": "G2563:I2567",
+      "scale": 1,
+      "format": "png"
+    }
+  ],
+  "nativePreservation": {
+    "status": "passed",
+    "cellsChecked": 98533,
+    "sheetsChecked": 14,
+    "approvedSummaryChanges": 32,
+    "differences": [],
+    "checked": [
+      "Historical values, IDs, order and user notes",
+      "Existing formulas and effective cell styles",
+      "Dimensions, panes, table columns, filters, validations, conditional formats, margins and theme"
+    ],
+    "calculationSettings": "Automatic except tables; iteration enabled, 100 iterations, 0.001 tolerance; exported by the spreadsheet skill calculation-only helper"
+  },
+  "existingSheets": [
+    "Synthèse",
+    "Fonctionnalités",
+    "Combattants",
+    "Techniques",
+    "Arènes",
+    "Atlas",
+    "Production",
+    "Scénarios",
+    "Extension PNJ",
+    "QA",
+    "Références",
+    "Guide combat",
+    "Extensions combat",
+    "Fiches extensions"
+  ],
+  "addedSheets": [],
+  "formulas": {
+    "before": 42,
+    "after": 42,
+    "recalculated": true,
+    "errorMatches": 0,
+    "exportReimportChecked": true,
+    "desktopExcelOpened": false
+  },
+  "renderRecords": {
+    "continuation-summary.png": {
+      "sha256": "110818aa685a04ccb6d603b5c326db2f466aae978543a92484a0cc32a7ab9012",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Synthèse",
+      "range": "A1:H18"
+    },
+    "production-added.png": {
+      "sha256": "1d9bdf126afe17f9857615564aa757d03d2753fdf81d972934bb9e5983f8c3f7",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Production",
+      "range": "A4093:F4095"
+    },
+    "production-detail.png": {
+      "sha256": "b93f3d52863beca845c102316a7947014e59daf5c22ee6e112b876e02a6338a7",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Production",
+      "range": "G4093:J4095"
+    },
+    "stages-added.png": {
+      "sha256": "00847cb12f05b9d6e8307f6f20e280c4619c9a98058d4d334add0efb472facc4",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Arènes",
+      "range": "A35:F37"
+    },
+    "stages-geometry.png": {
+      "sha256": "38bb11a944d4a129a3f54b5873710105098abb06161705ebabb348134163a6c5",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Arènes",
+      "range": "G35:L37"
+    },
+    "stages-sources.png": {
+      "sha256": "c7e5d60c268f34d4a0d245253cba46e3cd29642337d1a081ea6e3e49d8d31f5d",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Arènes",
+      "range": "M35:P37"
+    },
+    "stages-review.png": {
+      "sha256": "3ac97de1afc4378fb5f69982ab530271463048b3728fe55165e1736b5aaa7151",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Arènes",
+      "range": "Q35:T37"
+    },
+    "qa-added.png": {
+      "sha256": "fab85f5d83958cb450918b6e0ab3ac5e928fe095b4e9c2e3674ddc63ddb0b9ac",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "QA",
+      "range": "A2558:F2560"
+    },
+    "qa-detail.png": {
+      "sha256": "194224803602be0694562165e6ca08f9e164d817821fa1e57289d2a205455ab9",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "QA",
+      "range": "G2558:I2560"
+    },
+    "sources-added.png": {
+      "sha256": "2b2bbaa92b991ef7f80d8df44b9ae42bb9f13a40b074209c05301b2266ca7bae",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Références",
+      "range": "A245:E247"
+    },
+    "production-guest-fixes.png": {
+      "sha256": "d79e034d86eea64dcb45093d08d10914911d3debb9463fff284ca842ac592757",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Production",
+      "range": "A4105:F4107"
+    },
+    "production-guest-fixes-detail.png": {
+      "sha256": "0860466fe18076d9a5b62f25bc927351a611cca42cd2a4af7d1c735e7f95f508",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Production",
+      "range": "G4105:J4107"
+    },
+    "production-kinger.png": {
+      "sha256": "6e851776bcfbe5b5f18532b58c1a6dbbf3d166eed62c8de95656bd8c9bacb3cc",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Production",
+      "range": "A4099:F4101"
+    },
+    "production-rifle.png": {
+      "sha256": "fe1ad624a457c66fbe8057aeeddce34f0f7fb7b54dd03ad34cb7bbf5a42e4f0b",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "Production",
+      "range": "A4102:F4104"
+    },
+    "qa-current.png": {
+      "sha256": "08b714b3872e1f53b746b8f29701cd12292b5fc4f5e4bd6aa512879681ce73e4",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "QA",
+      "range": "A2563:F2567"
+    },
+    "qa-current-detail.png": {
+      "sha256": "885a5c62c093a3d217734dbdd4890992fbac3a8d9ab5f5335cb857d2ae540662",
+      "workbookSHA256": "d045192087af7eec4e2efa3fdb55a942b507ff17c686f32eddff51bd52b4feda",
+      "sheetName": "QA",
+      "range": "G2563:I2567"
+    }
+  },
+  "visualReview": {
+    "status": "awaiting-agent-review"
+  },
+  "gameTestsExecutedByWorkbookUpdate": false,
+  "releaseReviewed": false,
+  "limitations": [
+    "Les contrôles du classeur ne remplacent pas les preuves de rendu du jeu.",
+    "Les notes, valeurs et résultats historiques restent datés à leur campagne.",
+    "La fidélité canonique 1:1 et les vues hors champ ne sont pas certifiées par les empreintes des fichiers."
+  ]
+}

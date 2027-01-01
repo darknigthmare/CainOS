@@ -1,0 +1,12 @@
+{
+  "schema": "cainos-hardlink-qa-copy/1",
+  "sourceRoot": "/workspace/scratch/5febf2385680/CainOS",
+  "output": "/workspace/scratch/5febf2385680/cainos-qa-20261214-c-fixed/full",
+  "assetsShareInodes": true,
+  "linkedFiles": 6351,
+  "linkedBytes": 3715773214,
+  "copiedFiles": 6,
+  "copiedTrees": 1,
+  "exitCode": 0,
+  "completedAt": "2026-12-14T14:29:41.921Z"
+}

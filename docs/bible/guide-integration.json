@@ -44,15 +44,15 @@
       "moves": 640,
       "modes": 9,
       "archiveEntries": 184,
-      "costumes": 575,
+      "costumes": 579,
       "archiveCostumes": 52,
-      "additionalCircusCostumes": 58,
+      "additionalCircusCostumes": 62,
       "crossoverCostumes": 465,
-      "stages": 27,
-      "nonCrossoverStages": 18,
+      "stages": 29,
+      "nonCrossoverStages": 20,
       "crossoverStages": 9,
       "dedicatedArrangements": 64,
-      "allStageDefinitions": 91,
+      "allStageDefinitions": 93,
       "storyRoutes": 64,
       "storyEncounters": 256,
       "storyPanels": 384,
@@ -61,11 +61,11 @@
       "finishers": 192,
       "friendships": 64,
       "projectileMotifs": 33,
-      "imagesDeclaredInOfflineManifest": 6315,
-      "bytesDeclaredInOfflineManifest": 3658844724
+      "imagesDeclaredInOfflineManifest": 6327,
+      "bytesDeclaredInOfflineManifest": 3678241666
     },
-    "offlineVersion": "0.7.0-bb75d9dcb5c0",
-    "artVersion": "ce434716e078b998",
+    "offlineVersion": "0.7.0-3ea305fa4d70",
+    "artVersion": "5aaa6429843d1bce",
     "inventoryScope": "Comptage des définitions et du manifeste publiés ; aucune nouvelle inspection de tous les fichiers image ou mesure de performances dans cette passe.",
     "modes": [
       {
@@ -249,12 +249,22 @@
         "id": "abstractionthreshold",
         "name": "Le seuil de l’abstraction",
         "class": "non-crossover"
+      },
+      {
+        "id": "sideshowtrain",
+        "name": "Sideshow · Le wagon des passagers",
+        "class": "non-crossover"
+      },
+      {
+        "id": "sideshowroof",
+        "name": "Sideshow · Le toit du train",
+        "class": "non-crossover"
       }
     ]
   },
   "sourceHashes": {
-    "combat/data.mjs": "0cb9d900db398f2ad27d8e5e62016ec7283b16972bbf5a0ad4feef24e47e1f46",
-    "combat/session.mjs": "9dce5b9d2fff5316cd280c8f58038d06134935717c3fd637e76042e308a1d65e",
+    "combat/data.mjs": "dc0ad8104a528cc1c3582aca4abc16232a3a3dea922fbc11a2aa4a56d59047b8",
+    "combat/session.mjs": "8337fdd2cbb8131c4f19cce75ed8f05439c2615bf05b9ba06e17b18bbae74025",
     "combat/engine.mjs": "b8d0a3f93117cd2f92bac1f712a6371e35099a0da1c599cbf91633b780bf7807",
     "combat/stories.mjs": "330b555a35e32cd18f29a1deec533ab88115e6b5fac8fc016384d50db5933b40",
     "combat/abstractions-narrative.mjs": "ca3a9f21b14a226f20946dddbf2d1dae9c04bebc3f3beb3f60503d6a63683abe",
@@ -262,8 +272,8 @@
     "combat/friendship-catalog.mjs": "866d49255ee9ae352428b86d24a2af3c1381f6ba53415280011891609e89e0be",
     "combat/projectile-art.mjs": "0ea35a7e6effef83f330fa542af2659209291ac45e8f3b8b9bd2b5271652091d",
     "combat/crossover-stages.mjs": "bf3550b7b824c5d06c8a360fb27b9bd2786367111b92e726dbbc87e4b41db4ad",
-    "combat/illustrations.mjs": "65b591b99530fd61c00fbae227d93b2005252c0d6b929dcef0dbc3f2056c8e35",
-    "combat/offline-manifest.mjs": "45b3255138fc717cdf78b7452eae2938daf1f8f7af3b269e1ff144ec09f56fc3"
+    "combat/illustrations.mjs": "9d19a78b42fd26239becc4c1452fd0e181babd2860cdcbc423bc46a01200ae57",
+    "combat/offline-manifest.mjs": "155f9e82b0e3e7055f9a5572ab282d0b0a064b2fa89b4a240665dca558d41170"
   },
   "associationFile": "docs/bible/character-associations.json",
   "designFile": "docs/bible/guide-design.json",

@@ -1,0 +1,125 @@
+{
+  "schema": "encore-generation-prompts/1",
+  "asOf": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "jobs": [
+    {
+      "id": "gangle-selection-c",
+      "selected": false,
+      "referenced_image_paths": [
+        "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/train7-08.jpg",
+        "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/train13-06.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Create one production full-body selection portrait PNG of Gangle holding the EXACT broom seen in the supplied official Digital Circus SIDESHOW frames. Reference image1 shows her sad white tragedy mask, red ribbon construction and broom head; reference image2 confirms her ribbon limbs and broom in motion. Reconstruct only Gangle and her broom as a crisp polished stylized 3D-rendered 2D game sprite matching the series. Tall portrait canvas, entire figure and broom fully inside image with generous clear margins. White subtly curved tragedy mask with two tall black drooping eye holes and a small black downward-curved sad mouth, no nose, no hat. Slender glossy crimson-red ribbon body coils into an open hollow springlike torso, two narrow ribbon arms and two long ribbon legs, no human torso, fingers, shoes or clothes. Gangle stands upright in a calm three-quarter view facing slightly RIGHT, sad expressive mask tilted gently, holding the pale straight wooden broom shaft with ribbon hands. The broom has a simple wide gray rectangular head with short dense gray bristles like the official frame, NOT straw, NOT a witch broom. Keep accessory natural scale about Gangle height; broom held upright beside her, all bristles visible. Lighting soft clean series-style, well-defined silhouette at small combat size. Transparent alpha background, absolutely no floor, scene, drop shadow, labels, text, logo, watermark, duplicate figures, props beyond the one broom. No Ragatha, Jax or sofa. No motion trail. Match visible character anatomy and colors faithfully; this is a selectable static base, not an animation sheet.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-49def21e-d2ae-43d1-a9ca-3c2a33cec953.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "presidentoffice-scene-c",
+      "selected": false,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M4.jpg",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M3.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. Produce ONE wide complete 16:9 stage painting for a side-view 2D fighting game, faithful to the PRESIDENTIAL OFFICE shown in The Amazing Digital Circus episode5. These are official storyboard sheets: use ONLY the office shots, especially image1 TOP LEFT frame and image2 BOTTOM ROW plus top-left office insert; ignore the anime/classroom and dark alternate scenes. Reconstruct this exact set in the show's polished softly lit stylized 3D rendering, with NO people. Camera at moderate room height looking across the front of the heavy dark brown carved wooden desk. Cream/off-white walls with rectangular mouldings, tall multi-pane window behind the desk on the left with gold-brown curtains, a US flag beside this window, black leather desk chair, white recessed bookcase with colored books near the right, dark framed portrait between bookcase and a tall white door with a triangular pediment on the far right. The desk is rectilinear dark wood with modest inset carved panels; its top carries the small retro desktop telephone/electronic device with visible red/yellow/blue/green wiring observed in image2. Brown chevron parquet floor. Preserve office spatial relationships visible in the wide frame. For game readability adapt camera wider and leave continuous unobstructed foreground parquet across the lower quarter for fighters, with the furniture in the midground. Warm daylight, muted cream/gold/wood palette. No extra flags, no giant presidential seal, no modern monitors, no invented C&A logo, no stage curtain, no theater platform, no circus decorations. No characters, HUD, text, title, labels or border. Deliver one clean full scenic image, not a collage or multi-panel sheet, no transparency. 1672 by941 or comparable native wide 16:9 resolution.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-d5ce989d-c415-4d05-8608-74d620929709.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "gangle-selection-clean-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/generated_images/exec-49def21e-d2ae-43d1-a9ca-3c2a33cec953.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Correct this existing full-body Gangle and broom selection sprite. Change ONLY two things: (1) remove the entire luminous blurred haze/glow around, behind and between the character and broom, leaving genuine fully transparent alpha everywhere outside the sharply defined character, ribbons and broom, including all holes between ribbon coils; (2) remove the two blue tear drops from the white mask, leaving its white surface clean. Preserve the exact same sad black eye holes and small sad mouth, mask shape, crimson ribbon anatomy, loop count, pose, proportions, broom handle and wide gray bristle head, highlights on actual objects, composition and generous margins. Do not remove any part of the actual sprite. No scenery, floor, shadow, smoke, aura, glow or background color. Crisp clean standalone cutout suitable for a 2D game.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-973ebe46-407f-4d48-be8a-784be7207320.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "presidentoffice-clean-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/generated_images/exec-d5ce989d-c415-4d05-8608-74d620929709.png",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M4.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: precise-object-edit. Correct the existing presidential-office stage in image1, using image2 top-left official frame for placement. Keep ALL architecture, floor, camera, scale, desk, chair, electronic telephone and colored wires, window, curtains, bookcase, door, lighting and composition. Change ONLY these details: move the single American flag from the LEFT side of the window to the RIGHT side of that same window, tucked behind the desk/chair near the curtain edge, matching the source; leave its original location as curtain/window/wall continuation. Keep exactly ONE flag. In both framed portraits, replace the invented detailed royal faces/crowns with dark subdued indistinct painted portrait silhouettes, as fine details cannot be established from the official reference. Keep both frames and their positions unchanged. No new objects or people. Preserve the wide empty parquet foreground and complete stage image.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-f509ed3a-a3e6-4e90-a93d-262f022487c5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "evilorbsman-selection-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M15.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Create ONE full-body selection portrait sprite of EVIL ORBSMAN from The Amazing Digital Circus episode5. The supplied official contact sheet is reference; ONLY the PINK ORB MUSCLE CHARACTER on the LEFT of the TOP-LEFT frame is the subject. Reconstruct that specific visible design faithfully, without borrowing anything from the nearby triangular Zooble. Body made entirely of glossy translucent hot-pink/magenta round spheres and bubble-like lobes: round pink head, two large vertical black oval eyes with pale pink/whitish narrow rims, no nose, no visible mouth; huge rounded shoulder spheres and pectoral lobes, spherical abdomen, thick arms composed of overlapping round pink orbs, orb fists, two sturdy separated legs composed of rounded pink orb segments ending in rounded orb feet. Small beadlike pink bubbles along the outer silhouette and surface as seen in the reference. Broad powerful upper body and compact legs, unmistakably a bubble/orb character, not a human body. No clothes, no cap, no robe, no wizard hat, no hair, no facial teeth or ears. Static self-assured character-selection pose, relaxed curved arms slightly out to the sides, full figure front three-quarter facing a little RIGHT, both feet visible. Polished stylized 3D-rendered sprite matching the series with clear material highlights and strong readable silhouette. Centered full body with ample transparent padding on every edge, no object cropped. Real transparent background, no ground shadow, glow, haze, floor, stadium, extra characters, text, watermarks or labels. One figure only; no sprite sheet.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-af0623f3-f883-44c8-a8e4-7945161bc3fa.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "coach-selection-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-8.png",
+        "/workspace/scratch/c77397fbf738/research_refs/evil_big_tops_art.webp"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Make ONE full-body selection portrait sprite of EVIL KINGER / the opposing chess coach from The Amazing Digital Circus, matching the official Animiniz character in image1. Image2's shirt illustration is supporting evidence for floating hands; do not copy any of its lettering or other characters. Preserve the exact tall elegant chess-piece anatomy and reference costume: pale lavender-blue chess king head and elongated neck, two large asymmetrically placed protruding white eyeballs with BLUE irises and black pupils, thick expressive black eyebrows; no human nose, no mouth, no beard. Dark muted purple military peaked cap, broad petrol/teal band, thin gold braid and single gold five-point star, dark purple visor. Tall narrow purple robe with wide gold yellow edging along collar, front seam and flared circular hem; two detached petrol/teal gloved hands with simple gold cuffs, no connected arms. No human legs or shoes; robe rests around the chess-piece circular base. Selection pose in full view, three-quarter facing slightly RIGHT, one floating gloved hand saluting near his cap, the other gloved fist hovering near his waist, matching the reference's confident expression. Clean polished stylized 3D illustration compatible with the series, crisp shape, subtle highlights, smooth robe and solid gold edging rather than plush stitching. Entire cap, hands and base fully inside a tall portrait canvas with generous margins. Transparent alpha background, no halo, haze, floor, shadow, scene, keyring, metal loop, display stand, logos, text, watermarks or extra figures. Do not copy the product photo background. One independent complete character image.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-6df390ec-8eb3-4852-950e-f1a6a4127357.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "gangle-stance-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/generated_images/exec-973ebe46-407f-4d48-be8a-784be7207320.png",
+        "/workspace/scratch/5febf2385680/sideshow_refs/trailer-inspection/train13-06.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Derive a DISTINCT full-body right-facing static gameplay ready pose from the approved Gangle-and-broom sprite in image1. Preserve exact white tragedy mask shape, black sad drooping eye holes, small downward mouth, NO blue tears, glossy red ribbon material, open coiled ribbon torso, long thin ribbon arms/legs and the one straight light wood broom with wide rectangular gray short-bristle head. Pose Gangle in a readable three-quarter SIDE stance facing RIGHT: mask turned right, torso leaning slightly forward, ribbon legs separated into a modest grounded stance with gently curved ribbon ends, both ribbon arms wrapping the broom shaft at different heights. Hold broom diagonally from lower left to upper right in front of her, entirely visible, as a quiet ready position, no swing, no impact, no motion blur, no flight. Use the same lighting, palette, materials and rendering style as image1. Keep hollow spaces between coils. Frame whole body AND broom with ample clear margins on every side. True fully transparent background outside the exact figure and prop, including inside all ribbon holes; no glow, haze, floor, ground shadow or colored background. Do not add fingers, shoes, human limbs, clothing, labels, extra characters or duplicate broom. A single native sprite, no grid.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-ea946c49-55e0-4036-8cd6-f3bc1f739ab0.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "evilorbsman-stance-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/generated_images/exec-af0623f3-f883-44c8-a8e4-7945161bc3fa.png",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/episode5-L3-M15.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Produce a distinct full-body RIGHT-facing static combat-ready sprite of the exact Evil Orbsman from image1, keeping its official episode5 pink sphere anatomy in image2 top-left. Preserve exact hot-pink translucent orb material, glossy highlights, head sphere, two black vertical oval eyes with narrow pale rims, no mouth/nose; same large spherical shoulders, pectoral bubbles, central abdomen, overlapping round arm/leg segments, rounded fist and feet spheres, and small attached pink surface bubbles. Change ONLY pose and camera orientation: turn body into a three-quarter side view facing RIGHT, feet modestly apart, front orb fist raised at chest level, rear orb fist near his waist, head looking right with both eyes still partly visible. A compact balanced neutral ready pose, no attack or impact. Keep same character proportions; no extra sphere limbs, no human fingers or clothing, no stars or wizard imagery. Full figure entirely visible with clear generous margins, especially around both fists and feet. Crisp smooth stylized 3D-rendered sprite on genuine transparent alpha. No backdrop, halo, glow, haze, floor, cast shadow, text, labels or extra figure. One standalone sprite.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-99adf10b-da4d-4a78-8833-14bf641c36d8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "traincanyon-scene-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M7.jpg",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/sideshow1-L3-M8.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. Create ONE complete widescreen 16:9 side-view fighting-game stage painting of the canyon floor beneath the railway bridge in DIGITAL CIRCUS: SIDESHOW The Train One. In image1 only the BOTTOM ROW is reference; in image2 use the CANYON/BRIDGE shots, ignore the blue magical transformation panels and the train interior. Reconstruct the observed scene with no characters: massive dark brown-black riveted iron railway trusses and an enormous curved arch spanning overhead, angular diagonal lattice members entering from top left and top right, supporting feet at the far lateral edges; below, an open flat expanse of ochre-golden sand with just a few low rocks far behind the gameplay plane. Distant layered orange mesas, low canyon cliffs and desert horizon under a dramatic warm orange/mauve cloud sky, as seen in the later bridge shots. Strong long diagonal bridge shadows stretch over the sand. Match the show's polished stylized 3D look and big simple forms, not photoreal photography. Camera horizontal at fighter height, very wide view, lower third an unobstructed continuous sand plane for combat, large arch and mesas in mid/background. The rails/deck are above frame; do not invent a train, station, water, city, crowd or props. No people, no Magical Duo, no HUD, logos, signs, labels or text. One full scene, no panels, no transparency, native wide resolution around1672x941.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-292a0b60-9ab4-44e0-a816-b92a2c12f8eb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "coach-stance-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/generated_images/exec-6df390ec-8eb3-4852-950e-f1a6a4127357.png",
+        "/workspace/scratch/c77397fbf738/continuation-c-refs/costume-adventure-8.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Derive a DISTINCT full-body right-facing static gameplay ready pose from the approved Evil Kinger / chess coach sprite in image1, preserving exactly its long lavender chess-piece head/neck, asymmetric protruding blue-eyed white eyeballs, heavy black eyebrows, purple peaked cap with petrol/teal band and gold star/braid, long narrow purple robe with smooth thick golden-yellow collar/front/hem edging and circular base. Change only pose and view: three-quarter side view facing RIGHT, upright confident coach posture, both detached teal gloves now hovering forward at chest/waist level in a calm ready stance, one hand a small fist and the other open in a commanding gesture. No salute in this stance. Hands remain DISCONNECTED from body; no arms, legs, feet, human nose or mouth. Preserve exact identity, colors, material style, scale, costume and number of hands. Entire cap, hands and base comfortably within a tall transparent canvas with margins. Clean stylized 3D sprite, sharp silhouette and antialiased edge. Genuine alpha transparency outside figure and between gloves and robe; no glow, haze, shadow, smoke, scene, backdrop, display base, letters, labels, keyring or duplicate figure.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-299335af-68ad-4558-b4c1-47d03d7fe83b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "pillowfort-scene-c",
+      "selected": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/c77397fbf738/stage_refs/episode8-L3-M17.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. Create ONE wide 16:9 full scenic painting of KINGER'S PILLOW FORT from The Amazing Digital Circus episode8 for a side-view fighting game. The supplied official contact sheet is reference: TOP ROW shows the dark cubby interior through the cushion opening with a small green CRT at the back right; BOTTOM LEFT and BOTTOM MIDDLE show the mound of multicolored rectangular cushions in the circus. Ignore all characters and close-up faces. Show the fort entrance from just outside at low horizontal room height, with a large irregular low arch/tunnel made exclusively from stacked thick soft rectangular cushions in pastel lavender, slate blue, pale turquoise, muted yellow and coral. Many overlapping cushion seams, slightly squashed corners and colored cloth surfaces. The inside is deeply shaded, with a small old gray CRT displaying a simple soft green glow and its keyboard at the BACK RIGHT of the dark recess, no readable text. No office walls, no metal framework, no doors, no machinery. The fort is a pile of pillows in the circus: peripheral red and yellow circus columns/colored toy-block shapes only faintly visible at the far sides beyond the mound. Preserve its makeshift intimate toy-like nature; do not make a stone cave or castle. For the game widen the framing and leave a continuous flat strip of the circus black-and-cream checkerboard floor across the lower quarter in front of the fort for fighters. Cushion mound and entrance fill the middle/background, floor unobstructed. Soft warm exterior light falling off into darkness inside, green CRT as a tiny accent, polished stylized 3D-rendered materials matching the show. No Kinger, Pomni, Caine, people, text, logo, HUD, extra furniture, chess pieces, swords, banners or curtains. One landscape scene, no panels, no transparency, native wide resolution around1672x941. The lateral camera is a game adaptation of the observed opening; maintain only observed set elements.",
+      "outputHint": "Generated images are saved to /workspace/scratch/c77397fbf738/generated_images as /workspace/scratch/c77397fbf738/generated_images/exec-01bfb48b-9f8a-4870-b274-af7683535962.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}
